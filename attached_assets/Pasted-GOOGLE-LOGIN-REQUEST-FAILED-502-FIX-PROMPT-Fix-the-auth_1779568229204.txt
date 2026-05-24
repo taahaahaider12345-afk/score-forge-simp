@@ -1,0 +1,56 @@
+GOOGLE LOGIN “REQUEST FAILED (502)” FIX PROMPT
+Fix the authentication issue occurring when users click Continue with Google → Request Access → Submit Request to Admin, which results in a 502 Bad Gateway error.
+🚨 Problem Description
+Error: 502 Bad Gateway (Request Failed)
+Happens during Google OAuth login flow or when submitting an access request after sign-in
+Likely caused by:
+Broken or missing backend route
+Server crash during request handling
+Incorrect OAuth configuration
+Missing or invalid environment variables
+Misconfigured authentication provider (Google / Supabase / etc.)
+🔍 REQUIRED DEBUGGING STEPS
+1. Check backend routes
+Verify the route handling Google login and access request submission exists
+Ensure the server is not crashing when these endpoints are hit
+Confirm the route always returns a valid response and does not hang or fail silently
+2. Fix server crash causing 502
+Inspect server logs for runtime errors
+Look for:
+undefined variables
+missing API keys
+unhandled async errors
+Ensure all authentication-related logic is safely wrapped in error handling so the server never crashes
+3. Verify Google OAuth setup
+Confirm Google Client ID and Secret are correctly configured
+Ensure redirect URLs exactly match the deployed Replit domain
+If using Supabase or another auth provider:
+Verify Google provider is enabled
+Ensure auth configuration is complete and active
+4. Fix “Request Access” submission flow
+Ensure the request button:
+correctly calls the backend endpoint
+sends valid structured data
+handles success and error responses properly
+Prevent the request from failing silently or triggering server errors
+5. Improve error handling
+The server must never return raw crashes to the frontend
+Always return clean, user-friendly error responses instead of breaking the request
+6. Stability requirements
+Ensure OAuth and request flows do not timeout
+Prevent infinite loading states
+Ensure every request receives a proper response (success or failure)
+⚡ GOAL
+Completely eliminate the 502 error
+Ensure Google login works reliably
+Ensure access request submission works without crashing
+Maintain stable authentication flow under all conditions
+❗ DO NOT CHANGE
+Core test system logic
+Question database or exam functionality
+Existing backend architecture unrelated to authentication
+Only fix:
+authentication flow
+request access endpoint
+server error handling
+OAuth configuration stability

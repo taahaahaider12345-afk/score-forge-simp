@@ -1,0 +1,91 @@
+Upgrade my existing aptitude test preparation website by adding a new section called “NED Entry Test Preparation” WITHOUT changing, breaking, removing, or modifying any existing functionality.
+
+CRITICAL SAFETY RULES:
+
+- Do NOT modify, rewrite, delete, or restructure any existing database tables.
+- Do NOT change Supabase configuration, API keys, authentication system, or login/signup logic.
+- Do NOT alter any existing backend routes or current working features.
+- Only ADD new files and new frontend components.
+- Existing website must remain exactly as it is.
+
+PERFORMANCE REQUIREMENT:
+
+- Keep everything lightweight and fast.
+- Avoid heavy frameworks, APIs, AI models, or external services.
+- Ensure the website loads quickly on Replit.
+
+NEW SECTION:
+Create a new section/tab on the homepage called:
+“NED Entry Test Preparation”
+
+Inside it, add 4 MCQ-based subjects:
+
+1. Mathematics
+2. Physics
+3. Chemistry
+4. English
+
+QUIZ STRUCTURE:
+
+- Add only 40 MCQs per subject initially.
+- Questions must follow NED University entry test difficulty and pattern.
+- Store all questions in local JS/JSON files (no database usage).
+
+Create separate files:
+
+- ned-maths.js
+- ned-physics.js
+- ned-chemistry.js
+- ned-english.js
+
+QUESTION FORMAT:
+Each MCQ must include:
+
+- question
+- options (array)
+- correctAnswer
+- optional explanation
+
+QUIZ FUNCTIONALITY:
+
+- Shuffle questions every time quiz starts.
+- Shuffle answer options too.
+- Show one question at a time.
+- Add Next and Previous buttons.
+- Show progress (e.g., Question 5 of 40).
+- Add a simple timer (lightweight).
+- Add Submit Quiz button.
+
+RESULT SYSTEM:
+After submission show:
+
+- Total score
+- Correct answers
+- Wrong answers
+- Percentage
+
+ANSWER FEEDBACK:
+
+- Immediately show Correct/Wrong after selection.
+- Highlight correct answer in green.
+- Highlight wrong answer in red.
+- Allow moving to next question after feedback.
+
+PAST PAPER PRACTICE MODE:
+Add a lightweight mode for NED past paper MCQs:
+
+- Store MCQs locally
+- Tag by topic, year, difficulty
+- Allow random past paper quizzes
+- Allow topic-wise practice
+- Basic weak-topic detection based only on incorrect answers
+
+UI REQUIREMENTS:
+
+- Match existing website design exactly.
+- Keep UI clean, minimal, and mobile responsive.
+- Do not redesign or restyle existing pages.
+- Only extend UI where necessary for new section.
+
+FINAL INSTRUCTION:
+Implement everything safely as an add-on module without affecting existing system stability, database, login system, or current website features.

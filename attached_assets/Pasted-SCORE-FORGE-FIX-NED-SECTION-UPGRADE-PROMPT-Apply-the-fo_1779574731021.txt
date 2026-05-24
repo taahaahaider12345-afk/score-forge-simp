@@ -1,0 +1,73 @@
+SCORE FORGE FIX + NED SECTION UPGRADE PROMPT
+Apply the following changes to the frontend UI and question content only of the “SCORE FORGE” website.
+Do NOT modify backend logic, database schema, authentication system, or existing API structure under any circumstances.
+🎨 1. FORMULA SHEET VISIBILITY FIX (CRITICAL UI BUG)
+Fix the formula sheet rendering issue caused by theme change:
+Problem:
+Formula sheet background is now white or light
+Formula text is also white
+Result: formulas are invisible / unreadable
+Required Fix:
+Ensure formula text always contrasts with background
+Apply one of the following:
+Set formula text color to dark (preferred: near-black or dark navy)
+OR set formula container background to dark with soft contrast panel
+Ensure formulas are always readable in BOTH light and dark themes
+UI Requirements:
+Do NOT break existing layout
+Only fix styling (CSS/Tailwind/theme layer)
+Ensure formula blocks have:
+clear contrast
+subtle border or soft highlight
+consistent styling across all formula sheets
+📘 2. NED SECTION QUESTION EXPANSION (IMPORTANT CONTENT UPDATE)
+Enhance the NED entrance test section with improved MCQ coverage.
+Requirements:
+Total MCQs in NED section:
+Mathematics: 200 MCQs
+Physics: 200 MCQs
+Chemistry: 200 MCQs
+English: 200 MCQs
+Question Quality Rules:
+Base difficulty on:
+NED past paper patterns
+NED entry test syllabus topics
+Ensure:
+Concept-based questions
+Mix of easy, moderate, and high difficulty
+Exam-style MCQs (not generic textbook questions)
+Syllabus Coverage:
+Include topics aligned with NED entrance-level scope:
+Mathematics (algebra, functions, trigonometry, calculus basics, etc.)
+Physics (mechanics, electricity, waves, modern physics basics, etc.)
+Chemistry (stoichiometry, atomic structure, periodic table, reactions, etc.)
+English (grammar, vocabulary, sentence structure, comprehension)
+🚫 CRITICAL UI RULE
+DO NOT display number of questions anywhere on UI
+No “200 MCQs”
+No counts on cards or sections
+Only show:
+Subject name
+Topic name
+Access status (if applicable)
+🧠 3. DATA + DATABASE SAFETY (VERY IMPORTANT)
+DO NOT modify:
+database structure
+backend schema
+authentication system
+existing API endpoints
+user data handling
+All question additions must be:
+frontend-injected OR existing safe content structure only
+no database migration or schema edits
+⚡ 4. PERFORMANCE RULES
+Keep site lightweight
+No heavy assets or unnecessary libraries
+Ensure fast loading on Replit
+Only use optimized CSS/Tailwind changes
+🎯 FINAL GOAL
+After changes:
+Formula sheet must be clearly readable in all themes
+NED section must feel like a real exam-level preparation bank
+UI must remain clean, premium, and minimal
+No backend disruption or database changes

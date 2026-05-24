@@ -1,0 +1,101 @@
+SCORE FORGE UI/UX PREMIUM REDESIGN PROMPT
+Redesign only the frontend UI/UX of the existing website “SCORE FORGE” while keeping all backend logic, APIs, routes, database structure, authentication, and test functionality EXACTLY unchanged.
+Do NOT modify core logic or data handling. This is strictly a visual + UX upgrade.
+🎨 1. Brand Identity Upgrade
+Add a premium, high-end header branding for “SCORE FORGE”
+Use a modern, clean, slightly metallic/glossy sans-serif style (CSS text gradient or subtle glow allowed)
+Ensure the name is always clearly visible in the top navbar/header
+Add tagline: “APTITUDE FORGED THROUGH INSIGHT.”
+Place it subtly under the logo or in hero section (smaller, spaced lettering, low opacity)
+🌌 2. Visual Theme (Deep Space / Interstellar Academic UI)
+Apply a unified theme across all pages:
+Background:
+Dark cosmic theme:
+Base color: #0B0F19 or similar near-black navy
+Add:
+Very subtle starfield noise OR soft gradient glow
+MUST NOT be animated heavily or distracting
+Accent Colors:
+Primary accent: Metallic gold #D4AF37
+Secondary glow: warm amber / soft electric gold
+Use accents for:
+Buttons
+Active states
+Hover borders
+Highlights
+Progress indicators
+Design Mood:
+“Space-grade academic interface”
+Clean, minimal, futuristic but professional
+No playful or noisy UI elements
+🧠 3. Critical Content Rule (IMPORTANT)
+REMOVE QUESTION COUNTS COMPLETELY
+Do NOT show:
+“300 questions”
+“120 MCQs”
+any numeric question counts on cards or sections
+Replace with ONLY:
+Topic name (e.g., Quantitative Reasoning)
+Access status (Free / Premium / Locked / Continue)
+This applies to:
+Subject cards
+Topic sections
+Dashboard tiles
+🧩 4. Academic Pillars Integration
+Integrate these 3 pillars into UI design subtly:
+CRITICAL THINKING
+PROBLEM SOLVING
+QUANTITATIVE REASONING
+Use them in:
+Hero section feature highlights OR
+Small UI badges OR
+Section descriptors
+Do NOT overcrowd UI.
+🧭 5. Navigation & Layout Improvements
+Make navbar:
+Sticky
+Minimal
+Smooth transitions
+Slight blur/glass effect (dark glass preferred)
+Improve layout:
+Clean card-based sections for tests
+Each card:
+Subtle gold border OR glow on hover
+Smooth hover elevation effect
+No clutter
+Ensure:
+Fast transitions between pages
+No lag or heavy animations
+⚡ 6. Performance Constraints (VERY IMPORTANT)
+Keep frontend lightweight and Replit-friendly
+DO NOT use:
+Heavy 3D libraries
+Video backgrounds
+Large image assets
+Unoptimized animation frameworks
+Use:
+Clean CSS / Tailwind only
+Lightweight transitions
+Simple gradients and shadows
+Goal: 👉 Website should load fast (<3 seconds) on Replit
+🧱 7. Code Safety Rules
+DO NOT change:
+backend logic
+API routes
+authentication system
+database schema
+question logic
+ONLY modify:
+UI components
+CSS / styling
+layout structure
+frontend rendering logic
+✨ 8. Final UX Goal
+The final result should feel like:
+A premium interstellar exam preparation platform built for elite students preparing for top universities (IBA, NED, FAST).
+It should feel:
+minimal
+intelligent
+futuristic
+highly professional
+distraction-free
