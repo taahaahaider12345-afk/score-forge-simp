@@ -1,0 +1,122 @@
+You are working inside an existing aptitude test preparation web application hosted on Replit. The website already contains separate sections for universities such as NED, FAST, IBA, etc., each with its own independent MCQ dataset and UI card on the homepage.
+Your task is to safely expand ONLY the NED University section without affecting any existing data, database structure, frontend logic, or performance.
+🎯 Objective
+Add additional MCQs ONLY inside the NED section:
+Mathematics: +150 MCQs
+English: +150 MCQs
+Physics: +150 MCQs
+Chemistry: +150 MCQs
+⚠️ These MCQs must be inserted only into the NED dataset and must NOT appear in FAST, IBA, or any other university sections.
+🧠 NED Entry Test Standard Rules
+All MCQs must strictly follow NED entrance test patterns and difficulty.
+The questions should:
+Be concept-based and analytical
+Focus on fast-solving aptitude style
+Include numerical reasoning where applicable
+Match actual NED entry-test style
+Include easy, medium, and hard difficulty levels
+Remain concise and exam-oriented
+📚 Topic Expansion Requirement (IMPORTANT)
+In addition to previously existing topics, include important NED entrance test topics that may currently be missing or underrepresented.
+Mathematics
+Include additional coverage from:
+Trigonometry
+Matrices and determinants
+Analytical geometry
+Sequences and series
+Logarithms
+Probability
+Permutations and combinations
+Functions and graphs
+Basic differentiation/integration aptitude
+Physics
+Include additional coverage from:
+Rotational motion
+Fluid dynamics
+Thermodynamics
+Electromagnetism
+Modern physics
+Optical physics
+SHM and waves
+Nuclear physics basics
+Chemistry
+Include additional coverage from:
+Organic chemistry basics
+Hydrocarbons
+Stoichiometry
+Chemical equilibrium
+Electrochemistry
+Thermochemistry
+Atomic structure
+Reaction kinetics
+English
+Include additional coverage from:
+Sentence correction
+Reading comprehension
+Vocabulary
+Synonyms/antonyms
+Error detection
+Analogies
+Grammar usage
+Sentence completion
+🔄 Batch Processing Rule (CRITICAL FOR REPLIT)
+To prevent Replit lag, crashes, or memory overload:
+Generate MCQs in batches of ONLY 25–40 questions per request
+Never generate all MCQs at once
+Each batch must be independent and append-only
+Never resend previous MCQs
+Keep outputs lightweight and optimized
+🛑 Strict Safety Constraints
+ONLY modify the NED section dataset
+Do NOT modify FAST, IBA, or any other sections
+Do NOT alter database schema
+Do NOT overwrite existing MCQs
+Do NOT delete existing records
+Do NOT reset tables or collections
+Do NOT touch authentication or user progress systems
+Do NOT modify routing or application architecture
+Maintain complete compatibility with existing structure
+📘 MCQ Format (STRICT)
+Each MCQ must contain:
+Question
+Option A
+Option B
+Option C
+Option D
+Correct Answer
+Rules:
+Exactly 4 options
+Only one correct answer
+No explanations unless explicitly requested
+Maintain the existing MCQ JSON/data structure already used by the project
+🏛️ NED Logo Integration Rules
+The website homepage already contains separate university cards/sections displayed side-by-side.
+Apply the attached NED University logo in TWO places ONLY:
+Inside the NED section page/header
+On the NED card/section shown on the homepage beside other universities
+Logo Rules:
+Use the attached NED logo image file
+Keep styling responsive and consistent with existing UI
+Logo must be frontend-only visual enhancement
+Do NOT modify backend/database for logo handling
+Do NOT redesign the homepage layout
+Preserve existing styling and responsiveness
+⚡ Performance Optimization Rules
+To ensure smooth loading and stability on Replit:
+Keep generation lightweight
+Avoid unnecessary metadata or explanations
+Limit each response to 25–40 MCQs maximum
+Do not regenerate complete datasets
+Ensure efficient append-only insertion
+Preserve fast page loading and database performance
+📦 Output Requirement
+Return ONLY:
+New NED MCQs
+Properly structured append-ready data
+Lightweight output compatible with the existing database structure
+No schema edits, no backend rewrites, no redesigns, and no modifications outside the NED section.
+🔁 Execution Plan
+Continue generating incremental batches until:
+Each subject receives an additional 150 MCQs
+All MCQs remain aligned with NED entrance test standards
+Website stability and Replit performance remain unaffected

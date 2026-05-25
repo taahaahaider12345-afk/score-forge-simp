@@ -16,6 +16,7 @@ import {
   Trophy, RotateCcw, ChevronLeft, ChevronRight, Lightbulb, Loader2,
   GraduationCap, Zap, FileText,
 } from "lucide-react";
+import nedLogo from "/ned-logo.jpg";
 
 type Question = {
   id: number;
@@ -48,6 +49,7 @@ const SECTIONS = [
   {
     href: "/fast",
     icon: GraduationCap,
+    logo: null as string | null,
     label: "FAST Entry Test",
     sub: "FAST-NUCES",
     gradient: "from-indigo-500 to-blue-600",
@@ -56,6 +58,7 @@ const SECTIONS = [
   {
     href: "/ned",
     icon: GraduationCap,
+    logo: nedLogo as string | null,
     label: "NED Entry Test",
     sub: "NED-UET Karachi",
     gradient: "from-rose-500 to-orange-500",
@@ -64,6 +67,7 @@ const SECTIONS = [
   {
     href: "/tricks",
     icon: Zap,
+    logo: null as string | null,
     label: "Math Short Tricks",
     sub: "Solve faster",
     gradient: "from-amber-500 to-orange-500",
@@ -72,6 +76,7 @@ const SECTIONS = [
   {
     href: "/formulas",
     icon: FileText,
+    logo: null as string | null,
     label: "Formula Sheets",
     sub: "Quick revision",
     gradient: "from-sky-500 to-indigo-500",
@@ -154,9 +159,13 @@ function QuizApp() {
               const Icon = s.icon;
               return (
                 <a key={s.href} href={s.href} className={`sf-card group flex flex-col items-start gap-2 p-4 ${s.border}`}>
-                  <div className={`inline-flex p-2 rounded-lg bg-gradient-to-br ${s.gradient} text-white`}>
-                    <Icon className="h-4 w-4" />
-                  </div>
+                  {s.logo ? (
+                    <img src={s.logo} alt="NED Logo" className="h-9 w-9 rounded-lg object-cover" />
+                  ) : (
+                    <div className={`inline-flex p-2 rounded-lg bg-gradient-to-br ${s.gradient} text-white`}>
+                      <Icon className="h-4 w-4" />
+                    </div>
+                  )}
                   <div>
                     <div className="text-xs font-bold text-[oklch(0.92_0.008_255)] tracking-wide">{s.label}</div>
                     <div className="text-[10px] text-[oklch(0.55_0.030_258)] mt-0.5 tracking-wide">{s.sub}</div>

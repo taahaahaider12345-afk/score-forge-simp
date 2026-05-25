@@ -6748,5 +6748,2255 @@
     ],
     "correctAnswer": "interminable",
     "explanation": "No concessions → negotiations dragged on endlessly (interminable)."
+  },
+  {
+    "id": 451,
+    "topic": "Sentence Correction",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "She don't know the answer.",
+      "She doesn't know the answer.",
+      "She not know the answer.",
+      "She do not knowing the answer."
+    ],
+    "correctAnswer": "She doesn't know the answer.",
+    "explanation": "Third-person singular present: 'does not' → 'doesn't'."
+  },
+  {
+    "id": 452,
+    "topic": "Sentence Correction",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "Neither the manager nor the employees was present.",
+      "Neither the manager nor the employees were present.",
+      "Neither the manager nor the employees is present.",
+      "Neither the manager nor employees are present."
+    ],
+    "correctAnswer": "Neither the manager nor the employees were present.",
+    "explanation": "With 'neither...nor', verb agrees with the nearer subject 'employees' (plural)."
+  },
+  {
+    "id": 453,
+    "topic": "Sentence Correction",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "Identify the correct sentence:",
+    "options": [
+      "He is one of the boys who work hard.",
+      "He is one of the boys who works hard.",
+      "He is one of the boy who work hard.",
+      "He is one of the boys who working hard."
+    ],
+    "correctAnswer": "He is one of the boys who work hard.",
+    "explanation": "'Who' refers to 'boys' (plural) → 'work' (plural verb)."
+  },
+  {
+    "id": 454,
+    "topic": "Sentence Correction",
+    "year": 2021,
+    "difficulty": "hard",
+    "question": "Choose the correctly punctuated sentence:",
+    "options": [
+      "The professor who teaches physics, is very strict.",
+      "The professor, who teaches physics, is very strict.",
+      "The professor who teaches physics is very strict.",
+      "The professor who, teaches physics, is very strict."
+    ],
+    "correctAnswer": "The professor who teaches physics is very strict.",
+    "explanation": "Restrictive relative clause: no commas needed."
+  },
+  {
+    "id": 455,
+    "topic": "Sentence Correction",
+    "year": 2020,
+    "difficulty": "easy",
+    "question": "Choose the sentence in active voice:",
+    "options": [
+      "The letter was written by her.",
+      "She wrote the letter.",
+      "The letter had been written.",
+      "It was written by her."
+    ],
+    "correctAnswer": "She wrote the letter.",
+    "explanation": "Active: subject (She) performs the action (wrote)."
+  },
+  {
+    "id": 456,
+    "topic": "Sentence Correction",
+    "year": 2019,
+    "difficulty": "medium",
+    "question": "Which sentence uses the subjunctive correctly?",
+    "options": [
+      "I wish I was taller.",
+      "I wish I am taller.",
+      "I wish I were taller.",
+      "I wish I would be taller."
+    ],
+    "correctAnswer": "I wish I were taller.",
+    "explanation": "Subjunctive mood with 'wish': use 'were' for all persons."
+  },
+  {
+    "id": 457,
+    "topic": "Error Detection",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Find the error: 'He has been working here since three years.'",
+    "options": [
+      "has been",
+      "working",
+      "since → for",
+      "here"
+    ],
+    "correctAnswer": "since → for",
+    "explanation": "'Since' is for a point in time; 'for' is for a period → 'for three years'."
+  },
+  {
+    "id": 458,
+    "topic": "Error Detection",
+    "year": 2023,
+    "difficulty": "easy",
+    "question": "Find the error: 'I am looking forward to meet you.'",
+    "options": [
+      "am",
+      "looking",
+      "forward",
+      "meet → meeting"
+    ],
+    "correctAnswer": "meet → meeting",
+    "explanation": "'Look forward to' is a phrasal verb; 'to' is a preposition → gerund needed: 'meeting'."
+  },
+  {
+    "id": 459,
+    "topic": "Error Detection",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "Find the error: 'The news are very shocking.'",
+    "options": [
+      "The",
+      "news → news is",
+      "very",
+      "shocking"
+    ],
+    "correctAnswer": "news → news is",
+    "explanation": "'News' is an uncountable noun → singular verb: 'The news is very shocking'."
+  },
+  {
+    "id": 460,
+    "topic": "Error Detection",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "Find the error: 'Each of the students have submitted their assignments.'",
+    "options": [
+      "Each",
+      "students",
+      "have → has",
+      "their → his or her"
+    ],
+    "correctAnswer": "have → has",
+    "explanation": "'Each' is singular → 'has' (singular verb)."
+  },
+  {
+    "id": 461,
+    "topic": "Error Detection",
+    "year": 2020,
+    "difficulty": "medium",
+    "question": "Find the error: 'She is elder than her brother.'",
+    "options": [
+      "She",
+      "is",
+      "elder → older",
+      "than"
+    ],
+    "correctAnswer": "elder → older",
+    "explanation": "'Elder' is used for family members without 'than'; with 'than' use 'older'."
+  },
+  {
+    "id": 462,
+    "topic": "Error Detection",
+    "year": 2019,
+    "difficulty": "hard",
+    "question": "Find the error: 'Scarcely had he arrived when the meeting began.'",
+    "options": [
+      "Scarcely",
+      "had he arrived",
+      "when → than",
+      "the meeting began"
+    ],
+    "correctAnswer": "when → than",
+    "explanation": "'Scarcely/hardly...than' is the correct construction (not 'when')."
+  },
+  {
+    "id": 463,
+    "topic": "Vocabulary",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "The antonym of 'benevolent' is:",
+    "options": [
+      "Malevolent",
+      "Generous",
+      "Kind",
+      "Charitable"
+    ],
+    "correctAnswer": "Malevolent",
+    "explanation": "Benevolent = well-meaning; malevolent = having evil intentions."
+  },
+  {
+    "id": 464,
+    "topic": "Vocabulary",
+    "year": 2023,
+    "difficulty": "easy",
+    "question": "The word 'verbose' means:",
+    "options": [
+      "Using too many words",
+      "Very brief",
+      "Highly accurate",
+      "Extremely quiet"
+    ],
+    "correctAnswer": "Using too many words",
+    "explanation": "Verbose = using more words than needed; wordy."
+  },
+  {
+    "id": 465,
+    "topic": "Vocabulary",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "'Sycophant' refers to a person who:",
+    "options": [
+      "Flatters to gain favour",
+      "Speaks truthfully",
+      "Leads others bravely",
+      "Works diligently"
+    ],
+    "correctAnswer": "Flatters to gain favour",
+    "explanation": "Sycophant = a person who acts obsequiously to gain advantage."
+  },
+  {
+    "id": 466,
+    "topic": "Vocabulary",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "'Ephemeral' means:",
+    "options": [
+      "Short-lived",
+      "Permanent",
+      "Colourful",
+      "Powerful"
+    ],
+    "correctAnswer": "Short-lived",
+    "explanation": "Ephemeral = lasting for a very short time."
+  },
+  {
+    "id": 467,
+    "topic": "Vocabulary",
+    "year": 2020,
+    "difficulty": "hard",
+    "question": "'Loquacious' is the synonym of:",
+    "options": [
+      "Garrulous",
+      "Taciturn",
+      "Reticent",
+      "Silent"
+    ],
+    "correctAnswer": "Garrulous",
+    "explanation": "Both loquacious and garrulous mean excessively talkative."
+  },
+  {
+    "id": 468,
+    "topic": "Vocabulary",
+    "year": 2019,
+    "difficulty": "medium",
+    "question": "Synonym of 'ostentatious':",
+    "options": [
+      "Showy",
+      "Modest",
+      "Simple",
+      "Plain"
+    ],
+    "correctAnswer": "Showy",
+    "explanation": "Ostentatious = designed to impress; showy, pretentious."
+  },
+  {
+    "id": 469,
+    "topic": "Grammar",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "'Despite ______ hard, he failed.' Choose correct form:",
+    "options": [
+      "studying",
+      "studied",
+      "to study",
+      "study"
+    ],
+    "correctAnswer": "studying",
+    "explanation": "After prepositions (despite = 'in spite of') use gerund (-ing form)."
+  },
+  {
+    "id": 470,
+    "topic": "Grammar",
+    "year": 2023,
+    "difficulty": "easy",
+    "question": "'The dog ______ I saw was a German Shepherd.' Correct relative pronoun:",
+    "options": [
+      "that",
+      "who",
+      "whom",
+      "whose"
+    ],
+    "correctAnswer": "that",
+    "explanation": "'That' (or 'which') is used for animals; 'who' is for people."
+  },
+  {
+    "id": 471,
+    "topic": "Grammar",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "'Had I known, I ______ gone.' Correct form:",
+    "options": [
+      "would have",
+      "will have",
+      "would",
+      "shall have"
+    ],
+    "correctAnswer": "would have",
+    "explanation": "Third conditional: 'Had I known (=if I had known), I would have gone'."
+  },
+  {
+    "id": 472,
+    "topic": "Grammar",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "Which is a dangling modifier? ",
+    "options": [
+      "Walking down the street, a dog barked at me.",
+      "While I was walking, a dog barked at me.",
+      "A dog barked at me as I walked.",
+      "I was walking when a dog barked."
+    ],
+    "correctAnswer": "Walking down the street, a dog barked at me.",
+    "explanation": "'Walking down the street' should modify the subject — here it incorrectly modifies 'a dog'."
+  },
+  {
+    "id": 473,
+    "topic": "Grammar",
+    "year": 2020,
+    "difficulty": "easy",
+    "question": "'Fewer' is used for:",
+    "options": [
+      "Countable nouns",
+      "Uncountable nouns",
+      "Abstract nouns",
+      "Both countable and uncountable"
+    ],
+    "correctAnswer": "Countable nouns",
+    "explanation": "Fewer = for countable (fewer books); Less = for uncountable (less water)."
+  },
+  {
+    "id": 474,
+    "topic": "Grammar",
+    "year": 2019,
+    "difficulty": "medium",
+    "question": "'He is ______ honest man.' Choose correct article:",
+    "options": [
+      "an",
+      "a",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "an",
+    "explanation": "'Honest' starts with silent 'h' (vowel sound) → use 'an'."
+  },
+  {
+    "id": 475,
+    "topic": "Vocabulary",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Antonym of 'tranquil' is:",
+    "options": [
+      "Turbulent",
+      "Calm",
+      "Serene",
+      "Peaceful"
+    ],
+    "correctAnswer": "Turbulent",
+    "explanation": "Tranquil = calm and peaceful; antonym = turbulent (disturbed)."
+  },
+  {
+    "id": 476,
+    "topic": "Vocabulary",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Synonym of 'exacerbate' is:",
+    "options": [
+      "Worsen",
+      "Improve",
+      "Cure",
+      "Solve"
+    ],
+    "correctAnswer": "Worsen",
+    "explanation": "Exacerbate = make something worse."
+  },
+  {
+    "id": 477,
+    "topic": "Vocabulary",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "Antonym of 'penurious' is:",
+    "options": [
+      "Wealthy",
+      "Poor",
+      "Miserly",
+      "Thrifty"
+    ],
+    "correctAnswer": "Wealthy",
+    "explanation": "Penurious = extremely poor; antonym = wealthy/affluent."
+  },
+  {
+    "id": 478,
+    "topic": "Vocabulary",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "Synonym of 'pernicious':",
+    "options": [
+      "Harmful",
+      "Beneficial",
+      "Helpful",
+      "Innocent"
+    ],
+    "correctAnswer": "Harmful",
+    "explanation": "Pernicious = having a harmful effect, especially gradually."
+  },
+  {
+    "id": 479,
+    "topic": "Vocabulary",
+    "year": 2020,
+    "difficulty": "easy",
+    "question": "Antonym of 'diligent':",
+    "options": [
+      "Lazy",
+      "Hardworking",
+      "Careful",
+      "Thorough"
+    ],
+    "correctAnswer": "Lazy",
+    "explanation": "Diligent = hardworking and careful; antonym = lazy."
+  },
+  {
+    "id": 480,
+    "topic": "Vocabulary",
+    "year": 2019,
+    "difficulty": "medium",
+    "question": "Synonym of 'gregarious':",
+    "options": [
+      "Sociable",
+      "Reserved",
+      "Shy",
+      "Introverted"
+    ],
+    "correctAnswer": "Sociable",
+    "explanation": "Gregarious = fond of company; sociable."
+  },
+  {
+    "id": 481,
+    "topic": "Sentence Completion",
+    "year": 2024,
+    "difficulty": "hard",
+    "question": "His ______ manner alienated colleagues who found him arrogant and unapproachable.",
+    "options": [
+      "supercilious",
+      "humble",
+      "gregarious",
+      "affable"
+    ],
+    "correctAnswer": "supercilious",
+    "explanation": "Supercilious = behaving as if one is superior; arrogant."
+  },
+  {
+    "id": 482,
+    "topic": "Sentence Completion",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "The scientist's theory, though ______ at first, was later proven by experiment.",
+    "options": [
+      "contentious",
+      "obvious",
+      "accepted",
+      "celebrated"
+    ],
+    "correctAnswer": "contentious",
+    "explanation": "A theory first disputed (contentious) then later proven fits the contrast."
+  },
+  {
+    "id": 483,
+    "topic": "Sentence Completion",
+    "year": 2022,
+    "difficulty": "easy",
+    "question": "The marathon runner displayed extraordinary ______, finishing the race despite exhaustion.",
+    "options": [
+      "perseverance",
+      "timidity",
+      "indifference",
+      "carelessness"
+    ],
+    "correctAnswer": "perseverance",
+    "explanation": "Continuing despite exhaustion shows perseverance (persistence)."
+  },
+  {
+    "id": 484,
+    "topic": "Sentence Completion",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "The committee's decision was ______ — no one had anticipated such a drastic change.",
+    "options": [
+      "unprecedented",
+      "predictable",
+      "routine",
+      "expected"
+    ],
+    "correctAnswer": "unprecedented",
+    "explanation": "Unprecedented = never done before; surprising."
+  },
+  {
+    "id": 485,
+    "topic": "Sentence Completion",
+    "year": 2020,
+    "difficulty": "hard",
+    "question": "Despite his ______ schedule, the CEO always found time for charitable work.",
+    "options": [
+      "gruelling",
+      "leisurely",
+      "flexible",
+      "relaxed"
+    ],
+    "correctAnswer": "gruelling",
+    "explanation": "'Despite' implies difficulty → gruelling (exhausting) schedule is contrasted with finding time."
+  },
+  {
+    "id": 486,
+    "topic": "Analogies",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Doctor : Hospital :: Teacher : ____",
+    "options": [
+      "School",
+      "Student",
+      "Book",
+      "Lecture"
+    ],
+    "correctAnswer": "School",
+    "explanation": "A doctor works in a hospital; a teacher works in a school."
+  },
+  {
+    "id": 487,
+    "topic": "Analogies",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Hunger : Food :: Thirst : ____",
+    "options": [
+      "Water",
+      "Drink",
+      "Liquid",
+      "Ocean"
+    ],
+    "correctAnswer": "Water",
+    "explanation": "Hunger is remedied by food; thirst is remedied by water."
+  },
+  {
+    "id": 488,
+    "topic": "Analogies",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "Prolix : Brevity :: Penurious : ____",
+    "options": [
+      "Generosity",
+      "Poverty",
+      "Miserliness",
+      "Frugality"
+    ],
+    "correctAnswer": "Generosity",
+    "explanation": "Prolix (wordy) is the opposite of brevity; penurious (miserly) opposite of generosity."
+  },
+  {
+    "id": 489,
+    "topic": "Analogies",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "Petal : Flower :: Leaf : ____",
+    "options": [
+      "Tree",
+      "Trunk",
+      "Root",
+      "Branch"
+    ],
+    "correctAnswer": "Tree",
+    "explanation": "A petal is part of a flower; a leaf is part of a tree."
+  },
+  {
+    "id": 490,
+    "topic": "Analogies",
+    "year": 2020,
+    "difficulty": "easy",
+    "question": "Knife : Cut :: Pen : ____",
+    "options": [
+      "Write",
+      "Draw",
+      "Print",
+      "Sketch"
+    ],
+    "correctAnswer": "Write",
+    "explanation": "A knife is a tool for cutting; a pen is a tool for writing."
+  },
+  {
+    "id": 491,
+    "topic": "Grammar",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Choose the plural of 'criterion':",
+    "options": [
+      "Criteria",
+      "Criterions",
+      "Criterion",
+      "Criterias"
+    ],
+    "correctAnswer": "Criteria",
+    "explanation": "Criterion (Greek origin): plural = criteria."
+  },
+  {
+    "id": 492,
+    "topic": "Grammar",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "'She speaks English fluently.' The underlined word is a/an:",
+    "options": [
+      "Adverb",
+      "Adjective",
+      "Noun",
+      "Preposition"
+    ],
+    "correctAnswer": "Adverb",
+    "explanation": "'Fluently' modifies the verb 'speaks' → adverb."
+  },
+  {
+    "id": 493,
+    "topic": "Grammar",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "Choose the correct conditional: 'If I ______ a millionaire, I would donate to charity.'",
+    "options": [
+      "were",
+      "am",
+      "would be",
+      "will be"
+    ],
+    "correctAnswer": "were",
+    "explanation": "Second conditional (hypothetical present): 'If I were… I would…'"
+  },
+  {
+    "id": 494,
+    "topic": "Grammar",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "'The book ______ I bought is very interesting.' Correct relative pronoun:",
+    "options": [
+      "that",
+      "who",
+      "whom",
+      "whose"
+    ],
+    "correctAnswer": "that",
+    "explanation": "'That' (or 'which') refers to things (non-person antecedent 'book')."
+  },
+  {
+    "id": 495,
+    "topic": "Grammar",
+    "year": 2020,
+    "difficulty": "easy",
+    "question": "Identify the preposition: 'She sat beside the window.'",
+    "options": [
+      "beside",
+      "sat",
+      "She",
+      "window"
+    ],
+    "correctAnswer": "beside",
+    "explanation": "'Beside' shows position/relation → preposition."
+  },
+  {
+    "id": 496,
+    "topic": "Grammar",
+    "year": 2019,
+    "difficulty": "medium",
+    "question": "Which sentence is in passive voice?",
+    "options": [
+      "The cake was eaten by the children.",
+      "The children ate the cake.",
+      "Children love cake.",
+      "She baked a cake."
+    ],
+    "correctAnswer": "The cake was eaten by the children.",
+    "explanation": "Passive: object becomes subject; 'was eaten' = past passive."
+  },
+  {
+    "id": 497,
+    "topic": "Grammar",
+    "year": 2018,
+    "difficulty": "hard",
+    "question": "'No sooner ______ she left than it began to rain.' Correct form:",
+    "options": [
+      "had",
+      "has",
+      "did",
+      "was"
+    ],
+    "correctAnswer": "had",
+    "explanation": "'No sooner had + subject + past participle' → 'No sooner had she left…'"
+  },
+  {
+    "id": 498,
+    "topic": "Vocabulary",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "'Ameliorate' means:",
+    "options": [
+      "Make better",
+      "Make worse",
+      "Ignore",
+      "Destroy"
+    ],
+    "correctAnswer": "Make better",
+    "explanation": "Ameliorate = improve a bad situation."
+  },
+  {
+    "id": 499,
+    "topic": "Vocabulary",
+    "year": 2023,
+    "difficulty": "hard",
+    "question": "'Perspicacious' means:",
+    "options": [
+      "Having a ready insight; shrewd",
+      "Transparent",
+      "Pessimistic",
+      "Talkative"
+    ],
+    "correctAnswer": "Having a ready insight; shrewd",
+    "explanation": "Perspicacious = having a clear understanding; perceptive and astute."
+  },
+  {
+    "id": 500,
+    "topic": "Vocabulary",
+    "year": 2022,
+    "difficulty": "easy",
+    "question": "Synonym of 'arduous':",
+    "options": [
+      "Difficult",
+      "Easy",
+      "Enjoyable",
+      "Quick"
+    ],
+    "correctAnswer": "Difficult",
+    "explanation": "Arduous = involving a lot of effort; difficult and tiring."
+  },
+  {
+    "id": 501,
+    "topic": "Vocabulary",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "'Recalcitrant' describes someone who is:",
+    "options": [
+      "Stubbornly uncooperative",
+      "Very helpful",
+      "Extremely shy",
+      "Highly organised"
+    ],
+    "correctAnswer": "Stubbornly uncooperative",
+    "explanation": "Recalcitrant = uncooperative; resisting authority or control."
+  },
+  {
+    "id": 502,
+    "topic": "Vocabulary",
+    "year": 2020,
+    "difficulty": "hard",
+    "question": "'Tautology' means:",
+    "options": [
+      "Unnecessary repetition of the same idea",
+      "Logical contradiction",
+      "Brief statement",
+      "Complex argument"
+    ],
+    "correctAnswer": "Unnecessary repetition of the same idea",
+    "explanation": "E.g., 'free gift' — a gift is by definition free; both words mean the same."
+  },
+  {
+    "id": 503,
+    "topic": "Vocabulary",
+    "year": 2019,
+    "difficulty": "medium",
+    "question": "Antonym of 'laconic':",
+    "options": [
+      "Verbose",
+      "Brief",
+      "Silent",
+      "Concise"
+    ],
+    "correctAnswer": "Verbose",
+    "explanation": "Laconic = brief in speech; antonym = verbose (using too many words)."
+  },
+  {
+    "id": 504,
+    "topic": "Vocabulary",
+    "year": 2018,
+    "difficulty": "easy",
+    "question": "Synonym of 'ponder':",
+    "options": [
+      "Think deeply",
+      "Ignore",
+      "Decide quickly",
+      "Forget"
+    ],
+    "correctAnswer": "Think deeply",
+    "explanation": "Ponder = think about something carefully."
+  },
+  {
+    "id": 505,
+    "topic": "Sentence Completion",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "The scientist was ______ about her discovery, sharing it with everyone.",
+    "options": [
+      "enthusiastic",
+      "reluctant",
+      "indifferent",
+      "hesitant"
+    ],
+    "correctAnswer": "enthusiastic",
+    "explanation": "Sharing with everyone shows enthusiasm."
+  },
+  {
+    "id": 506,
+    "topic": "Sentence Completion",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "His ______ use of data strengthened his argument considerably.",
+    "options": [
+      "judicious",
+      "careless",
+      "random",
+      "excessive"
+    ],
+    "correctAnswer": "judicious",
+    "explanation": "Data that strengthens argument is used judiciously (with good judgement)."
+  },
+  {
+    "id": 507,
+    "topic": "Sentence Completion",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "The treaty was seen as ______, granting neither side what it had sought.",
+    "options": [
+      "inconclusive",
+      "definitive",
+      "decisive",
+      "binding"
+    ],
+    "correctAnswer": "inconclusive",
+    "explanation": "If neither side gets what it sought, the treaty is inconclusive."
+  },
+  {
+    "id": 508,
+    "topic": "Sentence Completion",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "The politician's speech was ______, full of empty promises and little substance.",
+    "options": [
+      "hollow",
+      "sincere",
+      "profound",
+      "moving"
+    ],
+    "correctAnswer": "hollow",
+    "explanation": "Empty promises → hollow (lacking real significance)."
+  },
+  {
+    "id": 509,
+    "topic": "Sentence Completion",
+    "year": 2020,
+    "difficulty": "easy",
+    "question": "The charity raised ______ amounts of money to build a new hospital.",
+    "options": [
+      "substantial",
+      "trivial",
+      "negligible",
+      "minimal"
+    ],
+    "correctAnswer": "substantial",
+    "explanation": "Enough to build a hospital = substantial amount."
+  },
+  {
+    "id": 510,
+    "topic": "Error Detection",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Find the error: 'Everyone have their own opinion.'",
+    "options": [
+      "Everyone",
+      "have → has",
+      "their",
+      "own opinion"
+    ],
+    "correctAnswer": "have → has",
+    "explanation": "'Everyone' = singular → 'has'."
+  },
+  {
+    "id": 511,
+    "topic": "Error Detection",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Find the error: 'He is more smarter than his brother.'",
+    "options": [
+      "He is",
+      "more → delete 'more'",
+      "smarter",
+      "his brother"
+    ],
+    "correctAnswer": "more → delete 'more'",
+    "explanation": "'Smarter' already comparative; 'more smarter' is double comparative (incorrect)."
+  },
+  {
+    "id": 512,
+    "topic": "Error Detection",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "Find the error: 'The committee have reached their decision.'",
+    "options": [
+      "The committee",
+      "have → has",
+      "reached",
+      "their → its"
+    ],
+    "correctAnswer": "have → has",
+    "explanation": "In formal usage, 'committee' is treated as singular → 'has reached its decision'."
+  },
+  {
+    "id": 513,
+    "topic": "Error Detection",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "Find the error: 'I could not help but wonder that what he meant.'",
+    "options": [
+      "could not",
+      "help but wonder",
+      "that what → what",
+      "he meant"
+    ],
+    "correctAnswer": "that what → what",
+    "explanation": "'Wonder what he meant' — 'that' is redundant here."
+  },
+  {
+    "id": 514,
+    "topic": "Analogies",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Painter : Canvas :: Sculptor : ____",
+    "options": [
+      "Marble",
+      "Paint",
+      "Brush",
+      "Gallery"
+    ],
+    "correctAnswer": "Marble",
+    "explanation": "A painter works on canvas; a sculptor works in marble (or clay)."
+  },
+  {
+    "id": 515,
+    "topic": "Analogies",
+    "year": 2023,
+    "difficulty": "hard",
+    "question": "Mendacious : Truth :: Perfidious : ____",
+    "options": [
+      "Loyalty",
+      "Dishonesty",
+      "Cruelty",
+      "Anger"
+    ],
+    "correctAnswer": "Loyalty",
+    "explanation": "Mendacious = lacking truth; perfidious = lacking loyalty (treacherous)."
+  },
+  {
+    "id": 516,
+    "topic": "Analogies",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "Opaque : Light :: Deaf : ____",
+    "options": [
+      "Sound",
+      "Sight",
+      "Touch",
+      "Smell"
+    ],
+    "correctAnswer": "Sound",
+    "explanation": "Opaque does not let light through; deaf cannot perceive sound."
+  },
+  {
+    "id": 517,
+    "topic": "Analogies",
+    "year": 2021,
+    "difficulty": "easy",
+    "question": "Chapter : Book :: Act : ____",
+    "options": [
+      "Play",
+      "Scene",
+      "Character",
+      "Stage"
+    ],
+    "correctAnswer": "Play",
+    "explanation": "A chapter is a division of a book; an act is a division of a play."
+  },
+  {
+    "id": 518,
+    "topic": "Analogies",
+    "year": 2020,
+    "difficulty": "hard",
+    "question": "Taciturn : Words :: Parsimonious : ____",
+    "options": [
+      "Money",
+      "Food",
+      "Time",
+      "Work"
+    ],
+    "correctAnswer": "Money",
+    "explanation": "Taciturn = sparing with words; parsimonious = sparing with money (miserly)."
+  },
+  {
+    "id": 519,
+    "topic": "Analogies",
+    "year": 2019,
+    "difficulty": "medium",
+    "question": "Marathon : Running :: Regatta : ____",
+    "options": [
+      "Boat racing",
+      "Swimming",
+      "Cycling",
+      "Wrestling"
+    ],
+    "correctAnswer": "Boat racing",
+    "explanation": "Marathon is a long-distance running race; regatta is a boat/rowing race event."
+  },
+  {
+    "id": 520,
+    "topic": "Sentence Correction",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Select the correct sentence:",
+    "options": [
+      "He played good in the match.",
+      "He played well in the match.",
+      "He played goodly in the match.",
+      "He did play good in the match."
+    ],
+    "correctAnswer": "He played well in the match.",
+    "explanation": "'Well' is the adverb form (modifies verb 'played'); 'good' is adjective."
+  },
+  {
+    "id": 521,
+    "topic": "Sentence Correction",
+    "year": 2023,
+    "difficulty": "hard",
+    "question": "Choose the sentence with correct agreement:",
+    "options": [
+      "A number of students was absent.",
+      "The number of students was small.",
+      "A number of students were absent.",
+      "Both B and C are correct."
+    ],
+    "correctAnswer": "Both B and C are correct.",
+    "explanation": "'The number' = singular ('was'); 'A number of' = plural ('were absent')."
+  },
+  {
+    "id": 522,
+    "topic": "Sentence Correction",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "Between you and I, this is wrong.",
+      "Between you and me, this is wrong.",
+      "Between you and me, this wrong.",
+      "Between you and I, this wrong."
+    ],
+    "correctAnswer": "Between you and me, this is wrong.",
+    "explanation": "Preposition 'between' takes object pronoun → 'me', not 'I'."
+  },
+  {
+    "id": 523,
+    "topic": "Sentence Correction",
+    "year": 2021,
+    "difficulty": "easy",
+    "question": "Which is correct?",
+    "options": [
+      "Its raining outside.",
+      "It's raining outside.",
+      "Its' raining outside.",
+      "It rain outside."
+    ],
+    "correctAnswer": "It's raining outside.",
+    "explanation": "'It's' = 'it is' (contraction); 'its' = possessive."
+  },
+  {
+    "id": 524,
+    "topic": "Vocabulary",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "'Pragmatic' means:",
+    "options": [
+      "Dealing with things practically",
+      "Idealistic",
+      "Theoretical",
+      "Pessimistic"
+    ],
+    "correctAnswer": "Dealing with things practically",
+    "explanation": "Pragmatic = dealing with problems in a practical way rather than theoretically."
+  },
+  {
+    "id": 525,
+    "topic": "Vocabulary",
+    "year": 2023,
+    "difficulty": "hard",
+    "question": "'Inveterate' means:",
+    "options": [
+      "Having a habit too long established to change",
+      "Newly formed",
+      "Temporary",
+      "Flexible"
+    ],
+    "correctAnswer": "Having a habit too long established to change",
+    "explanation": "Inveterate = having a habit or activity for a long time, deeply ingrained."
+  },
+  {
+    "id": 526,
+    "topic": "Grammar",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "'Whom did you call?' — 'Whom' is used because it is the ______ of the verb:",
+    "options": [
+      "Object",
+      "Subject",
+      "Complement",
+      "Modifier"
+    ],
+    "correctAnswer": "Object",
+    "explanation": "Whom = objective case pronoun (object of 'call')."
+  },
+  {
+    "id": 527,
+    "topic": "Grammar",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Choose the sentence with correct use of apostrophe:",
+    "options": [
+      "The dogs tail was wagging.",
+      "The dog's tail was wagging.",
+      "The dogs' tail was wagging.",
+      "The dog tail's was wagging."
+    ],
+    "correctAnswer": "The dog's tail was wagging.",
+    "explanation": "Singular possessive: dog's (one dog's tail)."
+  },
+  {
+    "id": 528,
+    "topic": "Grammar",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "'She suggested that he ______ the doctor immediately.' Correct form:",
+    "options": [
+      "sees",
+      "see",
+      "would see",
+      "saw"
+    ],
+    "correctAnswer": "see",
+    "explanation": "'Suggest that' + subjunctive: bare infinitive without inflection → 'see'."
+  },
+  {
+    "id": 529,
+    "topic": "Grammar",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "Which is a gerund phrase? ",
+    "options": [
+      "Running every morning keeps him fit.",
+      "He runs every morning.",
+      "He will run a marathon.",
+      "The running man stopped."
+    ],
+    "correctAnswer": "Running every morning keeps him fit.",
+    "explanation": "'Running every morning' acts as the subject (noun function) → gerund phrase."
+  },
+  {
+    "id": 530,
+    "topic": "Grammar",
+    "year": 2020,
+    "difficulty": "easy",
+    "question": "'He is the tallest in the class.' The superlative adjective is:",
+    "options": [
+      "tallest",
+      "taller",
+      "tall",
+      "most tall"
+    ],
+    "correctAnswer": "tallest",
+    "explanation": "Superlative: -est form comparing all members of a group."
+  },
+  {
+    "id": 531,
+    "topic": "Grammar",
+    "year": 2019,
+    "difficulty": "medium",
+    "question": "Choose the sentence with correct tense sequence:",
+    "options": [
+      "After she had finished eating, she washed the dishes.",
+      "After she finished eating, she had washed the dishes.",
+      "After she has finished eating, she washed.",
+      "She washed when she finished eating."
+    ],
+    "correctAnswer": "After she had finished eating, she washed the dishes.",
+    "explanation": "Past perfect (had finished) → simple past (washed); sequence of events."
+  },
+  {
+    "id": 532,
+    "topic": "Grammar",
+    "year": 2018,
+    "difficulty": "hard",
+    "question": "Identify the absolute phrase: ",
+    "options": [
+      "The weather being cold, we stayed indoors.",
+      "We stayed because it was cold.",
+      "When it was cold, we stayed indoors.",
+      "It was cold and we stayed."
+    ],
+    "correctAnswer": "The weather being cold, we stayed indoors.",
+    "explanation": "Absolute phrase: noun + participle ('The weather being cold') modifying whole sentence."
+  },
+  {
+    "id": 533,
+    "topic": "Vocabulary",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Synonym of 'benign':",
+    "options": [
+      "Harmless",
+      "Dangerous",
+      "Malicious",
+      "Severe"
+    ],
+    "correctAnswer": "Harmless",
+    "explanation": "Benign = gentle, not harmful."
+  },
+  {
+    "id": 534,
+    "topic": "Vocabulary",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "'Equivocal' means:",
+    "options": [
+      "Ambiguous, open to more than one interpretation",
+      "Absolutely clear",
+      "Completely false",
+      "Highly exaggerated"
+    ],
+    "correctAnswer": "Ambiguous, open to more than one interpretation",
+    "explanation": "Equivocal = unclear, uncertain, having more than one possible meaning."
+  },
+  {
+    "id": 535,
+    "topic": "Vocabulary",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "'Tendentious' means:",
+    "options": [
+      "Promoting a particular cause; biased",
+      "Absolutely fair",
+      "Deliberately vague",
+      "Unnecessarily long"
+    ],
+    "correctAnswer": "Promoting a particular cause; biased",
+    "explanation": "Tendentious = promoting a particular point of view; not impartial."
+  },
+  {
+    "id": 536,
+    "topic": "Vocabulary",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "Antonym of 'magnanimous':",
+    "options": [
+      "Petty",
+      "Generous",
+      "Noble",
+      "Forgiving"
+    ],
+    "correctAnswer": "Petty",
+    "explanation": "Magnanimous = generous, forgiving; antonym = petty (small-minded)."
+  },
+  {
+    "id": 537,
+    "topic": "Vocabulary",
+    "year": 2020,
+    "difficulty": "easy",
+    "question": "Synonym of 'immaculate':",
+    "options": [
+      "Spotless",
+      "Dirty",
+      "Dull",
+      "Rough"
+    ],
+    "correctAnswer": "Spotless",
+    "explanation": "Immaculate = perfectly clean; spotless."
+  },
+  {
+    "id": 538,
+    "topic": "Vocabulary",
+    "year": 2019,
+    "difficulty": "hard",
+    "question": "'Lachrymose' describes someone who is:",
+    "options": [
+      "Given to weeping",
+      "Extremely happy",
+      "Very talkative",
+      "Highly energetic"
+    ],
+    "correctAnswer": "Given to weeping",
+    "explanation": "Lachrymose = tearful; tending to cry easily."
+  },
+  {
+    "id": 539,
+    "topic": "Vocabulary",
+    "year": 2018,
+    "difficulty": "medium",
+    "question": "'Ambivalent' means:",
+    "options": [
+      "Having mixed feelings",
+      "Absolutely certain",
+      "Very enthusiastic",
+      "Completely opposed"
+    ],
+    "correctAnswer": "Having mixed feelings",
+    "explanation": "Ambivalent = having contradictory feelings about something simultaneously."
+  },
+  {
+    "id": 540,
+    "topic": "Sentence Completion",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "The professor's explanation was so ______ that even the weakest students understood.",
+    "options": [
+      "lucid",
+      "obscure",
+      "confusing",
+      "technical"
+    ],
+    "correctAnswer": "lucid",
+    "explanation": "If even weak students understood, explanation was lucid (clearly expressed)."
+  },
+  {
+    "id": 541,
+    "topic": "Sentence Completion",
+    "year": 2023,
+    "difficulty": "hard",
+    "question": "His ______ attitude toward failure made him resilient — he saw it as a lesson, not a setback.",
+    "options": [
+      "philosophical",
+      "defeatist",
+      "pessimistic",
+      "volatile"
+    ],
+    "correctAnswer": "philosophical",
+    "explanation": "Treating failure as a lesson (calmly, thoughtfully) = philosophical attitude."
+  },
+  {
+    "id": 542,
+    "topic": "Sentence Completion",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "The new regulations were ______, applying to every business regardless of size.",
+    "options": [
+      "sweeping",
+      "selective",
+      "lenient",
+      "optional"
+    ],
+    "correctAnswer": "sweeping",
+    "explanation": "'Every business regardless of size' → broad, sweeping regulations."
+  },
+  {
+    "id": 543,
+    "topic": "Sentence Completion",
+    "year": 2021,
+    "difficulty": "easy",
+    "question": "The detective found ______ evidence against the suspect — the case was open and shut.",
+    "options": [
+      "overwhelming",
+      "insufficient",
+      "circumstantial",
+      "ambiguous"
+    ],
+    "correctAnswer": "overwhelming",
+    "explanation": "'Open and shut' means clear-cut → overwhelming (conclusive) evidence."
+  },
+  {
+    "id": 544,
+    "topic": "Error Detection",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Find the error: 'The data shows that sales have increased.'",
+    "options": [
+      "The",
+      "data shows → data show",
+      "that",
+      "sales have increased"
+    ],
+    "correctAnswer": "data shows → data show",
+    "explanation": "'Data' is the plural of 'datum' → 'data show' (though 'data shows' is now acceptable in informal use; NED exams use formal grammar)."
+  },
+  {
+    "id": 545,
+    "topic": "Error Detection",
+    "year": 2023,
+    "difficulty": "easy",
+    "question": "Find the error: 'I have seen him yesterday.'",
+    "options": [
+      "I",
+      "have seen → saw",
+      "him",
+      "yesterday"
+    ],
+    "correctAnswer": "have seen → saw",
+    "explanation": "'Yesterday' = specific past time → simple past required: 'I saw him yesterday'."
+  },
+  {
+    "id": 546,
+    "topic": "Error Detection",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "Find the error: 'Between the three candidates, Ali is the better choice.'",
+    "options": [
+      "Between → Among",
+      "the three",
+      "Ali is",
+      "better → best"
+    ],
+    "correctAnswer": "better → best",
+    "explanation": "Comparing three or more: superlative 'best' (not comparative 'better')."
+  },
+  {
+    "id": 547,
+    "topic": "Error Detection",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "Find the error: 'She is too young for going alone.'",
+    "options": [
+      "She is",
+      "too young",
+      "for going → to go",
+      "alone"
+    ],
+    "correctAnswer": "for going → to go",
+    "explanation": "'Too + adjective + to + infinitive': 'too young to go alone'."
+  },
+  {
+    "id": 548,
+    "topic": "Analogies",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Cartographer : Maps :: Lexicographer : ____",
+    "options": [
+      "Dictionaries",
+      "Grammar",
+      "Literature",
+      "History"
+    ],
+    "correctAnswer": "Dictionaries",
+    "explanation": "A cartographer makes maps; a lexicographer compiles dictionaries."
+  },
+  {
+    "id": 549,
+    "topic": "Analogies",
+    "year": 2023,
+    "difficulty": "hard",
+    "question": "Enervate : Vitality :: Erode : ____",
+    "options": [
+      "Strength",
+      "Water",
+      "Stone",
+      "Speed"
+    ],
+    "correctAnswer": "Strength",
+    "explanation": "Enervate drains vitality (energy); erode gradually reduces strength/material."
+  },
+  {
+    "id": 550,
+    "topic": "Analogies",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "Obsequious : Servile :: Vociferous : ____",
+    "options": [
+      "Clamorous",
+      "Quiet",
+      "Meek",
+      "Passive"
+    ],
+    "correctAnswer": "Clamorous",
+    "explanation": "Obsequious and servile are synonyms; vociferous and clamorous both mean loud/insistent."
+  },
+  {
+    "id": 551,
+    "topic": "Analogies",
+    "year": 2021,
+    "difficulty": "easy",
+    "question": "Pen : Writer :: Scalpel : ____",
+    "options": [
+      "Surgeon",
+      "Patient",
+      "Hospital",
+      "Medicine"
+    ],
+    "correctAnswer": "Surgeon",
+    "explanation": "A pen is the tool of a writer; a scalpel is the tool of a surgeon."
+  },
+  {
+    "id": 552,
+    "topic": "Analogies",
+    "year": 2020,
+    "difficulty": "hard",
+    "question": "Sanguine : Pessimistic :: Frugal : ____",
+    "options": [
+      "Extravagant",
+      "Thrifty",
+      "Careful",
+      "Economical"
+    ],
+    "correctAnswer": "Extravagant",
+    "explanation": "Sanguine (optimistic) ↔ pessimistic; frugal (economical) ↔ extravagant (wasteful)."
+  },
+  {
+    "id": 553,
+    "topic": "Sentence Correction",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Choose the correct form: 'I ______ to the market yesterday.'",
+    "options": [
+      "went",
+      "go",
+      "have gone",
+      "will go"
+    ],
+    "correctAnswer": "went",
+    "explanation": "'Yesterday' = specific past → simple past: 'went'."
+  },
+  {
+    "id": 554,
+    "topic": "Sentence Correction",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "Neither of the boys have done their homework.",
+      "Neither of the boys has done his homework.",
+      "Neither of the boys have done his homework.",
+      "Neither of the boys has done their homework."
+    ],
+    "correctAnswer": "Neither of the boys has done his homework.",
+    "explanation": "'Neither of' + singular verb ('has'); traditional formal grammar: singular pronoun 'his'."
+  },
+  {
+    "id": 555,
+    "topic": "Sentence Correction",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "Comparing to Paris, London is cold.",
+      "Compared to Paris, London is cold.",
+      "Comparing London to Paris, it is cold.",
+      "In comparison of Paris, London is cold."
+    ],
+    "correctAnswer": "Compared to Paris, London is cold.",
+    "explanation": "'Compared to' (not 'comparing to') is correct when making a comparison."
+  },
+  {
+    "id": 556,
+    "topic": "Sentence Correction",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "The jury has reached their verdict.",
+      "The jury have reached their verdict.",
+      "The jury has reached its verdict.",
+      "The jury reached their verdicts."
+    ],
+    "correctAnswer": "The jury has reached its verdict.",
+    "explanation": "'Jury' as a single body = singular → 'has' and 'its'."
+  },
+  {
+    "id": 557,
+    "topic": "Vocabulary",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "'Plausible' means:",
+    "options": [
+      "Seeming reasonable or probable",
+      "Certainly true",
+      "Completely false",
+      "Highly unusual"
+    ],
+    "correctAnswer": "Seeming reasonable or probable",
+    "explanation": "Plausible = appearing likely or reasonable, though not proven."
+  },
+  {
+    "id": 558,
+    "topic": "Vocabulary",
+    "year": 2023,
+    "difficulty": "hard",
+    "question": "'Circumlocution' means:",
+    "options": [
+      "Using many words where fewer would do",
+      "Speaking directly",
+      "Lying deliberately",
+      "Asking questions repeatedly"
+    ],
+    "correctAnswer": "Using many words where fewer would do",
+    "explanation": "Circumlocution = roundabout way of speaking; avoiding direct expression."
+  },
+  {
+    "id": 559,
+    "topic": "Grammar",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Identify the noun clause: 'What she said surprised me.'",
+    "options": [
+      "What she said (subject)",
+      "surprised me",
+      "she said",
+      "What she"
+    ],
+    "correctAnswer": "What she said (subject)",
+    "explanation": "'What she said' is a noun clause acting as the subject of the main verb 'surprised'."
+  },
+  {
+    "id": 560,
+    "topic": "Grammar",
+    "year": 2023,
+    "difficulty": "easy",
+    "question": "An adverb of frequency: 'She ______ arrives late.'",
+    "options": [
+      "always",
+      "here",
+      "quietly",
+      "fast"
+    ],
+    "correctAnswer": "always",
+    "explanation": "'Always' indicates how often → adverb of frequency."
+  },
+  {
+    "id": 561,
+    "topic": "Grammar",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "'Had she studied harder, she ______ passed.' Correct form:",
+    "options": [
+      "would have",
+      "will have",
+      "would",
+      "had"
+    ],
+    "correctAnswer": "would have",
+    "explanation": "Third conditional (unreal past): 'Had she…, she would have…'"
+  },
+  {
+    "id": 562,
+    "topic": "Grammar",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "Choose the correctly formed question tag: 'She can swim, ______?'",
+    "options": [
+      "can't she",
+      "can she",
+      "couldn't she",
+      "isn't she"
+    ],
+    "correctAnswer": "can't she",
+    "explanation": "Positive statement + negative tag: 'can swim' → 'can't she?'"
+  },
+  {
+    "id": 563,
+    "topic": "Grammar",
+    "year": 2020,
+    "difficulty": "easy",
+    "question": "The prefix 'mis-' means:",
+    "options": [
+      "Wrongly",
+      "Again",
+      "Before",
+      "Against"
+    ],
+    "correctAnswer": "Wrongly",
+    "explanation": "'Mis-': e.g. misunderstand, mislead, misuse — all mean doing something wrongly."
+  },
+  {
+    "id": 564,
+    "topic": "Grammar",
+    "year": 2019,
+    "difficulty": "hard",
+    "question": "'Hardly had the train departed ______ the passengers began to complain.'",
+    "options": [
+      "when",
+      "than",
+      "before",
+      "after"
+    ],
+    "correctAnswer": "when",
+    "explanation": "'Hardly had…when' is the correct construction (unlike 'no sooner…than')."
+  },
+  {
+    "id": 565,
+    "topic": "Grammar",
+    "year": 2018,
+    "difficulty": "medium",
+    "question": "Choose the sentence with correct parallelism:",
+    "options": [
+      "She likes singing, dancing, and to cook.",
+      "She likes to sing, to dance, and cooking.",
+      "She likes singing, dancing, and cooking.",
+      "She likes to sing, dance, and to cook."
+    ],
+    "correctAnswer": "She likes singing, dancing, and cooking.",
+    "explanation": "Parallel structure: same grammatical form in a series → all gerunds: singing, dancing, cooking."
+  },
+  {
+    "id": 566,
+    "topic": "Vocabulary",
+    "year": 2024,
+    "difficulty": "hard",
+    "question": "'Pellucid' means:",
+    "options": [
+      "Translucently clear",
+      "Extremely dark",
+      "Highly confused",
+      "Very thick"
+    ],
+    "correctAnswer": "Translucently clear",
+    "explanation": "Pellucid = easily understood or transparently clear (like pellucid water/prose)."
+  },
+  {
+    "id": 567,
+    "topic": "Vocabulary",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "'Inimical' means:",
+    "options": [
+      "Hostile; harmful",
+      "Very friendly",
+      "Deeply curious",
+      "Extremely helpful"
+    ],
+    "correctAnswer": "Hostile; harmful",
+    "explanation": "Inimical = tending to obstruct or harm; adverse, hostile."
+  },
+  {
+    "id": 568,
+    "topic": "Vocabulary",
+    "year": 2022,
+    "difficulty": "easy",
+    "question": "Antonym of 'verbose':",
+    "options": [
+      "Concise",
+      "Wordy",
+      "Lengthy",
+      "Elaborate"
+    ],
+    "correctAnswer": "Concise",
+    "explanation": "Verbose = using too many words; antonym = concise (brief and clear)."
+  },
+  {
+    "id": 569,
+    "topic": "Vocabulary",
+    "year": 2021,
+    "difficulty": "hard",
+    "question": "'Propitious' means:",
+    "options": [
+      "Giving or indicating a good chance of success",
+      "Bringing bad luck",
+      "Absolutely neutral",
+      "Extremely difficult"
+    ],
+    "correctAnswer": "Giving or indicating a good chance of success",
+    "explanation": "Propitious = favourable, auspicious."
+  },
+  {
+    "id": 570,
+    "topic": "Vocabulary",
+    "year": 2020,
+    "difficulty": "medium",
+    "question": "Synonym of 'paragon':",
+    "options": [
+      "Model of excellence",
+      "Ordinary example",
+      "A failure",
+      "An exception"
+    ],
+    "correctAnswer": "Model of excellence",
+    "explanation": "Paragon = a person or thing regarded as a perfect example of a quality."
+  },
+  {
+    "id": 571,
+    "topic": "Vocabulary",
+    "year": 2019,
+    "difficulty": "easy",
+    "question": "'Dearth' means:",
+    "options": [
+      "Scarcity",
+      "Abundance",
+      "Destruction",
+      "Improvement"
+    ],
+    "correctAnswer": "Scarcity",
+    "explanation": "Dearth = a scarcity or lack of something."
+  },
+  {
+    "id": 572,
+    "topic": "Vocabulary",
+    "year": 2018,
+    "difficulty": "hard",
+    "question": "'Ineffable' means:",
+    "options": [
+      "Too great to be expressed in words",
+      "Easily described",
+      "Ordinary",
+      "Frequently mentioned"
+    ],
+    "correctAnswer": "Too great to be expressed in words",
+    "explanation": "Ineffable = indescribable; too great, extreme, or beautiful to express."
+  },
+  {
+    "id": 573,
+    "topic": "Sentence Completion",
+    "year": 2024,
+    "difficulty": "hard",
+    "question": "The author's writing was praised for its ______ — not a single word was wasted.",
+    "options": [
+      "economy",
+      "verbosity",
+      "complexity",
+      "ornamentation"
+    ],
+    "correctAnswer": "economy",
+    "explanation": "Economy of language = saying much with few words (opposite of verbosity)."
+  },
+  {
+    "id": 574,
+    "topic": "Sentence Completion",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "The company's ______ growth impressed analysts who had expected a modest year.",
+    "options": [
+      "meteoric",
+      "sluggish",
+      "gradual",
+      "negligible"
+    ],
+    "correctAnswer": "meteoric",
+    "explanation": "Impressing analysts who expected modest growth = meteoric (suddenly rapid) growth."
+  },
+  {
+    "id": 575,
+    "topic": "Sentence Completion",
+    "year": 2022,
+    "difficulty": "easy",
+    "question": "The old bridge was ______, and engineers warned it could collapse at any time.",
+    "options": [
+      "dilapidated",
+      "sturdy",
+      "reinforced",
+      "modern"
+    ],
+    "correctAnswer": "dilapidated",
+    "explanation": "About to collapse → dilapidated (in a state of disrepair)."
+  },
+  {
+    "id": 576,
+    "topic": "Sentence Completion",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "Despite ______ opposition, the reformers succeeded in passing the new legislation.",
+    "options": [
+      "fierce",
+      "mild",
+      "occasional",
+      "brief"
+    ],
+    "correctAnswer": "fierce",
+    "explanation": "'Despite' implies difficulty was overcome; fierce opposition makes the success notable."
+  },
+  {
+    "id": 577,
+    "topic": "Error Detection",
+    "year": 2024,
+    "difficulty": "hard",
+    "question": "Find the error: 'The team of researchers are working on a breakthrough.'",
+    "options": [
+      "The team",
+      "of researchers",
+      "are → is",
+      "working on a breakthrough"
+    ],
+    "correctAnswer": "are → is",
+    "explanation": "'Team' = collective noun (singular unit) → singular verb 'is'."
+  },
+  {
+    "id": 578,
+    "topic": "Error Detection",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Find the error: 'He denied to have stolen the money.'",
+    "options": [
+      "He denied",
+      "to have stolen → stealing",
+      "the money",
+      "have"
+    ],
+    "correctAnswer": "to have stolen → stealing",
+    "explanation": "'Deny' is followed by gerund: 'denied stealing', not infinitive."
+  },
+  {
+    "id": 579,
+    "topic": "Error Detection",
+    "year": 2022,
+    "difficulty": "easy",
+    "question": "Find the error: 'Its a beautiful day outside.'",
+    "options": [
+      "Its → It's",
+      "a beautiful",
+      "day",
+      "outside"
+    ],
+    "correctAnswer": "Its → It's",
+    "explanation": "'It's' = 'it is'; 'its' = possessive. 'It is a beautiful day' → It's."
+  },
+  {
+    "id": 580,
+    "topic": "Analogies",
+    "year": 2024,
+    "difficulty": "hard",
+    "question": "Epistemology : Knowledge :: Ontology : ____",
+    "options": [
+      "Existence/Being",
+      "Language",
+      "Mathematics",
+      "Ethics"
+    ],
+    "correctAnswer": "Existence/Being",
+    "explanation": "Epistemology = study of knowledge; ontology = study of existence/being."
+  },
+  {
+    "id": 581,
+    "topic": "Analogies",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Miser : Money :: Recluse : ____",
+    "options": [
+      "Society",
+      "Books",
+      "Nature",
+      "Work"
+    ],
+    "correctAnswer": "Society",
+    "explanation": "A miser hoards money and avoids spending; a recluse avoids/shuns society."
+  },
+  {
+    "id": 582,
+    "topic": "Analogies",
+    "year": 2022,
+    "difficulty": "easy",
+    "question": "Compass : Direction :: Thermometer : ____",
+    "options": [
+      "Temperature",
+      "Heat",
+      "Weather",
+      "Time"
+    ],
+    "correctAnswer": "Temperature",
+    "explanation": "A compass measures direction; a thermometer measures temperature."
+  },
+  {
+    "id": 583,
+    "topic": "Analogies",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "Fawn : Deer :: Cygnet : ____",
+    "options": [
+      "Swan",
+      "Eagle",
+      "Goose",
+      "Duck"
+    ],
+    "correctAnswer": "Swan",
+    "explanation": "A fawn is a young deer; a cygnet is a young swan."
+  },
+  {
+    "id": 584,
+    "topic": "Analogies",
+    "year": 2020,
+    "difficulty": "hard",
+    "question": "Pyrrhic : Victory :: Faustian : ____",
+    "options": [
+      "Bargain",
+      "Defeat",
+      "Discovery",
+      "Journey"
+    ],
+    "correctAnswer": "Bargain",
+    "explanation": "Pyrrhic victory = won at too great a cost; Faustian bargain = success gained by unacceptable means."
+  },
+  {
+    "id": 585,
+    "topic": "Sentence Correction",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "Whom do you think will win?",
+      "Who do you think will win?",
+      "Who do you think will wins?",
+      "Whom will win, do you think?"
+    ],
+    "correctAnswer": "Who do you think will win?",
+    "explanation": "'Who' is subject of 'will win' (not object); 'do you think' is a parenthetical."
+  },
+  {
+    "id": 586,
+    "topic": "Sentence Correction",
+    "year": 2023,
+    "difficulty": "hard",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "No sooner did he sit than the phone rang.",
+      "No sooner he sat than the phone rang.",
+      "No sooner had he sat when the phone rang.",
+      "No sooner did he sat than the phone rang."
+    ],
+    "correctAnswer": "No sooner did he sit than the phone rang.",
+    "explanation": "'No sooner…than' with simple past inversion: 'No sooner did he sit than…'"
+  },
+  {
+    "id": 587,
+    "topic": "Sentence Correction",
+    "year": 2022,
+    "difficulty": "easy",
+    "question": "Choose the correct spelling:",
+    "options": [
+      "Necessary",
+      "Neccessary",
+      "Necesary",
+      "Necessairy"
+    ],
+    "correctAnswer": "Necessary",
+    "explanation": "One 'c', two 's': necessary. Mnemonic: one collar, two socks."
+  },
+  {
+    "id": 588,
+    "topic": "Sentence Correction",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "Identify the correct use of 'fewer/less': ",
+    "options": [
+      "There are fewer students today.",
+      "There is less students today.",
+      "There are less people enrolled.",
+      "There is fewer water left."
+    ],
+    "correctAnswer": "There are fewer students today.",
+    "explanation": "'Fewer' = countable (students); 'less' = uncountable (water, time)."
+  },
+  {
+    "id": 589,
+    "topic": "Grammar",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "'The meeting starts at 9 AM.' This uses simple present to express:",
+    "options": [
+      "Scheduled future event",
+      "Habitual action",
+      "Current action",
+      "Historical fact"
+    ],
+    "correctAnswer": "Scheduled future event",
+    "explanation": "Simple present can express future scheduled/timetabled events."
+  },
+  {
+    "id": 590,
+    "topic": "Grammar",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "A word that modifies an adjective or another adverb is itself a/an:",
+    "options": [
+      "Adverb",
+      "Adjective",
+      "Preposition",
+      "Conjunction"
+    ],
+    "correctAnswer": "Adverb",
+    "explanation": "Adverbs modify verbs, adjectives, AND other adverbs: 'very quickly' (very modifies quickly)."
+  },
+  {
+    "id": 591,
+    "topic": "Vocabulary",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Antonym of 'acrimonious':",
+    "options": [
+      "Amicable",
+      "Bitter",
+      "Hostile",
+      "Sarcastic"
+    ],
+    "correctAnswer": "Amicable",
+    "explanation": "Acrimonious = angry and bitter (of a dispute); antonym = amicable (friendly)."
+  },
+  {
+    "id": 592,
+    "topic": "Vocabulary",
+    "year": 2023,
+    "difficulty": "easy",
+    "question": "'Plethora' means:",
+    "options": [
+      "An excessive amount",
+      "A small quantity",
+      "A balanced amount",
+      "An organised collection"
+    ],
+    "correctAnswer": "An excessive amount",
+    "explanation": "Plethora = a very large amount; an excess of something."
+  },
+  {
+    "id": 593,
+    "topic": "Sentence Completion",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "The critic's review was so ______ that the playwright reconsidered the entire script.",
+    "options": [
+      "scathing",
+      "complimentary",
+      "brief",
+      "predictable"
+    ],
+    "correctAnswer": "scathing",
+    "explanation": "Reconsidering the entire script suggests the review was devastatingly critical (scathing)."
+  },
+  {
+    "id": 594,
+    "topic": "Error Detection",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Find the error: 'She is more better at maths than science.'",
+    "options": [
+      "She is",
+      "more better → better",
+      "at maths",
+      "than science"
+    ],
+    "correctAnswer": "more better → better",
+    "explanation": "Double comparative error: 'more better' is incorrect; 'better' alone is sufficient."
+  },
+  {
+    "id": 595,
+    "topic": "Vocabulary",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Synonym of 'candid':",
+    "options": [
+      "Frank",
+      "Secretive",
+      "Deceptive",
+      "Confused"
+    ],
+    "correctAnswer": "Frank",
+    "explanation": "Candid = truthful and straightforward; frank."
+  },
+  {
+    "id": 596,
+    "topic": "Grammar",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "'She ______ for the exam when the results came out.' Correct form:",
+    "options": [
+      "was studying",
+      "studied",
+      "has studied",
+      "is studying"
+    ],
+    "correctAnswer": "was studying",
+    "explanation": "Past continuous: ongoing action interrupted by another event ('when results came out')."
+  },
+  {
+    "id": 597,
+    "topic": "Analogies",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Cub : Bear :: Foal : ____",
+    "options": [
+      "Horse",
+      "Cow",
+      "Sheep",
+      "Lion"
+    ],
+    "correctAnswer": "Horse",
+    "explanation": "A cub is a young bear; a foal is a young horse."
+  },
+  {
+    "id": 598,
+    "topic": "Sentence Completion",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "The ______ student answered every question correctly, earning the highest marks.",
+    "options": [
+      "brilliant",
+      "confused",
+      "hesitant",
+      "careless"
+    ],
+    "correctAnswer": "brilliant",
+    "explanation": "Answering all correctly and earning highest marks = brilliant student."
+  },
+  {
+    "id": 599,
+    "topic": "Error Detection",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Find the error: 'Please give me an advise on this matter.'",
+    "options": [
+      "Please",
+      "give me",
+      "an advise → some advice",
+      "this matter"
+    ],
+    "correctAnswer": "an advise → some advice",
+    "explanation": "'Advice' is uncountable → 'some advice' (not 'an advise')."
+  },
+  {
+    "id": 600,
+    "topic": "Grammar",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "The word 'although' is a:",
+    "options": [
+      "Subordinating conjunction",
+      "Coordinating conjunction",
+      "Preposition",
+      "Adverb"
+    ],
+    "correctAnswer": "Subordinating conjunction",
+    "explanation": "'Although' introduces a subordinate/dependent clause → subordinating conjunction."
   }
 ]

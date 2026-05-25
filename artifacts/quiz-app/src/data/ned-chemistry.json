@@ -6748,5 +6748,2255 @@
     ],
     "correctAnswer": "Lime water (turns milky)",
     "explanation": "CO₂ + Ca(OH)₂ → CaCO₃↓ (white precipitate) + H₂O."
+  },
+  {
+    "id": 451,
+    "topic": "Hydrocarbons",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Alkanes have the general formula:",
+    "options": [
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₋₂",
+      "CₙHₙ"
+    ],
+    "correctAnswer": "CₙH₂ₙ₊₂",
+    "explanation": "Saturated hydrocarbons (alkanes): CₙH₂ₙ₊₂."
+  },
+  {
+    "id": 452,
+    "topic": "Hydrocarbons",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Alkenes contain at least one:",
+    "options": [
+      "C=C double bond",
+      "C≡C triple bond",
+      "C−C single bond only",
+      "C=O bond"
+    ],
+    "correctAnswer": "C=C double bond",
+    "explanation": "Alkenes are unsaturated hydrocarbons with one or more C=C double bonds."
+  },
+  {
+    "id": 453,
+    "topic": "Hydrocarbons",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "Benzene (C₆H₆) is classified as:",
+    "options": [
+      "Aromatic hydrocarbon",
+      "Alkane",
+      "Alkyne",
+      "Alkene"
+    ],
+    "correctAnswer": "Aromatic hydrocarbon",
+    "explanation": "Benzene has delocalised π electrons in a ring → aromatic."
+  },
+  {
+    "id": 454,
+    "topic": "Hydrocarbons",
+    "year": 2021,
+    "difficulty": "hard",
+    "question": "Cracking of alkanes produces:",
+    "options": [
+      "Shorter chain alkanes + alkenes",
+      "Only alkenes",
+      "Carbon and hydrogen",
+      "Alcohols"
+    ],
+    "correctAnswer": "Shorter chain alkanes + alkenes",
+    "explanation": "Cracking breaks C−C bonds: large alkane → shorter alkane + alkene."
+  },
+  {
+    "id": 455,
+    "topic": "Hydrocarbons",
+    "year": 2020,
+    "difficulty": "easy",
+    "question": "The simplest alkyne is:",
+    "options": [
+      "Ethyne (acetylene)",
+      "Methane",
+      "Ethene",
+      "Propyne"
+    ],
+    "correctAnswer": "Ethyne (acetylene)",
+    "explanation": "Ethyne HC≡CH (C₂H₂) is the simplest alkyne."
+  },
+  {
+    "id": 456,
+    "topic": "Stoichiometry",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "One mole of any gas at STP occupies:",
+    "options": [
+      "22.4 L",
+      "11.2 L",
+      "44.8 L",
+      "1 L"
+    ],
+    "correctAnswer": "22.4 L",
+    "explanation": "Molar volume of ideal gas at STP (0°C, 1 atm) = 22.4 L/mol."
+  },
+  {
+    "id": 457,
+    "topic": "Stoichiometry",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "In the reaction N₂ + 3H₂ → 2NH₃, moles of H₂ needed to make 4 mol NH₃:",
+    "options": [
+      "6 mol",
+      "3 mol",
+      "4 mol",
+      "12 mol"
+    ],
+    "correctAnswer": "6 mol",
+    "explanation": "Ratio H₂:NH₃ = 3:2; for 4 mol NH₃: H₂ = 4×(3/2) = 6 mol."
+  },
+  {
+    "id": 458,
+    "topic": "Stoichiometry",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "% yield = (actual/theoretical)×100. Actual=4g, theoretical=8g, % yield =",
+    "options": [
+      "50%",
+      "200%",
+      "25%",
+      "100%"
+    ],
+    "correctAnswer": "50%",
+    "explanation": "% yield = 4/8 × 100 = 50%."
+  },
+  {
+    "id": 459,
+    "topic": "Stoichiometry",
+    "year": 2021,
+    "difficulty": "hard",
+    "question": "Empirical formula of compound with 40%C, 6.7%H, 53.3%O:",
+    "options": [
+      "CH₂O",
+      "C₂H₄O",
+      "CH₄O",
+      "C₂H₂O"
+    ],
+    "correctAnswer": "CH₂O",
+    "explanation": "Moles: C=40/12=3.33, H=6.7/1=6.7, O=53.3/16=3.33; ratio 1:2:1 → CH₂O."
+  },
+  {
+    "id": 460,
+    "topic": "Stoichiometry",
+    "year": 2020,
+    "difficulty": "medium",
+    "question": "Molarity = moles of solute / litres of solution. 2 mol NaCl in 0.5 L: M =",
+    "options": [
+      "4 M",
+      "1 M",
+      "2 M",
+      "0.5 M"
+    ],
+    "correctAnswer": "4 M",
+    "explanation": "M = 2/0.5 = 4 mol/L."
+  },
+  {
+    "id": 461,
+    "topic": "Chemical Equilibrium",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Le Chatelier's principle: if pressure is increased, equilibrium shifts to side with:",
+    "options": [
+      "Fewer moles of gas",
+      "More moles of gas",
+      "No gas",
+      "Equal moles"
+    ],
+    "correctAnswer": "Fewer moles of gas",
+    "explanation": "Higher pressure → equilibrium shifts to reduce pressure → fewer gas moles."
+  },
+  {
+    "id": 462,
+    "topic": "Chemical Equilibrium",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Kc = [C]^c[D]^d / [A]^a[B]^b. For aA+bB ⇌ cC+dD, large Kc means:",
+    "options": [
+      "Products favoured",
+      "Reactants favoured",
+      "Equal reactants/products",
+      "No reaction"
+    ],
+    "correctAnswer": "Products favoured",
+    "explanation": "Large Kc (Kc>>1) → equilibrium far to right → more products."
+  },
+  {
+    "id": 463,
+    "topic": "Chemical Equilibrium",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "The equilibrium constant Kc depends on:",
+    "options": [
+      "Temperature only",
+      "Pressure",
+      "Concentration",
+      "Catalyst"
+    ],
+    "correctAnswer": "Temperature only",
+    "explanation": "Kc is a constant at fixed temperature; unaffected by pressure, concentration, or catalyst."
+  },
+  {
+    "id": 464,
+    "topic": "Chemical Equilibrium",
+    "year": 2021,
+    "difficulty": "hard",
+    "question": "For N₂+3H₂⇌2NH₃, Kp relates to Kc by:",
+    "options": [
+      "Kp=Kc(RT)^Δn",
+      "Kp=Kc",
+      "Kp=Kc/RT",
+      "Kp=RT/Kc"
+    ],
+    "correctAnswer": "Kp=Kc(RT)^Δn",
+    "explanation": "Kp=Kc(RT)^Δn where Δn = moles of gaseous products − moles of gaseous reactants."
+  },
+  {
+    "id": 465,
+    "topic": "Chemical Equilibrium",
+    "year": 2020,
+    "difficulty": "easy",
+    "question": "Adding catalyst to a reaction at equilibrium:",
+    "options": [
+      "Does not shift equilibrium",
+      "Shifts to product side",
+      "Shifts to reactant side",
+      "Changes Kc"
+    ],
+    "correctAnswer": "Does not shift equilibrium",
+    "explanation": "Catalyst speeds up both forward and reverse reactions equally; equilibrium position unchanged."
+  },
+  {
+    "id": 466,
+    "topic": "Reaction Kinetics",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Rate of reaction increases with increasing temperature because:",
+    "options": [
+      "Molecules have more kinetic energy",
+      "Molecules become larger",
+      "Concentration increases",
+      "Pressure drops"
+    ],
+    "correctAnswer": "Molecules have more kinetic energy",
+    "explanation": "Higher T → faster molecules → more frequent and energetic collisions → faster reaction."
+  },
+  {
+    "id": 467,
+    "topic": "Reaction Kinetics",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Order of reaction is determined by:",
+    "options": [
+      "Experiment",
+      "Stoichiometry alone",
+      "Balancing equation",
+      "Equilibrium constant"
+    ],
+    "correctAnswer": "Experiment",
+    "explanation": "Reaction order must be determined experimentally; it cannot be deduced from the balanced equation."
+  },
+  {
+    "id": 468,
+    "topic": "Reaction Kinetics",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "For first-order reaction, half-life t₁/₂ =",
+    "options": [
+      "0.693/k",
+      "k/0.693",
+      "1/k",
+      "k"
+    ],
+    "correctAnswer": "0.693/k",
+    "explanation": "t₁/₂ = ln2/k = 0.693/k for first-order reactions."
+  },
+  {
+    "id": 469,
+    "topic": "Reaction Kinetics",
+    "year": 2021,
+    "difficulty": "hard",
+    "question": "Arrhenius equation: k = Ae^(−Ea/RT). Increasing T:",
+    "options": [
+      "Increases k exponentially",
+      "Decreases k",
+      "Does not change k",
+      "Increases Ea"
+    ],
+    "correctAnswer": "Increases k exponentially",
+    "explanation": "Larger T → exponent less negative → k increases (exponential relationship)."
+  },
+  {
+    "id": 470,
+    "topic": "Reaction Kinetics",
+    "year": 2020,
+    "difficulty": "easy",
+    "question": "Catalyst affects:",
+    "options": [
+      "Activation energy (lowers it)",
+      "Overall enthalpy change",
+      "Equilibrium position",
+      "Stoichiometry"
+    ],
+    "correctAnswer": "Activation energy (lowers it)",
+    "explanation": "Catalyst provides alternative pathway with lower Ea → faster rate."
+  },
+  {
+    "id": 471,
+    "topic": "Atomic Structure",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Maximum electrons in shell n = 3 is:",
+    "options": [
+      "18",
+      "8",
+      "32",
+      "2"
+    ],
+    "correctAnswer": "18",
+    "explanation": "Max electrons = 2n² = 2×9 = 18."
+  },
+  {
+    "id": 472,
+    "topic": "Atomic Structure",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Which quantum number describes orbital shape?",
+    "options": [
+      "Azimuthal (l)",
+      "Principal (n)",
+      "Magnetic (ml)",
+      "Spin (ms)"
+    ],
+    "correctAnswer": "Azimuthal (l)",
+    "explanation": "l = 0(s), 1(p), 2(d), 3(f) describe orbital shapes."
+  },
+  {
+    "id": 473,
+    "topic": "Atomic Structure",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "Pauli exclusion principle states no two electrons in an atom can have:",
+    "options": [
+      "Same set of 4 quantum numbers",
+      "Same energy",
+      "Same spin",
+      "Same orbital"
+    ],
+    "correctAnswer": "Same set of 4 quantum numbers",
+    "explanation": "Two electrons in same orbital must differ in spin (ms = +½ vs −½)."
+  },
+  {
+    "id": 474,
+    "topic": "Atomic Structure",
+    "year": 2021,
+    "difficulty": "hard",
+    "question": "Heisenberg's uncertainty principle: Δx·Δp ≥",
+    "options": [
+      "h/(4π)",
+      "h",
+      "h/(2π)",
+      "h²"
+    ],
+    "correctAnswer": "h/(4π)",
+    "explanation": "Δx·Δp ≥ ħ/2 = h/(4π); position and momentum cannot both be precisely known."
+  },
+  {
+    "id": 475,
+    "topic": "Atomic Structure",
+    "year": 2020,
+    "difficulty": "easy",
+    "question": "Electron configuration of Na (Z=11) is:",
+    "options": [
+      "1s²2s²2p⁶3s¹",
+      "1s²2s²2p⁶3p¹",
+      "1s²2s²2p⁵",
+      "1s²2s²2p⁶3s²"
+    ],
+    "correctAnswer": "1s²2s²2p⁶3s¹",
+    "explanation": "Na has 11 electrons; last electron enters 3s: [Ne]3s¹."
+  },
+  {
+    "id": 476,
+    "topic": "Organic Chemistry",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Isomers have the same ______ but different ______:",
+    "options": [
+      "Molecular formula; structural formula",
+      "Structural formula; molecular formula",
+      "Molecular mass; molecular formula",
+      "Empirical formula; molecular mass"
+    ],
+    "correctAnswer": "Molecular formula; structural formula",
+    "explanation": "Isomers: same molecular formula (CₙHₘ) but different connectivity."
+  },
+  {
+    "id": 477,
+    "topic": "Organic Chemistry",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "An addition reaction with HBr across C=C in propene gives:",
+    "options": [
+      "2-bromopropane (major)",
+      "1-bromopropane",
+      "Propan-1-ol",
+      "Propanone"
+    ],
+    "correctAnswer": "2-bromopropane (major)",
+    "explanation": "Markovnikov's rule: Br⁻ adds to more substituted carbon → 2-bromopropane."
+  },
+  {
+    "id": 478,
+    "topic": "Organic Chemistry",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "Substitution reaction of methane with Cl₂ in UV light is:",
+    "options": [
+      "Free radical substitution",
+      "Electrophilic addition",
+      "Nucleophilic substitution",
+      "Elimination"
+    ],
+    "correctAnswer": "Free radical substitution",
+    "explanation": "UV breaks Cl₂ into radicals; chain reaction with CH₄."
+  },
+  {
+    "id": 479,
+    "topic": "Organic Chemistry",
+    "year": 2021,
+    "difficulty": "hard",
+    "question": "Carboxylic acids react with alcohols in presence of H₂SO₄ to form:",
+    "options": [
+      "Esters",
+      "Ethers",
+      "Aldehydes",
+      "Ketones"
+    ],
+    "correctAnswer": "Esters",
+    "explanation": "RCOOH + R'OH ⇌ RCOOR' + H₂O (Fischer esterification)."
+  },
+  {
+    "id": 480,
+    "topic": "Organic Chemistry",
+    "year": 2020,
+    "difficulty": "easy",
+    "question": "The functional group −CHO is an:",
+    "options": [
+      "Aldehyde",
+      "Ketone",
+      "Alcohol",
+      "Ether"
+    ],
+    "correctAnswer": "Aldehyde",
+    "explanation": "−CHO (formyl group) is characteristic of aldehydes."
+  },
+  {
+    "id": 481,
+    "topic": "Electrochemistry",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Corrosion of iron requires:",
+    "options": [
+      "Oxygen and water",
+      "Only oxygen",
+      "Only water",
+      "Carbon dioxide"
+    ],
+    "correctAnswer": "Oxygen and water",
+    "explanation": "Iron rusts in the presence of both O₂ and H₂O (electrochemical corrosion)."
+  },
+  {
+    "id": 482,
+    "topic": "Electrochemistry",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Standard hydrogen electrode (SHE) is assigned E° =",
+    "options": [
+      "0.00 V",
+      "1.00 V",
+      "−1.00 V",
+      "0.76 V"
+    ],
+    "correctAnswer": "0.00 V",
+    "explanation": "SHE is the reference electrode with E° = 0.00 V by convention."
+  },
+  {
+    "id": 483,
+    "topic": "Electrochemistry",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "Quantity of substance deposited in electrolysis depends on:",
+    "options": [
+      "Charge (Q = It)",
+      "Voltage only",
+      "Resistance only",
+      "Temperature only"
+    ],
+    "correctAnswer": "Charge (Q = It)",
+    "explanation": "Faraday's law: mass ∝ charge (Q = It). More charge → more deposition."
+  },
+  {
+    "id": 484,
+    "topic": "Electrochemistry",
+    "year": 2021,
+    "difficulty": "easy",
+    "question": "In electrolysis, reduction occurs at the:",
+    "options": [
+      "Cathode",
+      "Anode",
+      "Salt bridge",
+      "Electrolyte"
+    ],
+    "correctAnswer": "Cathode",
+    "explanation": "Cathode = negative electrode; positive ions are reduced here."
+  },
+  {
+    "id": 485,
+    "topic": "Electrochemistry",
+    "year": 2020,
+    "difficulty": "medium",
+    "question": "Galvanic cell converts ______ energy to ______ energy:",
+    "options": [
+      "Chemical → electrical",
+      "Electrical → chemical",
+      "Mechanical → electrical",
+      "Thermal → chemical"
+    ],
+    "correctAnswer": "Chemical → electrical",
+    "explanation": "In galvanic/voltaic cell, spontaneous redox reaction produces electric current."
+  },
+  {
+    "id": 486,
+    "topic": "Thermochemistry",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Hess's law states that enthalpy change is:",
+    "options": [
+      "Independent of pathway",
+      "Pathway-dependent",
+      "Always exothermic",
+      "Always endothermic"
+    ],
+    "correctAnswer": "Independent of pathway",
+    "explanation": "Hess: ΔH depends only on initial and final states (state function)."
+  },
+  {
+    "id": 487,
+    "topic": "Thermochemistry",
+    "year": 2023,
+    "difficulty": "easy",
+    "question": "Combustion of hydrocarbons is:",
+    "options": [
+      "Exothermic",
+      "Endothermic",
+      "Neutral",
+      "Reversible"
+    ],
+    "correctAnswer": "Exothermic",
+    "explanation": "Combustion releases energy: C + O₂ → CO₂ + heat."
+  },
+  {
+    "id": 488,
+    "topic": "Thermochemistry",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "Bond enthalpy: ΔH = Σ(bonds broken) − Σ(bonds formed). If breaking takes 800 kJ and forming releases 1000 kJ, ΔH =",
+    "options": [
+      "−200 kJ",
+      "200 kJ",
+      "1800 kJ",
+      "−1800 kJ"
+    ],
+    "correctAnswer": "−200 kJ",
+    "explanation": "ΔH = 800−1000 = −200 kJ (exothermic)."
+  },
+  {
+    "id": 489,
+    "topic": "Chemical Bonding",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "A covalent bond is formed by:",
+    "options": [
+      "Sharing of electron pairs",
+      "Transfer of electrons",
+      "Electrostatic attraction",
+      "Metallic attraction"
+    ],
+    "correctAnswer": "Sharing of electron pairs",
+    "explanation": "Covalent bond: atoms share one or more electron pairs."
+  },
+  {
+    "id": 490,
+    "topic": "Chemical Bonding",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "VSEPR theory predicts shape of BF₃ (3 bond pairs, 0 lone pairs) is:",
+    "options": [
+      "Trigonal planar",
+      "Tetrahedral",
+      "Linear",
+      "Bent"
+    ],
+    "correctAnswer": "Trigonal planar",
+    "explanation": "3 bonding pairs, 0 lone pairs → trigonal planar (bond angles 120°)."
+  },
+  {
+    "id": 491,
+    "topic": "Chemical Bonding",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "Water molecule (H₂O) is bent because of:",
+    "options": [
+      "2 lone pairs on oxygen",
+      "4 bonding pairs",
+      "Hydrogen bonding",
+      "Metallic bonds"
+    ],
+    "correctAnswer": "2 lone pairs on oxygen",
+    "explanation": "O has 2 bonding pairs + 2 lone pairs; VSEPR: lone pairs compress → bent shape."
+  },
+  {
+    "id": 492,
+    "topic": "Chemical Bonding",
+    "year": 2021,
+    "difficulty": "hard",
+    "question": "Electronegativity difference >1.7 generally produces:",
+    "options": [
+      "Ionic bond",
+      "Covalent bond",
+      "Metallic bond",
+      "Van der Waals"
+    ],
+    "correctAnswer": "Ionic bond",
+    "explanation": "Large ΔEN → electron completely transferred → ionic bond."
+  },
+  {
+    "id": 493,
+    "topic": "Chemical Bonding",
+    "year": 2020,
+    "difficulty": "easy",
+    "question": "Number of hydrogen bonds water can form:",
+    "options": [
+      "4",
+      "2",
+      "1",
+      "3"
+    ],
+    "correctAnswer": "4",
+    "explanation": "Each H₂O can form up to 4 H-bonds (2 donor H, 2 acceptor lone pairs on O)."
+  },
+  {
+    "id": 494,
+    "topic": "Periodic Table",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Ionisation energy generally increases across a period because:",
+    "options": [
+      "Nuclear charge increases (Zeff↑)",
+      "Atomic radius increases",
+      "Electrons are farther from nucleus",
+      "Shielding increases significantly"
+    ],
+    "correctAnswer": "Nuclear charge increases (Zeff↑)",
+    "explanation": "Across period: more protons → stronger attraction → more energy to remove electron."
+  },
+  {
+    "id": 495,
+    "topic": "Periodic Table",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Atomic radius generally decreases across a period because:",
+    "options": [
+      "Increasing nuclear charge pulls electrons closer",
+      "Electron shielding increases",
+      "More shells are added",
+      "Density increases"
+    ],
+    "correctAnswer": "Increasing nuclear charge pulls electrons closer",
+    "explanation": "More protons across period → stronger pull on same shell electrons → smaller radius."
+  },
+  {
+    "id": 496,
+    "topic": "Periodic Table",
+    "year": 2022,
+    "difficulty": "easy",
+    "question": "Non-metals are mostly found in which part of the periodic table?",
+    "options": [
+      "Top right",
+      "Bottom left",
+      "Centre",
+      "Far left"
+    ],
+    "correctAnswer": "Top right",
+    "explanation": "Non-metals occupy the top-right of the periodic table (except H)."
+  },
+  {
+    "id": 497,
+    "topic": "Periodic Table",
+    "year": 2021,
+    "difficulty": "hard",
+    "question": "Electron affinity is generally most negative for:",
+    "options": [
+      "Halogens (Group 17)",
+      "Alkali metals",
+      "Noble gases",
+      "Alkaline earth metals"
+    ],
+    "correctAnswer": "Halogens (Group 17)",
+    "explanation": "Halogens need one electron to complete octet → high affinity for electrons."
+  },
+  {
+    "id": 498,
+    "topic": "Periodic Table",
+    "year": 2020,
+    "difficulty": "medium",
+    "question": "Transition metals are characterised by:",
+    "options": [
+      "Partially filled d-orbitals",
+      "Fully filled d-orbitals",
+      "Empty d-orbitals",
+      "Only s-orbital filling"
+    ],
+    "correctAnswer": "Partially filled d-orbitals",
+    "explanation": "d-block elements have partially filled 3d (or nd) orbitals."
+  },
+  {
+    "id": 499,
+    "topic": "Physical Chemistry",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "pH of pure water at 25°C:",
+    "options": [
+      "7",
+      "0",
+      "14",
+      "1"
+    ],
+    "correctAnswer": "7",
+    "explanation": "[H⁺]=[OH⁻]=10⁻⁷ M → pH = −log(10⁻⁷) = 7 (neutral)."
+  },
+  {
+    "id": 500,
+    "topic": "Physical Chemistry",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Buffer solution resists changes in:",
+    "options": [
+      "pH",
+      "Temperature",
+      "Volume",
+      "Pressure"
+    ],
+    "correctAnswer": "pH",
+    "explanation": "Buffer: weak acid + its conjugate base; absorbs added H⁺ or OH⁻."
+  },
+  {
+    "id": 501,
+    "topic": "Physical Chemistry",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "Graham's law: rate of diffusion ∝ 1/√M. Gas with M=4 diffuses ______ than M=16 gas:",
+    "options": [
+      "Twice as fast",
+      "4× as fast",
+      "Half as fast",
+      "Same speed"
+    ],
+    "correctAnswer": "Twice as fast",
+    "explanation": "Rate ∝ 1/√M; ratio = √16/√4 = 4/2 = 2."
+  },
+  {
+    "id": 502,
+    "topic": "Physical Chemistry",
+    "year": 2021,
+    "difficulty": "hard",
+    "question": "Van't Hoff factor i for MgCl₂ (fully dissociated):",
+    "options": [
+      "3",
+      "2",
+      "1",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "explanation": "MgCl₂ → Mg²⁺ + 2Cl⁻; i = 3 particles."
+  },
+  {
+    "id": 503,
+    "topic": "Physical Chemistry",
+    "year": 2020,
+    "difficulty": "easy",
+    "question": "Boyle's law: at constant T, PV =",
+    "options": [
+      "Constant",
+      "Variable",
+      "Zero",
+      "T"
+    ],
+    "correctAnswer": "Constant",
+    "explanation": "Boyle: P₁V₁ = P₂V₂ = constant at fixed T."
+  },
+  {
+    "id": 504,
+    "topic": "Organic Chemistry",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Alcohols can be classified as primary, secondary, or tertiary based on:",
+    "options": [
+      "Number of C atoms attached to the carbon bearing −OH",
+      "Number of −OH groups",
+      "Chain length",
+      "Presence of benzene ring"
+    ],
+    "correctAnswer": "Number of C atoms attached to the carbon bearing −OH",
+    "explanation": "1°: 1C; 2°: 2C; 3°: 3C attached to the C with −OH."
+  },
+  {
+    "id": 505,
+    "topic": "Organic Chemistry",
+    "year": 2023,
+    "difficulty": "easy",
+    "question": "Ethanol reacts with sodium to produce:",
+    "options": [
+      "Sodium ethoxide + H₂",
+      "Sodium ethanoate + H₂O",
+      "Diethyl ether",
+      "Ethene"
+    ],
+    "correctAnswer": "Sodium ethoxide + H₂",
+    "explanation": "2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂↑."
+  },
+  {
+    "id": 506,
+    "topic": "Organic Chemistry",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "Dehydration of alcohol with conc. H₂SO₄ at 170°C gives:",
+    "options": [
+      "Alkene",
+      "Alkane",
+      "Ether",
+      "Aldehyde"
+    ],
+    "correctAnswer": "Alkene",
+    "explanation": "High temperature (170°C): intramolecular dehydration → alkene (elimination)."
+  },
+  {
+    "id": 507,
+    "topic": "Organic Chemistry",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "The reaction of an aldehyde with Tollens' reagent gives:",
+    "options": [
+      "Silver mirror (Ag precipitate)",
+      "Blue precipitate",
+      "Yellow precipitate",
+      "No reaction"
+    ],
+    "correctAnswer": "Silver mirror (Ag precipitate)",
+    "explanation": "Tollens' test: aldehyde reduces [Ag(NH₃)₂]⁺ → Ag mirror."
+  },
+  {
+    "id": 508,
+    "topic": "Organic Chemistry",
+    "year": 2020,
+    "difficulty": "easy",
+    "question": "Nylon is a:",
+    "options": [
+      "Polyamide",
+      "Polyester",
+      "Polythene",
+      "Polypropylene"
+    ],
+    "correctAnswer": "Polyamide",
+    "explanation": "Nylon contains amide (−CONH−) linkages → polyamide."
+  },
+  {
+    "id": 509,
+    "topic": "Stoichiometry",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Limiting reagent is the reactant that:",
+    "options": [
+      "Is completely consumed first, limiting product yield",
+      "Is in excess",
+      "Has highest molecular mass",
+      "Reacts fastest"
+    ],
+    "correctAnswer": "Is completely consumed first, limiting product yield",
+    "explanation": "Limiting reagent: fully consumed; determines maximum product formed."
+  },
+  {
+    "id": 510,
+    "topic": "Stoichiometry",
+    "year": 2023,
+    "difficulty": "hard",
+    "question": "Number of molecules in 2 mol CO₂ (Nₐ = 6.02×10²³):",
+    "options": [
+      "1.204×10²⁴",
+      "6.02×10²³",
+      "3.01×10²³",
+      "6.02×10²⁴"
+    ],
+    "correctAnswer": "1.204×10²⁴",
+    "explanation": "Molecules = moles × Nₐ = 2 × 6.02×10²³ = 1.204×10²⁴."
+  },
+  {
+    "id": 511,
+    "topic": "Stoichiometry",
+    "year": 2022,
+    "difficulty": "easy",
+    "question": "Molar mass of H₂SO₄ (H=1, S=32, O=16):",
+    "options": [
+      "98 g/mol",
+      "34 g/mol",
+      "64 g/mol",
+      "80 g/mol"
+    ],
+    "correctAnswer": "98 g/mol",
+    "explanation": "2(1)+32+4(16) = 2+32+64 = 98 g/mol."
+  },
+  {
+    "id": 512,
+    "topic": "Chemical Equilibrium",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Reaction quotient Q < Kc means the reaction proceeds:",
+    "options": [
+      "Forward (towards products)",
+      "Backward (towards reactants)",
+      "At equilibrium",
+      "Does not proceed"
+    ],
+    "correctAnswer": "Forward (towards products)",
+    "explanation": "Q < Kc: not enough products → reaction proceeds forward to reach equilibrium."
+  },
+  {
+    "id": 513,
+    "topic": "Chemical Equilibrium",
+    "year": 2023,
+    "difficulty": "hard",
+    "question": "In Haber process N₂+3H₂⇌2NH₃, increasing pressure favours:",
+    "options": [
+      "Forward reaction (fewer moles gas)",
+      "Reverse reaction",
+      "No change",
+      "Kc increases"
+    ],
+    "correctAnswer": "Forward reaction (fewer moles gas)",
+    "explanation": "Δn_gas = 2−4 = −2; higher pressure shifts to side with fewer gas moles → products."
+  },
+  {
+    "id": 514,
+    "topic": "Hydrocarbons",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Alkynes have the general formula:",
+    "options": [
+      "CₙH₂ₙ₋₂",
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙ",
+      "CₙHₙ"
+    ],
+    "correctAnswer": "CₙH₂ₙ₋₂",
+    "explanation": "Alkynes (one triple bond): CₙH₂ₙ₋₂."
+  },
+  {
+    "id": 515,
+    "topic": "Hydrocarbons",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Combustion of methane (CH₄) in excess oxygen gives:",
+    "options": [
+      "CO₂ + H₂O",
+      "CO + H₂",
+      "C + H₂O",
+      "CH₃OH"
+    ],
+    "correctAnswer": "CO₂ + H₂O",
+    "explanation": "Complete combustion: CH₄ + 2O₂ → CO₂ + 2H₂O."
+  },
+  {
+    "id": 516,
+    "topic": "Hydrocarbons",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "Markovnikov's rule applies to addition of HX to alkenes. In propene+HBr:",
+    "options": [
+      "Br adds to more substituted C (C2)",
+      "Br adds to terminal C (C1)",
+      "Addition is random",
+      "H adds to C2"
+    ],
+    "correctAnswer": "Br adds to more substituted C (C2)",
+    "explanation": "Markovnikov: H adds to C with more H; Br (X) to C with fewer H → 2-bromopropane."
+  },
+  {
+    "id": 517,
+    "topic": "Reaction Kinetics",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "A reaction has rate = k[A][B]. Order with respect to A:",
+    "options": [
+      "1",
+      "2",
+      "0",
+      "3"
+    ],
+    "correctAnswer": "1",
+    "explanation": "Power of [A] in rate law = 1 (first order in A)."
+  },
+  {
+    "id": 518,
+    "topic": "Reaction Kinetics",
+    "year": 2023,
+    "difficulty": "hard",
+    "question": "Doubling [A] quadruples the rate. Order with respect to A:",
+    "options": [
+      "2",
+      "1",
+      "0",
+      "3"
+    ],
+    "correctAnswer": "2",
+    "explanation": "Rate ∝ [A]ⁿ; doubling gives 2ⁿ×rate = 4 → n=2."
+  },
+  {
+    "id": 519,
+    "topic": "Atomic Structure",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Aufbau principle states electrons fill orbitals:",
+    "options": [
+      "In order of increasing energy",
+      "Randomly",
+      "Highest energy first",
+      "By alphabetical orbital name"
+    ],
+    "correctAnswer": "In order of increasing energy",
+    "explanation": "Aufbau: fill 1s→2s→2p→3s→3p→4s→3d… (lowest energy first)."
+  },
+  {
+    "id": 520,
+    "topic": "Atomic Structure",
+    "year": 2023,
+    "difficulty": "easy",
+    "question": "Hund's rule states electrons in degenerate orbitals:",
+    "options": [
+      "Occupy separately with parallel spins before pairing",
+      "Pair up immediately",
+      "Fill one orbital fully first",
+      "Alternate spin directions"
+    ],
+    "correctAnswer": "Occupy separately with parallel spins before pairing",
+    "explanation": "Hund's rule of maximum multiplicity: maximise unpaired electrons."
+  },
+  {
+    "id": 521,
+    "topic": "Thermochemistry",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Standard enthalpy of formation of an element in its standard state is:",
+    "options": [
+      "Zero",
+      "Positive",
+      "Negative",
+      "1 kJ/mol"
+    ],
+    "correctAnswer": "Zero",
+    "explanation": "ΔHf° of elements in standard state = 0 by convention."
+  },
+  {
+    "id": 522,
+    "topic": "Thermochemistry",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "The enthalpy change ΔH = Hproducts − Hreactants. For exothermic reaction:",
+    "options": [
+      "ΔH < 0",
+      "ΔH > 0",
+      "ΔH = 0",
+      "ΔH = ∞"
+    ],
+    "correctAnswer": "ΔH < 0",
+    "explanation": "Exothermic: products have lower enthalpy than reactants → ΔH negative."
+  },
+  {
+    "id": 523,
+    "topic": "Thermochemistry",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "Calorimetry: q = mcΔT. Mass=200g, c=4.18 J/(g·K), ΔT=5°C, q =",
+    "options": [
+      "4180 J",
+      "2000 J",
+      "838 J",
+      "20900 J"
+    ],
+    "correctAnswer": "4180 J",
+    "explanation": "q = 200×4.18×5 = 4180 J."
+  },
+  {
+    "id": 524,
+    "topic": "Periodic Table",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Which element has the highest melting point?",
+    "options": [
+      "Tungsten (W)",
+      "Iron (Fe)",
+      "Carbon",
+      "Platinum"
+    ],
+    "correctAnswer": "Tungsten (W)",
+    "explanation": "Tungsten has the highest melting point of all metals (~3422°C)."
+  },
+  {
+    "id": 525,
+    "topic": "Periodic Table",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Diagonal relationship: properties of Li resemble those of:",
+    "options": [
+      "Mg",
+      "Na",
+      "Be",
+      "K"
+    ],
+    "correctAnswer": "Mg",
+    "explanation": "Diagonal relationship: Li (Group 1, Period 2) resembles Mg (Group 2, Period 3)."
+  },
+  {
+    "id": 526,
+    "topic": "Periodic Table",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "First ionisation energy of Na < Mg because:",
+    "options": [
+      "Na has one valence electron easily removed",
+      "Mg has higher nuclear charge",
+      "Na is larger than Mg",
+      "Na is in d-block"
+    ],
+    "correctAnswer": "Na has one valence electron easily removed",
+    "explanation": "Na (3s¹) loses one electron easily; Mg (3s²) holds electrons more tightly due to Zeff."
+  },
+  {
+    "id": 527,
+    "topic": "Periodic Table",
+    "year": 2021,
+    "difficulty": "easy",
+    "question": "Number of periods in modern periodic table:",
+    "options": [
+      "7",
+      "8",
+      "6",
+      "9"
+    ],
+    "correctAnswer": "7",
+    "explanation": "Modern periodic table has 7 periods (rows)."
+  },
+  {
+    "id": 528,
+    "topic": "Periodic Table",
+    "year": 2020,
+    "difficulty": "medium",
+    "question": "Which of the following is a metalloid?",
+    "options": [
+      "Silicon",
+      "Sodium",
+      "Chlorine",
+      "Calcium"
+    ],
+    "correctAnswer": "Silicon",
+    "explanation": "Silicon (Si) is a metalloid — intermediate properties between metals and non-metals."
+  },
+  {
+    "id": 529,
+    "topic": "Chemical Bonding",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Pi (π) bond is formed by:",
+    "options": [
+      "Lateral overlap of p-orbitals",
+      "End-on overlap of s-orbitals",
+      "s-p overlap",
+      "d-d overlap"
+    ],
+    "correctAnswer": "Lateral overlap of p-orbitals",
+    "explanation": "π bonds form by sideways overlap of parallel p-orbitals (above and below the bond axis)."
+  },
+  {
+    "id": 530,
+    "topic": "Chemical Bonding",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "A sigma (σ) bond allows free rotation while π bond:",
+    "options": [
+      "Restricts rotation",
+      "Allows more rotation",
+      "Has no effect on rotation",
+      "Only exists in rings"
+    ],
+    "correctAnswer": "Restricts rotation",
+    "explanation": "π bond locks the internuclear axis — rotation would break the lateral overlap."
+  },
+  {
+    "id": 531,
+    "topic": "Chemical Bonding",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "Hybridisation of carbon in methane (CH₄):",
+    "options": [
+      "sp³",
+      "sp²",
+      "sp",
+      "sp³d"
+    ],
+    "correctAnswer": "sp³",
+    "explanation": "CH₄: 4 bond pairs, 0 lone pairs → sp³ hybridised → tetrahedral (109.5°)."
+  },
+  {
+    "id": 532,
+    "topic": "Physical Chemistry",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Solubility product Ksp for AgCl = [Ag⁺][Cl⁻]. Precipitation occurs when:",
+    "options": [
+      "[Ag⁺][Cl⁻] > Ksp",
+      "[Ag⁺][Cl⁻] = Ksp",
+      "[Ag⁺][Cl⁻] < Ksp",
+      "Temperature drops"
+    ],
+    "correctAnswer": "[Ag⁺][Cl⁻] > Ksp",
+    "explanation": "Ionic product > Ksp → supersaturated → precipitation occurs."
+  },
+  {
+    "id": 533,
+    "topic": "Physical Chemistry",
+    "year": 2023,
+    "difficulty": "easy",
+    "question": "Colligative properties depend on:",
+    "options": [
+      "Number of solute particles",
+      "Nature of solute",
+      "Molecular mass of solvent",
+      "Colour of solution"
+    ],
+    "correctAnswer": "Number of solute particles",
+    "explanation": "Colligative: depends only on concentration (number) of particles, not their identity."
+  },
+  {
+    "id": 534,
+    "topic": "Physical Chemistry",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "For Henderson-Hasselbalch: pH = pKa + log([A⁻]/[HA]). Buffer at pH=pKa:",
+    "options": [
+      "[A⁻]=[HA] (equal concentrations)",
+      "[HA]=2[A⁻]",
+      "[A⁻]=2[HA]",
+      "pH=0"
+    ],
+    "correctAnswer": "[A⁻]=[HA] (equal concentrations)",
+    "explanation": "log([A⁻]/[HA])=0 when [A⁻]=[HA]; buffer works best at pH=pKa."
+  },
+  {
+    "id": 535,
+    "topic": "Physical Chemistry",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "Raoult's law deviation: non-ideal solution with stronger solute-solvent interactions shows:",
+    "options": [
+      "Negative deviation (lower Pvap)",
+      "Positive deviation (higher Pvap)",
+      "No deviation",
+      "Boiling at lower T"
+    ],
+    "correctAnswer": "Negative deviation (lower Pvap)",
+    "explanation": "Strong solute-solvent interaction reduces tendency to escape (evaporate) → lower vapour pressure."
+  },
+  {
+    "id": 536,
+    "topic": "Physical Chemistry",
+    "year": 2020,
+    "difficulty": "easy",
+    "question": "Osmotic pressure π = MRT. Unit of M in SI:",
+    "options": [
+      "mol/L (M)",
+      "mol/kg",
+      "g/mol",
+      "mol/m³"
+    ],
+    "correctAnswer": "mol/L (M)",
+    "explanation": "Molarity M = moles of solute per litre of solution."
+  },
+  {
+    "id": 537,
+    "topic": "Organic Chemistry",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Which of the following is a secondary alcohol?",
+    "options": [
+      "Propan-2-ol",
+      "Methanol",
+      "Ethanol",
+      "Butan-1-ol"
+    ],
+    "correctAnswer": "Propan-2-ol",
+    "explanation": "Propan-2-ol: −OH on C2 which is bonded to 2 other carbons → secondary."
+  },
+  {
+    "id": 538,
+    "topic": "Organic Chemistry",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Ketones cannot be oxidised easily because:",
+    "options": [
+      "No H on the carbonyl carbon",
+      "They are already reduced",
+      "They contain N atoms",
+      "They are aromatic"
+    ],
+    "correctAnswer": "No H on the carbonyl carbon",
+    "explanation": "Ketone R-CO-R' has no alpha-H on carbonyl C to oxidise → resistant to mild oxidation."
+  },
+  {
+    "id": 539,
+    "topic": "Organic Chemistry",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "The reaction of benzene with Br₂/FeBr₃ is:",
+    "options": [
+      "Electrophilic aromatic substitution",
+      "Free radical addition",
+      "Nucleophilic substitution",
+      "Elimination"
+    ],
+    "correctAnswer": "Electrophilic aromatic substitution",
+    "explanation": "FeBr₃ acts as Lewis acid catalyst; Br⁺ electrophile attacks benzene ring."
+  },
+  {
+    "id": 540,
+    "topic": "Organic Chemistry",
+    "year": 2021,
+    "difficulty": "easy",
+    "question": "The IUPAC name of CH₃CH₂OH is:",
+    "options": [
+      "Ethanol",
+      "Methanol",
+      "Propanol",
+      "Ethanal"
+    ],
+    "correctAnswer": "Ethanol",
+    "explanation": "CH₃CH₂OH = 2-carbon chain with −OH = ethanol."
+  },
+  {
+    "id": 541,
+    "topic": "Organic Chemistry",
+    "year": 2020,
+    "difficulty": "medium",
+    "question": "Condensation polymer is formed by:",
+    "options": [
+      "Monomers reacting with loss of small molecule (e.g. H₂O)",
+      "Addition of monomers with no byproduct",
+      "Breaking C=C double bonds",
+      "Hydrolysis"
+    ],
+    "correctAnswer": "Monomers reacting with loss of small molecule (e.g. H₂O)",
+    "explanation": "Condensation: polyester and polyamide form by losing H₂O/HCl between monomer units."
+  },
+  {
+    "id": 542,
+    "topic": "Hydrocarbons",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Butane (C₄H₁₀) and 2-methylpropane (isobutane) are:",
+    "options": [
+      "Structural isomers",
+      "Stereoisomers",
+      "Conformers",
+      "Identical compounds"
+    ],
+    "correctAnswer": "Structural isomers",
+    "explanation": "Same molecular formula C₄H₁₀ but different connectivity → structural isomers."
+  },
+  {
+    "id": 543,
+    "topic": "Hydrocarbons",
+    "year": 2023,
+    "difficulty": "easy",
+    "question": "Natural gas is mainly:",
+    "options": [
+      "Methane (CH₄)",
+      "Ethane",
+      "Propane",
+      "Butane"
+    ],
+    "correctAnswer": "Methane (CH₄)",
+    "explanation": "Natural gas is predominantly methane (~95%)."
+  },
+  {
+    "id": 544,
+    "topic": "Hydrocarbons",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "Catalytic reforming of petroleum converts:",
+    "options": [
+      "Alkanes to aromatic hydrocarbons",
+      "Alkenes to alkanes",
+      "Benzene to cyclohexane",
+      "Crude oil to kerosene"
+    ],
+    "correctAnswer": "Alkanes to aromatic hydrocarbons",
+    "explanation": "Reforming: linear alkanes → branched/aromatic hydrocarbons using Pt catalyst."
+  },
+  {
+    "id": 545,
+    "topic": "Reaction Kinetics",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "The units of rate constant k for second-order reaction:",
+    "options": [
+      "L/(mol·s)",
+      "mol/(L·s)",
+      "s⁻¹",
+      "L²/(mol²·s)"
+    ],
+    "correctAnswer": "L/(mol·s)",
+    "explanation": "Second order: rate=k[A]², k has units M⁻¹s⁻¹ = L mol⁻¹ s⁻¹."
+  },
+  {
+    "id": 546,
+    "topic": "Reaction Kinetics",
+    "year": 2023,
+    "difficulty": "easy",
+    "question": "Increasing surface area of a solid reactant:",
+    "options": [
+      "Increases rate",
+      "Decreases rate",
+      "Has no effect",
+      "Changes equilibrium"
+    ],
+    "correctAnswer": "Increases rate",
+    "explanation": "More surface area → more collision sites → faster reaction."
+  },
+  {
+    "id": 547,
+    "topic": "Atomic Structure",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Isotopes are atoms of the same element with different numbers of:",
+    "options": [
+      "Neutrons",
+      "Protons",
+      "Electrons",
+      "Shells"
+    ],
+    "correctAnswer": "Neutrons",
+    "explanation": "Isotopes: same Z (protons), different N (neutrons) → different mass number A."
+  },
+  {
+    "id": 548,
+    "topic": "Atomic Structure",
+    "year": 2023,
+    "difficulty": "easy",
+    "question": "Bohr's model correctly predicts energy levels for:",
+    "options": [
+      "Hydrogen atom",
+      "All atoms",
+      "Only noble gases",
+      "Multi-electron atoms"
+    ],
+    "correctAnswer": "Hydrogen atom",
+    "explanation": "Bohr model is exact for H (one-electron); fails for multi-electron atoms."
+  },
+  {
+    "id": 549,
+    "topic": "Stoichiometry",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Avogadro's number (6.022×10²³) represents the number of particles in:",
+    "options": [
+      "1 mole",
+      "1 gram",
+      "1 litre",
+      "1 kg"
+    ],
+    "correctAnswer": "1 mole",
+    "explanation": "1 mol of any substance contains 6.022×10²³ elementary entities."
+  },
+  {
+    "id": 550,
+    "topic": "Stoichiometry",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Normality N = equivalents/L. 1 M H₂SO₄ (diprotic acid) has normality:",
+    "options": [
+      "2 N",
+      "1 N",
+      "0.5 N",
+      "4 N"
+    ],
+    "correctAnswer": "2 N",
+    "explanation": "H₂SO₄ can donate 2 H⁺; N = M × n-factor = 1×2 = 2 N."
+  },
+  {
+    "id": 551,
+    "topic": "Chemical Equilibrium",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Dynamic equilibrium means:",
+    "options": [
+      "Forward and reverse rates are equal",
+      "Reaction has stopped",
+      "Products are destroyed",
+      "Concentrations change continuously"
+    ],
+    "correctAnswer": "Forward and reverse rates are equal",
+    "explanation": "At equilibrium: Rf = Rr; concentrations are constant but reactions still occur."
+  },
+  {
+    "id": 552,
+    "topic": "Chemical Equilibrium",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "For exothermic reaction at equilibrium, increasing temperature:",
+    "options": [
+      "Shifts equilibrium to reactants (Kc decreases)",
+      "Shifts to products",
+      "Does not affect Kc",
+      "Increases yield"
+    ],
+    "correctAnswer": "Shifts equilibrium to reactants (Kc decreases)",
+    "explanation": "Le Chatelier: heat is a product; adding heat shifts equilibrium left → less product."
+  },
+  {
+    "id": 553,
+    "topic": "Electrochemistry",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Faraday's second law: masses deposited by same charge are proportional to:",
+    "options": [
+      "Equivalent weights",
+      "Atomic numbers",
+      "Molecular masses",
+      "Ionic radii"
+    ],
+    "correctAnswer": "Equivalent weights",
+    "explanation": "m ∝ E (equivalent weight = M/n); same charge deposits in ratio of E values."
+  },
+  {
+    "id": 554,
+    "topic": "Electrochemistry",
+    "year": 2023,
+    "difficulty": "hard",
+    "question": "EMF of cell at non-standard conditions is calculated using:",
+    "options": [
+      "Nernst equation",
+      "Hess's law",
+      "Faraday's law",
+      "Arrhenius equation"
+    ],
+    "correctAnswer": "Nernst equation",
+    "explanation": "Nernst: E = E° − (RT/nF)lnQ adjusts standard EMF for actual concentrations."
+  },
+  {
+    "id": 555,
+    "topic": "Thermochemistry",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Lattice enthalpy is energy required to:",
+    "options": [
+      "Separate ionic lattice to gaseous ions",
+      "Form ionic lattice from ions",
+      "Melt ionic solid",
+      "Dissolve ionic compound"
+    ],
+    "correctAnswer": "Separate ionic lattice to gaseous ions",
+    "explanation": "Lattice energy (endothermic): MX(s) → M⁺(g) + X⁻(g)."
+  },
+  {
+    "id": 556,
+    "topic": "Thermochemistry",
+    "year": 2023,
+    "difficulty": "easy",
+    "question": "ΔG = ΔH − TΔS. Spontaneous process when:",
+    "options": [
+      "ΔG < 0",
+      "ΔG > 0",
+      "ΔG = 0",
+      "ΔH > 0"
+    ],
+    "correctAnswer": "ΔG < 0",
+    "explanation": "Gibbs: ΔG<0 → spontaneous; ΔG>0 → non-spontaneous; ΔG=0 → equilibrium."
+  },
+  {
+    "id": 557,
+    "topic": "Periodic Table",
+    "year": 2024,
+    "difficulty": "hard",
+    "question": "Why does F have a lower electron affinity than Cl despite higher electronegativity?",
+    "options": [
+      "Small size of F: electron-electron repulsion in 2p",
+      "Higher nuclear charge",
+      "More shielding in F",
+      "Lower ionisation energy"
+    ],
+    "correctAnswer": "Small size of F: electron-electron repulsion in 2p",
+    "explanation": "F is smaller; adding electron to compact 2p creates more repulsion → less energy released vs Cl."
+  },
+  {
+    "id": 558,
+    "topic": "Periodic Table",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Anomalous behaviour of Li (compared to Group 1) resembles which element?",
+    "options": [
+      "Mg",
+      "Na",
+      "Be",
+      "K"
+    ],
+    "correctAnswer": "Mg",
+    "explanation": "Diagonal relationship: Li resembles Mg in properties (covalent character, hard, small ionic radius)."
+  },
+  {
+    "id": 559,
+    "topic": "Periodic Table",
+    "year": 2022,
+    "difficulty": "easy",
+    "question": "The lanthanide contraction causes elements below period 5 in same group to have:",
+    "options": [
+      "Similar atomic radius to period 5 elements",
+      "Larger radius",
+      "Different properties",
+      "Greater reactivity"
+    ],
+    "correctAnswer": "Similar atomic radius to period 5 elements",
+    "explanation": "4f electrons (lanthanides) poorly shield → Zeff increases → 5d and 6d have ~same size as 4d."
+  },
+  {
+    "id": 560,
+    "topic": "Chemical Bonding",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Coordinate (dative) bond is formed when:",
+    "options": [
+      "Both electrons come from one atom",
+      "Both electrons from different atoms",
+      "Electrons are transferred",
+      "No electrons shared"
+    ],
+    "correctAnswer": "Both electrons come from one atom",
+    "explanation": "Dative/coordinate bond: one atom donates both electrons of the shared pair."
+  },
+  {
+    "id": 561,
+    "topic": "Chemical Bonding",
+    "year": 2023,
+    "difficulty": "hard",
+    "question": "Bond order of O₂ by MO theory:",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "2",
+    "explanation": "MO: (σ1s)²(σ*1s)²(σ2s)²(σ*2s)²(σ2p)²(π2p)⁴(π*2p)²; BO=(8−4)/2=2."
+  },
+  {
+    "id": 562,
+    "topic": "Chemical Bonding",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "Van der Waals forces are weakest for:",
+    "options": [
+      "Small non-polar molecules",
+      "Large polar molecules",
+      "Ionic compounds",
+      "Hydrogen-bonded compounds"
+    ],
+    "correctAnswer": "Small non-polar molecules",
+    "explanation": "Dispersion forces ∝ size/polarisability; small non-polar molecules have fewest electrons → weakest VdW."
+  },
+  {
+    "id": 563,
+    "topic": "Physical Chemistry",
+    "year": 2024,
+    "difficulty": "hard",
+    "question": "Clausius-Clapeyron equation relates vapour pressure to:",
+    "options": [
+      "Temperature (enthalpy of vaporisation)",
+      "Concentration",
+      "Reaction rate",
+      "Entropy"
+    ],
+    "correctAnswer": "Temperature (enthalpy of vaporisation)",
+    "explanation": "lnP = −ΔHvap/RT + C; links P and T through ΔHvap."
+  },
+  {
+    "id": 564,
+    "topic": "Physical Chemistry",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Isotonic solutions have the same:",
+    "options": [
+      "Osmotic pressure",
+      "Density",
+      "Molarity",
+      "Colour"
+    ],
+    "correctAnswer": "Osmotic pressure",
+    "explanation": "Isotonic: equal osmotic pressure → no net osmosis between solutions."
+  },
+  {
+    "id": 565,
+    "topic": "Physical Chemistry",
+    "year": 2022,
+    "difficulty": "easy",
+    "question": "Effusion is the escape of gas through:",
+    "options": [
+      "A tiny hole (pinhole)",
+      "A large opening",
+      "A membrane",
+      "Cracks in a container"
+    ],
+    "correctAnswer": "A tiny hole (pinhole)",
+    "explanation": "Effusion (Graham's law): gas escapes through a pinhole into vacuum."
+  },
+  {
+    "id": 566,
+    "topic": "Organic Chemistry",
+    "year": 2024,
+    "difficulty": "hard",
+    "question": "E2 elimination reaction requires:",
+    "options": [
+      "Anti-periplanar H and leaving group",
+      "Syn arrangement",
+      "Tertiary carbocation",
+      "No base"
+    ],
+    "correctAnswer": "Anti-periplanar H and leaving group",
+    "explanation": "E2: concerted anti-elimination; H and LG must be anti-periplanar (180°) for orbital overlap."
+  },
+  {
+    "id": 567,
+    "topic": "Organic Chemistry",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "SN1 reaction is favoured by:",
+    "options": [
+      "Tertiary substrate + weak nucleophile + polar protic solvent",
+      "Primary substrate + strong base",
+      "Secondary substrate + strong Nu",
+      "High concentration of Nu"
+    ],
+    "correctAnswer": "Tertiary substrate + weak nucleophile + polar protic solvent",
+    "explanation": "SN1: 3° carbocation stable; polar protic solvents stabilise ionic intermediates; Nu strength unimportant."
+  },
+  {
+    "id": 568,
+    "topic": "Organic Chemistry",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "Grignard reagent (RMgX) acts as:",
+    "options": [
+      "Carbanion (nucleophile)",
+      "Electrophile",
+      "Oxidising agent",
+      "Acid catalyst"
+    ],
+    "correctAnswer": "Carbanion (nucleophile)",
+    "explanation": "R in RMgX is δ⁻ (carbon bound to electropositive Mg) → acts as carbanion nucleophile."
+  },
+  {
+    "id": 569,
+    "topic": "Organic Chemistry",
+    "year": 2021,
+    "difficulty": "easy",
+    "question": "Which of the following is a ketone?",
+    "options": [
+      "Propanone (CH₃COCH₃)",
+      "Ethanal (CH₃CHO)",
+      "Methanoic acid",
+      "Ethanol"
+    ],
+    "correctAnswer": "Propanone (CH₃COCH₃)",
+    "explanation": "Ketone: carbonyl group (C=O) flanked by two carbon groups → propanone."
+  },
+  {
+    "id": 570,
+    "topic": "Hydrocarbons",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "LPG (liquefied petroleum gas) is mainly:",
+    "options": [
+      "Propane and butane",
+      "Methane",
+      "Ethane",
+      "Pentane"
+    ],
+    "correctAnswer": "Propane and butane",
+    "explanation": "LPG = liquefied propane (C₃H₈) and butane (C₄H₁₀) mixture."
+  },
+  {
+    "id": 571,
+    "topic": "Hydrocarbons",
+    "year": 2023,
+    "difficulty": "hard",
+    "question": "Ozonolysis of alkenes followed by reductive workup gives:",
+    "options": [
+      "Aldehydes and ketones",
+      "Carboxylic acids",
+      "Alcohols",
+      "Esters"
+    ],
+    "correctAnswer": "Aldehydes and ketones",
+    "explanation": "Reductive ozonolysis (Zn/H₂O): C=C cleaved → aldehydes from CH₂, ketones from CR₂."
+  },
+  {
+    "id": 572,
+    "topic": "Hydrocarbons",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "Friedel-Crafts alkylation of benzene uses:",
+    "options": [
+      "RCl and AlCl₃",
+      "R-OH",
+      "NaOH",
+      "H₂SO₄ alone"
+    ],
+    "correctAnswer": "RCl and AlCl₃",
+    "explanation": "Friedel-Crafts: alkyl halide (RX) + Lewis acid (AlCl₃) generates carbocation → EAS."
+  },
+  {
+    "id": 573,
+    "topic": "Stoichiometry",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Mass fraction of Na in NaCl (Na=23, Cl=35.5):",
+    "options": [
+      "39.3%",
+      "60.7%",
+      "23%",
+      "35.5%"
+    ],
+    "correctAnswer": "39.3%",
+    "explanation": "Mass fraction = 23/(23+35.5) × 100 = 23/58.5 × 100 ≈ 39.3%."
+  },
+  {
+    "id": 574,
+    "topic": "Stoichiometry",
+    "year": 2023,
+    "difficulty": "easy",
+    "question": "Percentage composition of H in H₂O (H=1, O=16):",
+    "options": [
+      "11.1%",
+      "88.9%",
+      "5.6%",
+      "22.2%"
+    ],
+    "correctAnswer": "11.1%",
+    "explanation": "% H = 2×1/18 × 100 = 11.1%."
+  },
+  {
+    "id": 575,
+    "topic": "Chemical Equilibrium",
+    "year": 2024,
+    "difficulty": "hard",
+    "question": "Buffer capacity is maximum when:",
+    "options": [
+      "pH = pKa ([acid]=[conjugate base])",
+      "pH = 0",
+      "Only acid is present",
+      "Only base is present"
+    ],
+    "correctAnswer": "pH = pKa ([acid]=[conjugate base])",
+    "explanation": "Buffer is most effective at pH=pKa; equal concentrations of acid and conjugate base."
+  },
+  {
+    "id": 576,
+    "topic": "Chemical Equilibrium",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Common ion effect suppresses ionisation because:",
+    "options": [
+      "Adding a common ion shifts equilibrium to reactants",
+      "It raises temperature",
+      "It is a catalyst",
+      "It removes the weak acid"
+    ],
+    "correctAnswer": "Adding a common ion shifts equilibrium to reactants",
+    "explanation": "Le Chatelier: adding product (common ion) → equilibrium shifts left → less ionisation."
+  },
+  {
+    "id": 577,
+    "topic": "Reaction Kinetics",
+    "year": 2024,
+    "difficulty": "hard",
+    "question": "Half-life of zeroth order reaction: t₁/₂ =",
+    "options": [
+      "[A]₀/(2k)",
+      "0.693/k",
+      "1/(k[A]₀)",
+      "2k/[A]₀"
+    ],
+    "correctAnswer": "[A]₀/(2k)",
+    "explanation": "For zeroth order: [A] = [A]₀ − kt; t₁/₂ = [A]₀/(2k)."
+  },
+  {
+    "id": 578,
+    "topic": "Reaction Kinetics",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Molecularity of a reaction is:",
+    "options": [
+      "Number of molecules in rate-determining step",
+      "Order of reaction",
+      "Number of products",
+      "Rate × concentration"
+    ],
+    "correctAnswer": "Number of molecules in rate-determining step",
+    "explanation": "Molecularity: number of molecules/atoms colliding in the rate-determining elementary step."
+  },
+  {
+    "id": 579,
+    "topic": "Atomic Structure",
+    "year": 2024,
+    "difficulty": "hard",
+    "question": "Photoelectric effect: Einstein proposed E_photon = work function + KE_electron. If KE=0:",
+    "options": [
+      "f = f₀ (threshold frequency)",
+      "f > f₀",
+      "Intensity increases",
+      "Electrons absorbed"
+    ],
+    "correctAnswer": "f = f₀ (threshold frequency)",
+    "explanation": "At threshold: hf₀ = φ (work function); KE=0; min frequency to eject electrons."
+  },
+  {
+    "id": 580,
+    "topic": "Atomic Structure",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Emission spectrum of hydrogen has series in UV called:",
+    "options": [
+      "Lyman series",
+      "Balmer series",
+      "Paschen series",
+      "Brackett series"
+    ],
+    "correctAnswer": "Lyman series",
+    "explanation": "Lyman series: transitions to n=1 → UV photons emitted."
+  },
+  {
+    "id": 581,
+    "topic": "Electrochemistry",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Nickel-cadmium (Ni-Cd) battery is rechargeable because:",
+    "options": [
+      "The redox reactions are reversible",
+      "It uses acid electrolyte",
+      "It has high EMF",
+      "Cadmium is noble"
+    ],
+    "correctAnswer": "The redox reactions are reversible",
+    "explanation": "Secondary/rechargeable cells: electrode reactions can be reversed by applying external current."
+  },
+  {
+    "id": 582,
+    "topic": "Electrochemistry",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Electrolytic refining purifies metals at the:",
+    "options": [
+      "Cathode (pure metal deposits)",
+      "Anode",
+      "Electrolyte",
+      "Salt bridge"
+    ],
+    "correctAnswer": "Cathode (pure metal deposits)",
+    "explanation": "Impure metal anode dissolves; pure metal deposits at cathode."
+  },
+  {
+    "id": 583,
+    "topic": "Thermochemistry",
+    "year": 2024,
+    "difficulty": "hard",
+    "question": "For a reaction, ΔG = ΔH − TΔS. At equilibrium ΔG =",
+    "options": [
+      "0",
+      "ΔH",
+      "−TΔS",
+      "RT"
+    ],
+    "correctAnswer": "0",
+    "explanation": "Equilibrium: ΔG=0; system has minimum Gibbs energy; ΔH=TΔS."
+  },
+  {
+    "id": 584,
+    "topic": "Thermochemistry",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Enthalpy of neutralisation of strong acid and strong base is always:",
+    "options": [
+      "−57.3 kJ/mol (approximately)",
+      "Variable",
+      "Positive",
+      "Zero"
+    ],
+    "correctAnswer": "−57.3 kJ/mol (approximately)",
+    "explanation": "Strong acid + strong base: H⁺(aq)+OH⁻(aq)→H₂O; ΔH≈−57.3 kJ/mol always."
+  },
+  {
+    "id": 585,
+    "topic": "Hydrocarbons",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Halogenation of methane CH₄ + Cl₂ → CH₃Cl + HCl is initiated by:",
+    "options": [
+      "UV light (homolytic cleavage of Cl₂)",
+      "AlCl₃",
+      "Br₂",
+      "H₂SO₄"
+    ],
+    "correctAnswer": "UV light (homolytic cleavage of Cl₂)",
+    "explanation": "hν → Cl•+Cl• (radicals); free radical chain mechanism begins."
+  },
+  {
+    "id": 586,
+    "topic": "Organic Chemistry",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Benedict's test is positive (brick-red precipitate) for:",
+    "options": [
+      "Reducing sugars (e.g. glucose)",
+      "Non-reducing sugars (sucrose)",
+      "Starch",
+      "Proteins"
+    ],
+    "correctAnswer": "Reducing sugars (e.g. glucose)",
+    "explanation": "Benedict's: Cu²⁺ reduced to Cu₂O by aldehyde/α-hydroxy ketone → red precipitate."
+  },
+  {
+    "id": 587,
+    "topic": "Physical Chemistry",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Charle's law: at constant pressure, V ∝ T. If T increases from 300K to 600K, V:",
+    "options": [
+      "Doubles",
+      "Halves",
+      "Stays same",
+      "Triples"
+    ],
+    "correctAnswer": "Doubles",
+    "explanation": "V/T = constant; T→2T → V→2V."
+  },
+  {
+    "id": 588,
+    "topic": "Physical Chemistry",
+    "year": 2023,
+    "difficulty": "easy",
+    "question": "Avogadro's law: at same T and P, equal volumes of gases contain:",
+    "options": [
+      "Equal number of molecules",
+      "Equal masses",
+      "Same moles only if same gas",
+      "Different numbers"
+    ],
+    "correctAnswer": "Equal number of molecules",
+    "explanation": "Avogadro: equal V at same T,P → same n (moles) → same N (molecules)."
+  },
+  {
+    "id": 589,
+    "topic": "Reaction Kinetics",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Catalyst increases rate by:",
+    "options": [
+      "Lowering activation energy",
+      "Increasing reactant concentration",
+      "Raising temperature",
+      "Changing equilibrium position"
+    ],
+    "correctAnswer": "Lowering activation energy",
+    "explanation": "Catalyst provides alternative pathway with lower Ea → more successful collisions."
+  },
+  {
+    "id": 590,
+    "topic": "Reaction Kinetics",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "In rate law r = k[A]^m[B]^n, total order of reaction:",
+    "options": [
+      "m+n",
+      "mn",
+      "m/n",
+      "m−n"
+    ],
+    "correctAnswer": "m+n",
+    "explanation": "Overall order = sum of all exponents in the rate law."
+  },
+  {
+    "id": 591,
+    "topic": "Physical Chemistry",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Which gas law combines Boyle's and Charles' laws?",
+    "options": [
+      "Ideal gas law (PV=nRT)",
+      "Dalton's law",
+      "Henry's law",
+      "Graham's law"
+    ],
+    "correctAnswer": "Ideal gas law (PV=nRT)",
+    "explanation": "PV=nRT unifies Boyle (P∝1/V at const T) and Charles (V∝T at const P)."
+  },
+  {
+    "id": 592,
+    "topic": "Stoichiometry",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Molecular formula of glucose is:",
+    "options": [
+      "C₆H₁₂O₆",
+      "C₆H₁₀O₅",
+      "C₁₂H₂₂O₁₁",
+      "CH₂O"
+    ],
+    "correctAnswer": "C₆H₁₂O₆",
+    "explanation": "Glucose (a monosaccharide): C₆H₁₂O₆; empirical formula is CH₂O."
+  },
+  {
+    "id": 593,
+    "topic": "Organic Chemistry",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Which functional group is present in carboxylic acids?",
+    "options": [
+      "−COOH",
+      "−OH",
+      "−CHO",
+      "−CO−"
+    ],
+    "correctAnswer": "−COOH",
+    "explanation": "Carboxyl group (−COOH) = carbonyl (C=O) + hydroxyl (−OH) on same carbon."
+  },
+  {
+    "id": 594,
+    "topic": "Periodic Table",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Which of these is the most electronegative element?",
+    "options": [
+      "Fluorine (F)",
+      "Oxygen (O)",
+      "Chlorine (Cl)",
+      "Nitrogen (N)"
+    ],
+    "correctAnswer": "Fluorine (F)",
+    "explanation": "F has the highest electronegativity (3.98 on Pauling scale)."
+  },
+  {
+    "id": 595,
+    "topic": "Chemical Bonding",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "NaCl is held together by:",
+    "options": [
+      "Ionic bonds",
+      "Covalent bonds",
+      "Metallic bonds",
+      "Hydrogen bonds"
+    ],
+    "correctAnswer": "Ionic bonds",
+    "explanation": "Na⁺ and Cl⁻ are held by electrostatic attraction (ionic bond)."
+  },
+  {
+    "id": 596,
+    "topic": "Atomic Structure",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "The nucleus of an atom consists of:",
+    "options": [
+      "Protons and neutrons",
+      "Protons and electrons",
+      "Neutrons and electrons",
+      "Only protons"
+    ],
+    "correctAnswer": "Protons and neutrons",
+    "explanation": "Nucleus: protons (+ve) + neutrons (neutral). Electrons orbit outside."
+  },
+  {
+    "id": 597,
+    "topic": "Thermochemistry",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "When a system absorbs heat from surroundings, q is:",
+    "options": [
+      "Positive (endothermic)",
+      "Negative (exothermic)",
+      "Zero",
+      "Infinite"
+    ],
+    "correctAnswer": "Positive (endothermic)",
+    "explanation": "System gains heat → q>0 (endothermic). System releases heat → q<0 (exothermic)."
+  },
+  {
+    "id": 598,
+    "topic": "Chemical Equilibrium",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "In the equilibrium: N₂(g) + O₂(g) ⇌ 2NO(g), Kc = [NO]² / [N₂][O₂]. If Kc is very small:",
+    "options": [
+      "Reactants are favoured",
+      "Products are favoured",
+      "Equal amounts",
+      "No reaction occurs at all"
+    ],
+    "correctAnswer": "Reactants are favoured",
+    "explanation": "Very small Kc (Kc<<1) → equilibrium lies far to the left → mostly reactants."
+  },
+  {
+    "id": 599,
+    "topic": "Hydrocarbons",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Which of the following is an unsaturated hydrocarbon?",
+    "options": [
+      "Ethene (C₂H₄)",
+      "Ethane (C₂H₆)",
+      "Methane (CH₄)",
+      "Propane (C₃H₈)"
+    ],
+    "correctAnswer": "Ethene (C₂H₄)",
+    "explanation": "Unsaturated: contains C=C double bond. Ethene (CH₂=CH₂) is the simplest alkene."
+  },
+  {
+    "id": 600,
+    "topic": "Reaction Kinetics",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Which factor does NOT affect the rate of a chemical reaction?",
+    "options": [
+      "Colour of reactants",
+      "Temperature",
+      "Concentration",
+      "Catalyst"
+    ],
+    "correctAnswer": "Colour of reactants",
+    "explanation": "Colour is a physical property that does not affect the rate of a chemical reaction."
   }
 ]

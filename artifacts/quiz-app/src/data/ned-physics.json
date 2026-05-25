@@ -6748,5 +6748,2255 @@
     ],
     "correctAnswer": "Absorb excess neutrons",
     "explanation": "Control rods (boron/cadmium) absorb neutrons to regulate chain reaction."
+  },
+  {
+    "id": 451,
+    "topic": "Rotational Motion",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Torque = r × F. If r=2 m and F=10 N at 90°, torque =",
+    "options": [
+      "20 N·m",
+      "5 N·m",
+      "12 N·m",
+      "100 N·m"
+    ],
+    "correctAnswer": "20 N·m",
+    "explanation": "τ = rF sinθ = 2×10×sin90° = 20 N·m."
+  },
+  {
+    "id": 452,
+    "topic": "Rotational Motion",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Moment of inertia of a solid sphere about its centre is:",
+    "options": [
+      "2mr²/5",
+      "mr²",
+      "mr²/2",
+      "2mr²/3"
+    ],
+    "correctAnswer": "2mr²/5",
+    "explanation": "I = (2/5)mr² for a solid sphere through its centre."
+  },
+  {
+    "id": 453,
+    "topic": "Rotational Motion",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "Angular velocity ω = 2π rad in 1 s. Frequency:",
+    "options": [
+      "1 Hz",
+      "2π Hz",
+      "0.5 Hz",
+      "π Hz"
+    ],
+    "correctAnswer": "1 Hz",
+    "explanation": "ω = 2πf → f = ω/(2π) = 2π/(2π) = 1 Hz."
+  },
+  {
+    "id": 454,
+    "topic": "Rotational Motion",
+    "year": 2021,
+    "difficulty": "hard",
+    "question": "A body rolls without slipping. Its total KE is:",
+    "options": [
+      "(1/2)mv²+(1/2)Iω²",
+      "(1/2)mv²",
+      "(1/2)Iω²",
+      "mv²"
+    ],
+    "correctAnswer": "(1/2)mv²+(1/2)Iω²",
+    "explanation": "Total KE = translational + rotational KE."
+  },
+  {
+    "id": 455,
+    "topic": "Rotational Motion",
+    "year": 2020,
+    "difficulty": "medium",
+    "question": "Conservation of angular momentum applies when external torque is:",
+    "options": [
+      "Zero",
+      "Maximum",
+      "Minimum",
+      "Constant"
+    ],
+    "correctAnswer": "Zero",
+    "explanation": "L = Iω = constant when τ_ext = 0."
+  },
+  {
+    "id": 456,
+    "topic": "Fluid Dynamics",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Pascal's principle states that pressure applied to enclosed fluid is:",
+    "options": [
+      "Transmitted equally in all directions",
+      "Reduced by depth",
+      "Only transmitted upward",
+      "Lost due to viscosity"
+    ],
+    "correctAnswer": "Transmitted equally in all directions",
+    "explanation": "Pascal: pressure applied at any point is distributed uniformly throughout."
+  },
+  {
+    "id": 457,
+    "topic": "Fluid Dynamics",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Bernoulli's equation relates: speed, pressure and:",
+    "options": [
+      "Height (potential energy)",
+      "Temperature",
+      "Viscosity",
+      "Density gradient"
+    ],
+    "correctAnswer": "Height (potential energy)",
+    "explanation": "Bernoulli: P + ½ρv² + ρgh = constant — energy conservation for fluids."
+  },
+  {
+    "id": 458,
+    "topic": "Fluid Dynamics",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "Viscosity of a fluid resists:",
+    "options": [
+      "Flow between layers",
+      "Pressure increase",
+      "Buoyancy",
+      "Density changes"
+    ],
+    "correctAnswer": "Flow between layers",
+    "explanation": "Viscosity is internal friction between fluid layers moving at different speeds."
+  },
+  {
+    "id": 459,
+    "topic": "Fluid Dynamics",
+    "year": 2021,
+    "difficulty": "hard",
+    "question": "Flow rate Q = Av. If pipe area halves, speed:",
+    "options": [
+      "Doubles",
+      "Halves",
+      "Stays same",
+      "Quadruples"
+    ],
+    "correctAnswer": "Doubles",
+    "explanation": "Continuity: A₁v₁=A₂v₂; if A₂=A₁/2, then v₂=2v₁."
+  },
+  {
+    "id": 460,
+    "topic": "Fluid Dynamics",
+    "year": 2020,
+    "difficulty": "easy",
+    "question": "Streamline flow is also called:",
+    "options": [
+      "Laminar flow",
+      "Turbulent flow",
+      "Chaotic flow",
+      "Viscous flow"
+    ],
+    "correctAnswer": "Laminar flow",
+    "explanation": "Streamline/laminar: smooth, orderly fluid flow in parallel layers."
+  },
+  {
+    "id": 461,
+    "topic": "SHM",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "In SHM, acceleration is always directed:",
+    "options": [
+      "Towards equilibrium",
+      "Away from equilibrium",
+      "Perpendicular to motion",
+      "In direction of velocity"
+    ],
+    "correctAnswer": "Towards equilibrium",
+    "explanation": "SHM: a = −ω²x; always restoring (towards equilibrium)."
+  },
+  {
+    "id": 462,
+    "topic": "SHM",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Time period of a simple pendulum T = 2π√(L/g). If L quadruples, T:",
+    "options": [
+      "Doubles",
+      "Halves",
+      "Quadruples",
+      "Stays same"
+    ],
+    "correctAnswer": "Doubles",
+    "explanation": "T ∝ √L; if L→4L, T→2T."
+  },
+  {
+    "id": 463,
+    "topic": "SHM",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "At equilibrium in SHM, KE is:",
+    "options": [
+      "Maximum",
+      "Minimum",
+      "Zero",
+      "Equal to PE"
+    ],
+    "correctAnswer": "Maximum",
+    "explanation": "At equilibrium: displacement=0, speed is maximum → KE maximum."
+  },
+  {
+    "id": 464,
+    "topic": "SHM",
+    "year": 2021,
+    "difficulty": "hard",
+    "question": "For SHM with amplitude A and angular frequency ω, max speed =",
+    "options": [
+      "Aω",
+      "A/ω",
+      "ω/A",
+      "A²ω"
+    ],
+    "correctAnswer": "Aω",
+    "explanation": "v_max = Aω (at equilibrium position)."
+  },
+  {
+    "id": 465,
+    "topic": "Waves",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "In a transverse wave, particles vibrate:",
+    "options": [
+      "Perpendicular to wave propagation",
+      "Parallel to propagation",
+      "In circular paths",
+      "Randomly"
+    ],
+    "correctAnswer": "Perpendicular to wave propagation",
+    "explanation": "Transverse wave: displacement ⊥ to propagation direction."
+  },
+  {
+    "id": 466,
+    "topic": "Nuclear Physics",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "The binding energy per nucleon is greatest for:",
+    "options": [
+      "Iron-56",
+      "Hydrogen",
+      "Uranium-238",
+      "Carbon-12"
+    ],
+    "correctAnswer": "Iron-56",
+    "explanation": "Fe-56 has the highest binding energy per nucleon (~8.8 MeV) — most stable nucleus."
+  },
+  {
+    "id": 467,
+    "topic": "Nuclear Physics",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "In nuclear fission, a heavy nucleus:",
+    "options": [
+      "Splits into lighter nuclei releasing energy",
+      "Combines with another nucleus",
+      "Emits alpha particles only",
+      "Absorbs neutrons without change"
+    ],
+    "correctAnswer": "Splits into lighter nuclei releasing energy",
+    "explanation": "Fission: heavy nucleus (e.g. U-235) splits when struck by neutron, releasing energy."
+  },
+  {
+    "id": 468,
+    "topic": "Nuclear Physics",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "Half-life is the time for radioactive sample to:",
+    "options": [
+      "Reduce to half its activity",
+      "Completely decay",
+      "Double its activity",
+      "Reach equilibrium"
+    ],
+    "correctAnswer": "Reduce to half its activity",
+    "explanation": "t₁/₂: time for N to reduce to N/2."
+  },
+  {
+    "id": 469,
+    "topic": "Nuclear Physics",
+    "year": 2021,
+    "difficulty": "hard",
+    "question": "Einstein's mass-energy relation E = mc² shows:",
+    "options": [
+      "Mass and energy are equivalent",
+      "Speed of light = mass",
+      "Energy is always constant",
+      "Mass increases with temperature"
+    ],
+    "correctAnswer": "Mass and energy are equivalent",
+    "explanation": "E=mc²: mass defect in nuclear reactions converts to energy."
+  },
+  {
+    "id": 470,
+    "topic": "Nuclear Physics",
+    "year": 2020,
+    "difficulty": "easy",
+    "question": "Gamma radiation is:",
+    "options": [
+      "High-energy electromagnetic radiation",
+      "Helium nucleus",
+      "High-speed electrons",
+      "Protons"
+    ],
+    "correctAnswer": "High-energy electromagnetic radiation",
+    "explanation": "Gamma rays are high-frequency EM radiation emitted by excited nucleus."
+  },
+  {
+    "id": 471,
+    "topic": "Thermodynamics",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "First law of thermodynamics: ΔU = Q − W. If 500 J heat added and 200 J work done, ΔU =",
+    "options": [
+      "300 J",
+      "700 J",
+      "200 J",
+      "500 J"
+    ],
+    "correctAnswer": "300 J",
+    "explanation": "ΔU = 500−200 = 300 J."
+  },
+  {
+    "id": 472,
+    "topic": "Thermodynamics",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "An isothermal process occurs at constant:",
+    "options": [
+      "Temperature",
+      "Pressure",
+      "Volume",
+      "Entropy"
+    ],
+    "correctAnswer": "Temperature",
+    "explanation": "Isothermal: ΔT=0 throughout the process."
+  },
+  {
+    "id": 473,
+    "topic": "Thermodynamics",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "Efficiency of a Carnot engine with Th=500K and Tc=300K:",
+    "options": [
+      "40%",
+      "60%",
+      "20%",
+      "80%"
+    ],
+    "correctAnswer": "40%",
+    "explanation": "η = 1−Tc/Th = 1−300/500 = 0.4 = 40%."
+  },
+  {
+    "id": 474,
+    "topic": "Thermodynamics",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "Entropy of the universe in spontaneous processes:",
+    "options": [
+      "Always increases",
+      "Always decreases",
+      "Stays constant",
+      "Can decrease"
+    ],
+    "correctAnswer": "Always increases",
+    "explanation": "Second law: ΔS_universe ≥ 0 for all real processes."
+  },
+  {
+    "id": 475,
+    "topic": "Thermodynamics",
+    "year": 2020,
+    "difficulty": "easy",
+    "question": "Adiabatic process: no exchange of:",
+    "options": [
+      "Heat",
+      "Work",
+      "Pressure",
+      "Volume"
+    ],
+    "correctAnswer": "Heat",
+    "explanation": "Adiabatic: Q=0; system is perfectly insulated."
+  },
+  {
+    "id": 476,
+    "topic": "Electromagnetism",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Faraday's law: induced EMF is proportional to the rate of change of:",
+    "options": [
+      "Magnetic flux",
+      "Current",
+      "Resistance",
+      "Voltage"
+    ],
+    "correctAnswer": "Magnetic flux",
+    "explanation": "EMF = −dΦ/dt (Faraday's law of electromagnetic induction)."
+  },
+  {
+    "id": 477,
+    "topic": "Electromagnetism",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Lenz's law states that induced current opposes:",
+    "options": [
+      "The change in flux that caused it",
+      "The applied voltage",
+      "The resistance",
+      "The frequency"
+    ],
+    "correctAnswer": "The change in flux that caused it",
+    "explanation": "Lenz: induced current direction opposes the flux change (energy conservation)."
+  },
+  {
+    "id": 478,
+    "topic": "Electromagnetism",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "Capacitance of a parallel plate capacitor increases when:",
+    "options": [
+      "Plate area increases",
+      "Separation increases",
+      "Voltage increases",
+      "Current increases"
+    ],
+    "correctAnswer": "Plate area increases",
+    "explanation": "C = ε₀A/d; C ∝ A (larger plates store more charge at same voltage)."
+  },
+  {
+    "id": 479,
+    "topic": "Electromagnetism",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "Magnetic force on a charge q moving with velocity v in field B:",
+    "options": [
+      "F = qv×B",
+      "F = qE",
+      "F = qvB only",
+      "F = q/B"
+    ],
+    "correctAnswer": "F = qv×B",
+    "explanation": "Lorentz force: F = q(v×B); depends on angle between v and B."
+  },
+  {
+    "id": 480,
+    "topic": "Electromagnetism",
+    "year": 2020,
+    "difficulty": "easy",
+    "question": "The SI unit of magnetic flux (Φ) is:",
+    "options": [
+      "Weber (Wb)",
+      "Tesla",
+      "Ampere·metre",
+      "Henry"
+    ],
+    "correctAnswer": "Weber (Wb)",
+    "explanation": "Magnetic flux Φ = BA; 1 Wb = 1 T·m²."
+  },
+  {
+    "id": 481,
+    "topic": "Optics",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Lens formula: 1/v − 1/u = 1/f. If u=−20cm, f=10cm, then v =",
+    "options": [
+      "20 cm",
+      "−20 cm",
+      "10 cm",
+      "−10 cm"
+    ],
+    "correctAnswer": "20 cm",
+    "explanation": "1/v = 1/f+1/u = 1/10+1/(−20) = 2/20−1/20 = 1/20 → v=20 cm."
+  },
+  {
+    "id": 482,
+    "topic": "Optics",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Power of a lens P = 1/f. Lens with f=−0.5 m is:",
+    "options": [
+      "Diverging, −2 D",
+      "Converging, +2 D",
+      "Converging, −2 D",
+      "Diverging, +2 D"
+    ],
+    "correctAnswer": "Diverging, −2 D",
+    "explanation": "P = 1/(−0.5) = −2 D; negative power → diverging (concave) lens."
+  },
+  {
+    "id": 483,
+    "topic": "Optics",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "When light goes from dense to rare medium, refracted ray:",
+    "options": [
+      "Bends away from normal",
+      "Bends towards normal",
+      "Goes straight",
+      "Reflects completely"
+    ],
+    "correctAnswer": "Bends away from normal",
+    "explanation": "Snell's law: n₁sinθ₁=n₂sinθ₂; n₁>n₂ → θ₂>θ₁ (ray bends away from normal)."
+  },
+  {
+    "id": 484,
+    "topic": "Optics",
+    "year": 2021,
+    "difficulty": "easy",
+    "question": "Wavelength of visible light roughly spans:",
+    "options": [
+      "400–700 nm",
+      "100–400 nm",
+      "700–1000 nm",
+      "1–100 nm"
+    ],
+    "correctAnswer": "400–700 nm",
+    "explanation": "Visible spectrum: violet ~400 nm to red ~700 nm."
+  },
+  {
+    "id": 485,
+    "topic": "Optics",
+    "year": 2020,
+    "difficulty": "medium",
+    "question": "Young's double-slit experiment demonstrates light's:",
+    "options": [
+      "Wave nature (interference)",
+      "Particle nature",
+      "Polarisation",
+      "Diffraction only"
+    ],
+    "correctAnswer": "Wave nature (interference)",
+    "explanation": "Interference fringes in YDSE prove light behaves as a wave."
+  },
+  {
+    "id": 486,
+    "topic": "Modern Physics",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Planck's quantum: energy of a photon E =",
+    "options": [
+      "hf",
+      "h/f",
+      "hc",
+      "f/h"
+    ],
+    "correctAnswer": "hf",
+    "explanation": "E = hf where h = 6.626×10⁻³⁴ J·s (Planck constant), f = frequency."
+  },
+  {
+    "id": 487,
+    "topic": "Modern Physics",
+    "year": 2023,
+    "difficulty": "hard",
+    "question": "In photoelectric effect, stopping potential depends on:",
+    "options": [
+      "Frequency of incident light",
+      "Intensity of light",
+      "Area of metal surface",
+      "Thickness of metal"
+    ],
+    "correctAnswer": "Frequency of incident light",
+    "explanation": "eV₀ = hf − φ; stopping potential depends on f, not intensity."
+  },
+  {
+    "id": 488,
+    "topic": "Modern Physics",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "de Broglie wavelength λ = h/p. If momentum doubles, λ:",
+    "options": [
+      "Halves",
+      "Doubles",
+      "Stays same",
+      "Quadruples"
+    ],
+    "correctAnswer": "Halves",
+    "explanation": "λ = h/p; p→2p → λ→h/(2p) = λ/2."
+  },
+  {
+    "id": 489,
+    "topic": "Modern Physics",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "The Compton effect shows light has:",
+    "options": [
+      "Momentum (particle property)",
+      "Only wavelength",
+      "No mass",
+      "Constant speed only"
+    ],
+    "correctAnswer": "Momentum (particle property)",
+    "explanation": "Compton scattering: photons carry momentum p=h/λ → wave-particle duality."
+  },
+  {
+    "id": 490,
+    "topic": "Mechanics",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Newton's second law: F = ma. If F=20 N, m=4 kg, a =",
+    "options": [
+      "5 m/s²",
+      "80 m/s²",
+      "0.2 m/s²",
+      "16 m/s²"
+    ],
+    "correctAnswer": "5 m/s²",
+    "explanation": "a = F/m = 20/4 = 5 m/s²."
+  },
+  {
+    "id": 491,
+    "topic": "Mechanics",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Work-energy theorem states that net work done on a body equals:",
+    "options": [
+      "Change in kinetic energy",
+      "Change in potential energy",
+      "Total energy",
+      "Change in momentum"
+    ],
+    "correctAnswer": "Change in kinetic energy",
+    "explanation": "W_net = ΔKE = ½mv²f − ½mv²i."
+  },
+  {
+    "id": 492,
+    "topic": "Mechanics",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "Impulse = F×t = change in:",
+    "options": [
+      "Momentum",
+      "Velocity",
+      "Kinetic energy",
+      "Acceleration"
+    ],
+    "correctAnswer": "Momentum",
+    "explanation": "Impulse-momentum theorem: J = FΔt = Δp = mΔv."
+  },
+  {
+    "id": 493,
+    "topic": "Mechanics",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "A projectile has maximum range when launched at:",
+    "options": [
+      "45°",
+      "30°",
+      "60°",
+      "90°"
+    ],
+    "correctAnswer": "45°",
+    "explanation": "Range R = v²sin2θ/g; maximum when sin2θ=1 → 2θ=90° → θ=45°."
+  },
+  {
+    "id": 494,
+    "topic": "Mechanics",
+    "year": 2020,
+    "difficulty": "easy",
+    "question": "Centre of gravity of uniform rectangular lamina is at its:",
+    "options": [
+      "Geometric centre",
+      "Corner",
+      "Edge",
+      "Diagonal only"
+    ],
+    "correctAnswer": "Geometric centre",
+    "explanation": "For uniform shapes, CG = geometric centroid = intersection of diagonals."
+  },
+  {
+    "id": 495,
+    "topic": "Mechanics",
+    "year": 2019,
+    "difficulty": "hard",
+    "question": "Escape velocity from Earth's surface: v = √(2gR). If R=6400km, g=9.8 m/s², v ≈",
+    "options": [
+      "11.2 km/s",
+      "9.8 km/s",
+      "6.4 km/s",
+      "7.9 km/s"
+    ],
+    "correctAnswer": "11.2 km/s",
+    "explanation": "v = √(2×9.8×6.4×10⁶) ≈ 11,200 m/s = 11.2 km/s."
+  },
+  {
+    "id": 496,
+    "topic": "Mechanics",
+    "year": 2018,
+    "difficulty": "medium",
+    "question": "Power = Work/time = Force × velocity. Unit of power:",
+    "options": [
+      "Watt",
+      "Joule",
+      "Newton",
+      "Pascal"
+    ],
+    "correctAnswer": "Watt",
+    "explanation": "Power unit = J/s = Watt (W)."
+  },
+  {
+    "id": 497,
+    "topic": "Waves",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Speed of sound in air at 0°C is approximately:",
+    "options": [
+      "331 m/s",
+      "300 m/s",
+      "340 m/s",
+      "3×10⁸ m/s"
+    ],
+    "correctAnswer": "331 m/s",
+    "explanation": "Speed of sound in air at 0°C ≈ 331 m/s (increases with temperature)."
+  },
+  {
+    "id": 498,
+    "topic": "Waves",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "The Doppler effect: when source approaches observer, perceived frequency:",
+    "options": [
+      "Increases",
+      "Decreases",
+      "Stays same",
+      "Becomes zero"
+    ],
+    "correctAnswer": "Increases",
+    "explanation": "Approaching source compresses sound waves → shorter λ → higher f."
+  },
+  {
+    "id": 499,
+    "topic": "Waves",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "Beats are produced when two waves have:",
+    "options": [
+      "Slightly different frequencies",
+      "Same frequency",
+      "Same amplitude",
+      "Different speeds"
+    ],
+    "correctAnswer": "Slightly different frequencies",
+    "explanation": "Beats: superposition of two close frequencies → periodic amplitude variation."
+  },
+  {
+    "id": 500,
+    "topic": "Waves",
+    "year": 2021,
+    "difficulty": "easy",
+    "question": "Wavelength is defined as:",
+    "options": [
+      "Distance between two successive crests",
+      "Height of a crest",
+      "Number of crests per second",
+      "Speed × frequency"
+    ],
+    "correctAnswer": "Distance between two successive crests",
+    "explanation": "λ = distance between two consecutive points in phase (crest to crest)."
+  },
+  {
+    "id": 501,
+    "topic": "Waves",
+    "year": 2020,
+    "difficulty": "medium",
+    "question": "In a stationary (standing) wave, nodes are points of:",
+    "options": [
+      "Zero displacement",
+      "Maximum displacement",
+      "Maximum pressure",
+      "Minimum speed"
+    ],
+    "correctAnswer": "Zero displacement",
+    "explanation": "Nodes: points where destructive interference gives zero amplitude."
+  },
+  {
+    "id": 502,
+    "topic": "SHM",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "For spring-mass system, T = 2π√(m/k). If k quadruples, T:",
+    "options": [
+      "Halves",
+      "Doubles",
+      "Stays same",
+      "Quadruples"
+    ],
+    "correctAnswer": "Halves",
+    "explanation": "T ∝ 1/√k; k→4k → T → T/2."
+  },
+  {
+    "id": 503,
+    "topic": "SHM",
+    "year": 2023,
+    "difficulty": "hard",
+    "question": "In SHM, potential energy at displacement x from equilibrium:",
+    "options": [
+      "(1/2)kx²",
+      "kx",
+      "(1/2)mv²",
+      "kx²"
+    ],
+    "correctAnswer": "(1/2)kx²",
+    "explanation": "PE = (1/2)kx² (analogous to spring PE)."
+  },
+  {
+    "id": 504,
+    "topic": "SHM",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "Phase difference between displacement and acceleration in SHM:",
+    "options": [
+      "180° (π rad)",
+      "90°",
+      "0°",
+      "270°"
+    ],
+    "correctAnswer": "180° (π rad)",
+    "explanation": "a = −ω²x; acceleration opposes displacement → 180° phase difference."
+  },
+  {
+    "id": 505,
+    "topic": "Thermodynamics",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Conduction of heat is best in:",
+    "options": [
+      "Metals",
+      "Wood",
+      "Glass",
+      "Vacuum"
+    ],
+    "correctAnswer": "Metals",
+    "explanation": "Metals have free electrons that efficiently transfer thermal energy."
+  },
+  {
+    "id": 506,
+    "topic": "Thermodynamics",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Absolute zero (0 K) in Celsius is:",
+    "options": [
+      "−273.15°C",
+      "0°C",
+      "273°C",
+      "−100°C"
+    ],
+    "correctAnswer": "−273.15°C",
+    "explanation": "K = °C + 273.15; 0 K = −273.15°C."
+  },
+  {
+    "id": 507,
+    "topic": "Thermodynamics",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "For a gas: PV = nRT. If T doubles and V halves, P becomes:",
+    "options": [
+      "4P₀",
+      "2P₀",
+      "P₀",
+      "P₀/4"
+    ],
+    "correctAnswer": "4P₀",
+    "explanation": "P = nRT/V; T→2T and V→V/2 → P→4P."
+  },
+  {
+    "id": 508,
+    "topic": "Thermodynamics",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "Internal energy of an ideal gas depends on:",
+    "options": [
+      "Temperature only",
+      "Pressure only",
+      "Volume only",
+      "Both pressure and volume"
+    ],
+    "correctAnswer": "Temperature only",
+    "explanation": "For ideal gas, U = (f/2)nRT; depends only on T."
+  },
+  {
+    "id": 509,
+    "topic": "Electromagnetism",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Ohm's Law: V = IR. If V=12V and R=4Ω, I =",
+    "options": [
+      "3 A",
+      "48 A",
+      "8 A",
+      "0.33 A"
+    ],
+    "correctAnswer": "3 A",
+    "explanation": "I = V/R = 12/4 = 3 A."
+  },
+  {
+    "id": 510,
+    "topic": "Electromagnetism",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Electric field E between parallel plates: E = V/d. If V=100V, d=0.02m, E =",
+    "options": [
+      "5000 V/m",
+      "2 V/m",
+      "200 V/m",
+      "50 V/m"
+    ],
+    "correctAnswer": "5000 V/m",
+    "explanation": "E = 100/0.02 = 5000 V/m."
+  },
+  {
+    "id": 511,
+    "topic": "Electromagnetism",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "Coulomb's law: F = kq₁q₂/r². If r doubles, F becomes:",
+    "options": [
+      "F/4",
+      "F/2",
+      "2F",
+      "4F"
+    ],
+    "correctAnswer": "F/4",
+    "explanation": "F ∝ 1/r²; r→2r → F→F/4."
+  },
+  {
+    "id": 512,
+    "topic": "Electromagnetism",
+    "year": 2021,
+    "difficulty": "hard",
+    "question": "Self-inductance: EMF = −L(dI/dt). SI unit of inductance:",
+    "options": [
+      "Henry (H)",
+      "Weber",
+      "Farad",
+      "Tesla"
+    ],
+    "correctAnswer": "Henry (H)",
+    "explanation": "1 H = 1 V·s/A (SI unit of inductance)."
+  },
+  {
+    "id": 513,
+    "topic": "Electromagnetism",
+    "year": 2020,
+    "difficulty": "easy",
+    "question": "When resistance increases in a circuit (V constant), current:",
+    "options": [
+      "Decreases",
+      "Increases",
+      "Stays same",
+      "Becomes zero"
+    ],
+    "correctAnswer": "Decreases",
+    "explanation": "I = V/R; if R↑ and V is constant, I↓."
+  },
+  {
+    "id": 514,
+    "topic": "Optics",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Light travels fastest in:",
+    "options": [
+      "Vacuum",
+      "Water",
+      "Glass",
+      "Diamond"
+    ],
+    "correctAnswer": "Vacuum",
+    "explanation": "c = 3×10⁸ m/s in vacuum; slows in all other media."
+  },
+  {
+    "id": 515,
+    "topic": "Optics",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Magnification by a mirror = −v/u. If v=30, u=−15, m =",
+    "options": [
+      "−2",
+      "2",
+      "0.5",
+      "−0.5"
+    ],
+    "correctAnswer": "−2",
+    "explanation": "m = −v/u = −30/(−15) = −2 (real, inverted, magnified)."
+  },
+  {
+    "id": 516,
+    "topic": "Optics",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "A ray passing through centre of curvature of a spherical mirror:",
+    "options": [
+      "Reflects back on itself",
+      "Reflects parallel to principal axis",
+      "Refracts",
+      "Is absorbed"
+    ],
+    "correctAnswer": "Reflects back on itself",
+    "explanation": "Normal at C passes through centre → ray hits mirror at 90° → reflects back."
+  },
+  {
+    "id": 517,
+    "topic": "Optics",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "Polarisation proves that light is:",
+    "options": [
+      "Transverse wave",
+      "Longitudinal wave",
+      "Particle",
+      "Sound"
+    ],
+    "correctAnswer": "Transverse wave",
+    "explanation": "Only transverse waves can be polarised (longitudinal waves cannot)."
+  },
+  {
+    "id": 518,
+    "topic": "Nuclear Physics",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Mass number A = protons + neutrons. For ²³⁸₉₂U, number of neutrons:",
+    "options": [
+      "146",
+      "92",
+      "238",
+      "184"
+    ],
+    "correctAnswer": "146",
+    "explanation": "N = A − Z = 238 − 92 = 146."
+  },
+  {
+    "id": 519,
+    "topic": "Nuclear Physics",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Beta-minus decay: a neutron converts to:",
+    "options": [
+      "Proton + electron + antineutrino",
+      "Proton + positron",
+      "Alpha particle",
+      "Gamma ray only"
+    ],
+    "correctAnswer": "Proton + electron + antineutrino",
+    "explanation": "β⁻ decay: n → p + e⁻ + ν̄ₑ; atomic number increases by 1."
+  },
+  {
+    "id": 520,
+    "topic": "Nuclear Physics",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "Nuclear fusion releases more energy per nucleon than fission because:",
+    "options": [
+      "Lighter nuclei gain more binding energy per nucleon when fused",
+      "Heavier nuclei are more radioactive",
+      "Fusion uses more material",
+      "Fission is not efficient"
+    ],
+    "correctAnswer": "Lighter nuclei gain more binding energy per nucleon when fused",
+    "explanation": "Moving from H/He toward Fe on BE/nucleon curve releases large energy via fusion."
+  },
+  {
+    "id": 521,
+    "topic": "Rotational Motion",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Angular acceleration α = Δω/Δt. If ω changes from 4 to 10 rad/s in 3 s, α =",
+    "options": [
+      "2 rad/s²",
+      "3.33 rad/s²",
+      "14 rad/s²",
+      "6 rad/s²"
+    ],
+    "correctAnswer": "2 rad/s²",
+    "explanation": "α = (10−4)/3 = 6/3 = 2 rad/s²."
+  },
+  {
+    "id": 522,
+    "topic": "Rotational Motion",
+    "year": 2023,
+    "difficulty": "easy",
+    "question": "A spinning ice skater pulls in arms to spin faster. This demonstrates:",
+    "options": [
+      "Conservation of angular momentum",
+      "Newton's 3rd law",
+      "Conservation of linear momentum",
+      "Friction reduction"
+    ],
+    "correctAnswer": "Conservation of angular momentum",
+    "explanation": "I decreases → ω increases to keep L = Iω constant."
+  },
+  {
+    "id": 523,
+    "topic": "Fluid Dynamics",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Terminal velocity is reached when:",
+    "options": [
+      "Drag force = weight",
+      "Drag force > weight",
+      "Drag force < weight",
+      "Acceleration = maximum"
+    ],
+    "correctAnswer": "Drag force = weight",
+    "explanation": "At terminal velocity: net force = 0; drag + buoyancy = weight."
+  },
+  {
+    "id": 524,
+    "topic": "Fluid Dynamics",
+    "year": 2023,
+    "difficulty": "hard",
+    "question": "Torricelli's theorem: speed of fluid from hole at depth h is:",
+    "options": [
+      "√(2gh)",
+      "√(gh)",
+      "2gh",
+      "gh"
+    ],
+    "correctAnswer": "√(2gh)",
+    "explanation": "Applying Bernoulli: v = √(2gh) (like free fall from height h)."
+  },
+  {
+    "id": 525,
+    "topic": "Mechanics",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "A body at rest has net force acting on it equal to:",
+    "options": [
+      "Zero",
+      "Maximum",
+      "Minimum (non-zero)",
+      "Equal to weight only"
+    ],
+    "correctAnswer": "Zero",
+    "explanation": "Newton's first law: no net force → no acceleration → rest (or uniform motion)."
+  },
+  {
+    "id": 526,
+    "topic": "Mechanics",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Gravitational potential energy at height h: PE =",
+    "options": [
+      "mgh",
+      "mv²",
+      "mgh²",
+      "mg/h"
+    ],
+    "correctAnswer": "mgh",
+    "explanation": "PE = mgh (mass × g × height above reference)."
+  },
+  {
+    "id": 527,
+    "topic": "Mechanics",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "Coefficient of static friction μs relates to maximum static friction by:",
+    "options": [
+      "fs_max = μs × N",
+      "fs_max = μs + N",
+      "fs_max = N/μs",
+      "fs_max = μs²N"
+    ],
+    "correctAnswer": "fs_max = μs × N",
+    "explanation": "Maximum static friction = μs × normal force."
+  },
+  {
+    "id": 528,
+    "topic": "Mechanics",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "Velocity of a body after falling freely for 3 s (g = 10 m/s²):",
+    "options": [
+      "30 m/s",
+      "15 m/s",
+      "45 m/s",
+      "10 m/s"
+    ],
+    "correctAnswer": "30 m/s",
+    "explanation": "v = u + at = 0 + 10×3 = 30 m/s."
+  },
+  {
+    "id": 529,
+    "topic": "Mechanics",
+    "year": 2020,
+    "difficulty": "medium",
+    "question": "Newton's third law: for every action there is:",
+    "options": [
+      "Equal and opposite reaction",
+      "Unequal reaction",
+      "Delayed reaction",
+      "No reaction"
+    ],
+    "correctAnswer": "Equal and opposite reaction",
+    "explanation": "Action-reaction pairs are equal in magnitude, opposite in direction."
+  },
+  {
+    "id": 530,
+    "topic": "Mechanics",
+    "year": 2019,
+    "difficulty": "hard",
+    "question": "Satellite in circular orbit: centripetal force provided by:",
+    "options": [
+      "Gravitational force",
+      "Normal force",
+      "Friction",
+      "Tension"
+    ],
+    "correctAnswer": "Gravitational force",
+    "explanation": "For orbit: gravity = centripetal force: GMm/r² = mv²/r."
+  },
+  {
+    "id": 531,
+    "topic": "Mechanics",
+    "year": 2018,
+    "difficulty": "easy",
+    "question": "Unit of momentum:",
+    "options": [
+      "kg·m/s",
+      "kg·m/s²",
+      "N·s/m",
+      "J/m"
+    ],
+    "correctAnswer": "kg·m/s",
+    "explanation": "p = mv; units = kg × m/s = kg·m/s (also = N·s)."
+  },
+  {
+    "id": 532,
+    "topic": "Waves",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Resonance occurs when natural frequency equals:",
+    "options": [
+      "Driving frequency",
+      "Double the driving frequency",
+      "Half the driving frequency",
+      "Zero"
+    ],
+    "correctAnswer": "Driving frequency",
+    "explanation": "Resonance: external driving frequency = natural frequency → maximum amplitude."
+  },
+  {
+    "id": 533,
+    "topic": "Waves",
+    "year": 2023,
+    "difficulty": "hard",
+    "question": "In a pipe open at both ends, the fundamental mode has:",
+    "options": [
+      "One antinode in middle, nodes at ends",
+      "One node in middle",
+      "Two full wavelengths",
+      "No standing wave"
+    ],
+    "correctAnswer": "One antinode in middle, nodes at ends",
+    "explanation": "Open pipe: antinodes at both ends; L = λ/2 for fundamental."
+  },
+  {
+    "id": 534,
+    "topic": "Waves",
+    "year": 2022,
+    "difficulty": "easy",
+    "question": "Frequency of a wave is measured in:",
+    "options": [
+      "Hertz (Hz)",
+      "Metres",
+      "Seconds",
+      "Joules"
+    ],
+    "correctAnswer": "Hertz (Hz)",
+    "explanation": "Frequency = cycles per second = Hertz."
+  },
+  {
+    "id": 535,
+    "topic": "Waves",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "Intensity of sound is measured in:",
+    "options": [
+      "Decibels (dB)",
+      "Hertz",
+      "Watts/m² only",
+      "Newtons"
+    ],
+    "correctAnswer": "Decibels (dB)",
+    "explanation": "Sound intensity level is measured on logarithmic scale in decibels."
+  },
+  {
+    "id": 536,
+    "topic": "SHM",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "In SHM, velocity is maximum at:",
+    "options": [
+      "Equilibrium position",
+      "Extreme positions",
+      "Midway between extremes and equilibrium",
+      "Any random point"
+    ],
+    "correctAnswer": "Equilibrium position",
+    "explanation": "All PE converts to KE at equilibrium → maximum speed."
+  },
+  {
+    "id": 537,
+    "topic": "SHM",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Total energy in SHM with amplitude A, spring constant k:",
+    "options": [
+      "(1/2)kA²",
+      "kA²",
+      "(1/4)kA²",
+      "2kA²"
+    ],
+    "correctAnswer": "(1/2)kA²",
+    "explanation": "Total E = (1/2)kA² (always constant; oscillates between KE and PE)."
+  },
+  {
+    "id": 538,
+    "topic": "Thermodynamics",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Work done by gas expanding at constant pressure: W =",
+    "options": [
+      "PΔV",
+      "ΔV/P",
+      "P/V",
+      "PV"
+    ],
+    "correctAnswer": "PΔV",
+    "explanation": "W = PΔV for isobaric (constant pressure) process."
+  },
+  {
+    "id": 539,
+    "topic": "Thermodynamics",
+    "year": 2023,
+    "difficulty": "hard",
+    "question": "For ideal gas: Cp − Cv =",
+    "options": [
+      "R",
+      "Nₐ",
+      "kB",
+      "0"
+    ],
+    "correctAnswer": "R",
+    "explanation": "Mayer's relation: Cp − Cv = R (ideal gas)."
+  },
+  {
+    "id": 540,
+    "topic": "Thermodynamics",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "Thermal expansion: ΔL = αLΔT. If α=2×10⁻⁵/°C, L=1m, ΔT=100°C, ΔL =",
+    "options": [
+      "0.002 m",
+      "0.02 m",
+      "0.2 m",
+      "0.0002 m"
+    ],
+    "correctAnswer": "0.002 m",
+    "explanation": "ΔL = 2×10⁻⁵ × 1 × 100 = 2×10⁻³ = 0.002 m."
+  },
+  {
+    "id": 541,
+    "topic": "Electromagnetism",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Energy stored in a capacitor: E =",
+    "options": [
+      "(1/2)CV²",
+      "CV²",
+      "CV",
+      "(1/2)CV"
+    ],
+    "correctAnswer": "(1/2)CV²",
+    "explanation": "Energy stored in capacitor = ½CV² = Q²/(2C)."
+  },
+  {
+    "id": 542,
+    "topic": "Electromagnetism",
+    "year": 2023,
+    "difficulty": "easy",
+    "question": "Kirchhoff's current law (KCL) states: sum of currents entering a node =",
+    "options": [
+      "Sum of currents leaving",
+      "Zero",
+      "Sum of voltages",
+      "Maximum current"
+    ],
+    "correctAnswer": "Sum of currents leaving",
+    "explanation": "KCL: conservation of charge at a junction; Σ currents in = Σ currents out."
+  },
+  {
+    "id": 543,
+    "topic": "Electromagnetism",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "Time constant of RC circuit τ =",
+    "options": [
+      "RC",
+      "R/C",
+      "C/R",
+      "R+C"
+    ],
+    "correctAnswer": "RC",
+    "explanation": "τ = RC; time for capacitor to charge to ~63% of final voltage."
+  },
+  {
+    "id": 544,
+    "topic": "Electromagnetism",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "Magnetic field at centre of circular current loop: B = μ₀I/(2r). If I doubles:",
+    "options": [
+      "B doubles",
+      "B halves",
+      "B stays same",
+      "B quadruples"
+    ],
+    "correctAnswer": "B doubles",
+    "explanation": "B ∝ I; doubling I → B doubles."
+  },
+  {
+    "id": 545,
+    "topic": "Electromagnetism",
+    "year": 2020,
+    "difficulty": "easy",
+    "question": "Transformers work on the principle of:",
+    "options": [
+      "Mutual induction",
+      "Self-induction",
+      "Static electricity",
+      "Ohm's law"
+    ],
+    "correctAnswer": "Mutual induction",
+    "explanation": "Changing flux in primary coil induces EMF in secondary via mutual induction."
+  },
+  {
+    "id": 546,
+    "topic": "Optics",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "A concave lens always forms a ______ image:",
+    "options": [
+      "Virtual, erect, diminished",
+      "Real, inverted, magnified",
+      "Real, erect, magnified",
+      "Virtual, inverted, diminished"
+    ],
+    "correctAnswer": "Virtual, erect, diminished",
+    "explanation": "Concave (diverging) lens: always virtual, erect, diminished regardless of object position."
+  },
+  {
+    "id": 547,
+    "topic": "Optics",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Snell's law: n₁sinθ₁ = n₂sinθ₂. If n₁=1, n₂=1.5, θ₁=30°, sinθ₂ =",
+    "options": [
+      "1/3",
+      "2/3",
+      "1/2",
+      "3/4"
+    ],
+    "correctAnswer": "1/3",
+    "explanation": "sinθ₂ = n₁sinθ₁/n₂ = 1×0.5/1.5 = 1/3."
+  },
+  {
+    "id": 548,
+    "topic": "Optics",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "Diffraction is most pronounced when slit width is:",
+    "options": [
+      "Comparable to wavelength",
+      "Much larger than wavelength",
+      "Much smaller than wavelength",
+      "Exactly 1 m"
+    ],
+    "correctAnswer": "Comparable to wavelength",
+    "explanation": "Diffraction (bending around edges) is maximum when gap ≈ wavelength."
+  },
+  {
+    "id": 549,
+    "topic": "Optics",
+    "year": 2021,
+    "difficulty": "easy",
+    "question": "Dispersion of light by prism separates it because different colours have:",
+    "options": [
+      "Different refractive indices in glass",
+      "Same speed in glass",
+      "Same wavelength",
+      "Same frequency"
+    ],
+    "correctAnswer": "Different refractive indices in glass",
+    "explanation": "Each colour has different speed in glass (different n) → different refraction angle."
+  },
+  {
+    "id": 550,
+    "topic": "Nuclear Physics",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Radioactive decay is a ______ process:",
+    "options": [
+      "Random/probabilistic",
+      "Deterministic",
+      "Chemical",
+      "Predictable for single atom"
+    ],
+    "correctAnswer": "Random/probabilistic",
+    "explanation": "Decay of individual atoms is random; only large samples show statistical regularity."
+  },
+  {
+    "id": 551,
+    "topic": "Nuclear Physics",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "After 2 half-lives, fraction of radioactive material remaining:",
+    "options": [
+      "1/4",
+      "1/2",
+      "3/4",
+      "1/8"
+    ],
+    "correctAnswer": "1/4",
+    "explanation": "After n half-lives: fraction = (1/2)ⁿ = (1/2)² = 1/4."
+  },
+  {
+    "id": 552,
+    "topic": "Nuclear Physics",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "Nuclear fusion is the energy source of:",
+    "options": [
+      "Stars (Sun)",
+      "Nuclear reactors",
+      "Hydroelectric plants",
+      "Batteries"
+    ],
+    "correctAnswer": "Stars (Sun)",
+    "explanation": "Stars fuse H → He releasing enormous energy via E=mc²."
+  },
+  {
+    "id": 553,
+    "topic": "Rotational Motion",
+    "year": 2024,
+    "difficulty": "hard",
+    "question": "A disc (I=mr²/2) and a ring (I=mr²) of same m,r roll down the same incline. Which arrives first?",
+    "options": [
+      "Disc (lower I, faster acceleration)",
+      "Ring",
+      "Both simultaneously",
+      "Depends on angle"
+    ],
+    "correctAnswer": "Disc (lower I, faster acceleration)",
+    "explanation": "Lower moment of inertia → less rotational energy → more translational → faster."
+  },
+  {
+    "id": 554,
+    "topic": "Rotational Motion",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Work done by torque τ through angle θ:",
+    "options": [
+      "τ×θ",
+      "τ/θ",
+      "τ²θ",
+      "τ+θ"
+    ],
+    "correctAnswer": "τ×θ",
+    "explanation": "Rotational work W = τθ (analogous to W=Fd for linear)."
+  },
+  {
+    "id": 555,
+    "topic": "Fluid Dynamics",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Reynolds number distinguishes:",
+    "options": [
+      "Laminar from turbulent flow",
+      "Fast from slow fluids",
+      "Dense from light fluids",
+      "Hot from cold fluids"
+    ],
+    "correctAnswer": "Laminar from turbulent flow",
+    "explanation": "Low Re (<2000): laminar; high Re (>4000): turbulent."
+  },
+  {
+    "id": 556,
+    "topic": "Fluid Dynamics",
+    "year": 2023,
+    "difficulty": "easy",
+    "question": "Upthrust (buoyant force) acts in the ______ direction:",
+    "options": [
+      "Upward",
+      "Downward",
+      "Horizontal",
+      "Radial"
+    ],
+    "correctAnswer": "Upward",
+    "explanation": "Buoyant force opposes gravity → always acts upward."
+  },
+  {
+    "id": 557,
+    "topic": "Electromagnetism",
+    "year": 2024,
+    "difficulty": "hard",
+    "question": "Displacement current was introduced by Maxwell to fix Ampere's law in:",
+    "options": [
+      "Changing electric fields (capacitor charging)",
+      "Steady currents",
+      "Magnetic monopoles",
+      "DC circuits only"
+    ],
+    "correctAnswer": "Changing electric fields (capacitor charging)",
+    "explanation": "Maxwell: displacement current Id = ε₀×dΦE/dt; needed inside capacitor gap."
+  },
+  {
+    "id": 558,
+    "topic": "Electromagnetism",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "The range of X-rays in the EM spectrum (wavelength):",
+    "options": [
+      "0.01–10 nm",
+      "400–700 nm",
+      "1 mm–1 m",
+      "0.1–100 μm"
+    ],
+    "correctAnswer": "0.01–10 nm",
+    "explanation": "X-rays: wavelength ~0.01–10 nm (shorter than UV, longer than gamma)."
+  },
+  {
+    "id": 559,
+    "topic": "Electromagnetism",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "Solenoid with n turns/m, current I, produces field B =",
+    "options": [
+      "μ₀nI",
+      "nI/μ₀",
+      "μ₀n/I",
+      "nI²μ₀"
+    ],
+    "correctAnswer": "μ₀nI",
+    "explanation": "B = μ₀nI inside solenoid (n = turns per unit length)."
+  },
+  {
+    "id": 560,
+    "topic": "Mechanics",
+    "year": 2024,
+    "difficulty": "hard",
+    "question": "Kepler's second law (equal areas): implies angular momentum of planet is:",
+    "options": [
+      "Conserved",
+      "Increasing",
+      "Decreasing",
+      "Zero"
+    ],
+    "correctAnswer": "Conserved",
+    "explanation": "Equal areas in equal times → no torque → L=Iω=constant (conserved)."
+  },
+  {
+    "id": 561,
+    "topic": "Mechanics",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "A block on a frictionless surface: if doubled in mass, acceleration with same force:",
+    "options": [
+      "Halves",
+      "Doubles",
+      "Unchanged",
+      "Quadruples"
+    ],
+    "correctAnswer": "Halves",
+    "explanation": "F=ma; same F, m→2m → a→F/(2m) = a/2."
+  },
+  {
+    "id": 562,
+    "topic": "Mechanics",
+    "year": 2022,
+    "difficulty": "easy",
+    "question": "The weight of a body on Moon is ______ of its Earth weight:",
+    "options": [
+      "1/6",
+      "1/3",
+      "6×",
+      "1/2"
+    ],
+    "correctAnswer": "1/6",
+    "explanation": "Moon's g ≈ g_Earth/6; W_moon = mg_moon ≈ W_earth/6."
+  },
+  {
+    "id": 563,
+    "topic": "Mechanics",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "Elastic collision conserves:",
+    "options": [
+      "Both KE and momentum",
+      "Only momentum",
+      "Only KE",
+      "Neither"
+    ],
+    "correctAnswer": "Both KE and momentum",
+    "explanation": "Elastic: no energy loss → KE conserved + momentum always conserved."
+  },
+  {
+    "id": 564,
+    "topic": "Mechanics",
+    "year": 2020,
+    "difficulty": "hard",
+    "question": "Dimensional formula of pressure [P]:",
+    "options": [
+      "ML⁻¹T⁻²",
+      "MLT⁻²",
+      "ML²T⁻²",
+      "ML⁻¹T⁻¹"
+    ],
+    "correctAnswer": "ML⁻¹T⁻²",
+    "explanation": "P=F/A; [F]=MLT⁻², [A]=L² → [P]=MLT⁻²/L²=ML⁻¹T⁻²."
+  },
+  {
+    "id": 565,
+    "topic": "Mechanics",
+    "year": 2019,
+    "difficulty": "easy",
+    "question": "Range of projectile: R = v²sin2θ/g. Maximum range when θ =",
+    "options": [
+      "45°",
+      "30°",
+      "60°",
+      "90°"
+    ],
+    "correctAnswer": "45°",
+    "explanation": "R_max when sin2θ=1 → 2θ=90° → θ=45°."
+  },
+  {
+    "id": 566,
+    "topic": "Waves",
+    "year": 2024,
+    "difficulty": "hard",
+    "question": "Speed of light in glass with refractive index n=1.5:",
+    "options": [
+      "2×10⁸ m/s",
+      "3×10⁸ m/s",
+      "1.5×10⁸ m/s",
+      "4.5×10⁸ m/s"
+    ],
+    "correctAnswer": "2×10⁸ m/s",
+    "explanation": "v=c/n=3×10⁸/1.5=2×10⁸ m/s."
+  },
+  {
+    "id": 567,
+    "topic": "Waves",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Loudness of sound is determined by:",
+    "options": [
+      "Amplitude",
+      "Frequency",
+      "Wavelength",
+      "Speed"
+    ],
+    "correctAnswer": "Amplitude",
+    "explanation": "Loudness ∝ intensity ∝ amplitude²; larger amplitude → louder sound."
+  },
+  {
+    "id": 568,
+    "topic": "Waves",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "Transverse wave can travel through:",
+    "options": [
+      "Solids and liquid surfaces",
+      "Only gases",
+      "Liquids only",
+      "Only vacuum"
+    ],
+    "correctAnswer": "Solids and liquid surfaces",
+    "explanation": "Transverse waves need shear elasticity → travel in solids; also on liquid surfaces."
+  },
+  {
+    "id": 569,
+    "topic": "Waves",
+    "year": 2021,
+    "difficulty": "easy",
+    "question": "The phenomenon when waves bend around obstacles is:",
+    "options": [
+      "Diffraction",
+      "Reflection",
+      "Refraction",
+      "Polarisation"
+    ],
+    "correctAnswer": "Diffraction",
+    "explanation": "Diffraction = bending of waves around corners/obstacles or through openings."
+  },
+  {
+    "id": 570,
+    "topic": "SHM",
+    "year": 2024,
+    "difficulty": "hard",
+    "question": "For SHM: x = Acos(ωt+φ). Phase angle φ determines:",
+    "options": [
+      "Initial position and direction",
+      "Amplitude",
+      "Frequency",
+      "Period"
+    ],
+    "correctAnswer": "Initial position and direction",
+    "explanation": "Phase φ sets initial condition: x(0)=Acosφ, v(0)=−Aωsinφ."
+  },
+  {
+    "id": 571,
+    "topic": "SHM",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Energy in SHM at amplitude A = 0 is purely:",
+    "options": [
+      "Kinetic",
+      "Potential",
+      "Both equal",
+      "Zero"
+    ],
+    "correctAnswer": "Kinetic",
+    "explanation": "At equilibrium (displacement=0): all PE→KE; max speed → max KE."
+  },
+  {
+    "id": 572,
+    "topic": "Thermodynamics",
+    "year": 2024,
+    "difficulty": "hard",
+    "question": "A Carnot cycle consists of:",
+    "options": [
+      "2 isothermal + 2 adiabatic processes",
+      "4 isobaric processes",
+      "2 isochoric + 2 isothermal",
+      "4 isothermal processes"
+    ],
+    "correctAnswer": "2 isothermal + 2 adiabatic processes",
+    "explanation": "Carnot: isothermal expansion → adiabatic expansion → isothermal compression → adiabatic compression."
+  },
+  {
+    "id": 573,
+    "topic": "Thermodynamics",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Zeroth law of thermodynamics defines:",
+    "options": [
+      "Temperature (thermal equilibrium)",
+      "Entropy",
+      "Internal energy",
+      "Work"
+    ],
+    "correctAnswer": "Temperature (thermal equilibrium)",
+    "explanation": "Zeroth law: if A in equilibrium with C, and B with C, then A with B → defines temperature."
+  },
+  {
+    "id": 574,
+    "topic": "Thermodynamics",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "Real gases deviate from ideal behaviour most at:",
+    "options": [
+      "High pressure and low temperature",
+      "Low pressure and high temperature",
+      "Standard conditions",
+      "Low pressure and low temperature"
+    ],
+    "correctAnswer": "High pressure and low temperature",
+    "explanation": "High P: intermolecular distances small (interactions matter); low T: molecules slow (attractive forces dominate)."
+  },
+  {
+    "id": 575,
+    "topic": "Electromagnetism",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "AC generator produces EMF = E₀sin(ωt). RMS value of EMF:",
+    "options": [
+      "E₀/√2",
+      "E₀",
+      "E₀/2",
+      "E₀√2"
+    ],
+    "correctAnswer": "E₀/√2",
+    "explanation": "E_rms = E₀/√2 ≈ 0.707E₀."
+  },
+  {
+    "id": 576,
+    "topic": "Electromagnetism",
+    "year": 2023,
+    "difficulty": "easy",
+    "question": "In AC circuit, power factor = 1 when circuit is:",
+    "options": [
+      "Purely resistive",
+      "Purely inductive",
+      "Purely capacitive",
+      "LC in resonance"
+    ],
+    "correctAnswer": "Purely resistive",
+    "explanation": "Power factor = cosφ; φ=0 (resistive) → PF=1; inductance/capacitance → φ≠0 → PF<1."
+  },
+  {
+    "id": 577,
+    "topic": "Electromagnetism",
+    "year": 2022,
+    "difficulty": "hard",
+    "question": "Maxwell's equations unify ______ into a single theory:",
+    "options": [
+      "Electricity and magnetism",
+      "Gravity and electromagnetism",
+      "All four fundamental forces",
+      "Light and matter"
+    ],
+    "correctAnswer": "Electricity and magnetism",
+    "explanation": "Maxwell's 4 equations unified electric and magnetic fields into electromagnetism."
+  },
+  {
+    "id": 578,
+    "topic": "Electromagnetism",
+    "year": 2021,
+    "difficulty": "medium",
+    "question": "Hall effect occurs when current-carrying conductor is placed in:",
+    "options": [
+      "Magnetic field perpendicular to current",
+      "Electric field parallel to current",
+      "Gravitational field",
+      "Temperature gradient"
+    ],
+    "correctAnswer": "Magnetic field perpendicular to current",
+    "explanation": "Hall effect: charges deflect in ⊥ B field → transverse voltage (Hall voltage)."
+  },
+  {
+    "id": 579,
+    "topic": "Optics",
+    "year": 2024,
+    "difficulty": "hard",
+    "question": "Resolving power of a telescope depends on:",
+    "options": [
+      "Aperture of objective lens",
+      "Magnification",
+      "Eyepiece focal length",
+      "Length of telescope"
+    ],
+    "correctAnswer": "Aperture of objective lens",
+    "explanation": "Resolving power ∝ D/λ; larger aperture → finer detail resolved."
+  },
+  {
+    "id": 580,
+    "topic": "Optics",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Huygens' principle: every point on wavefront is a source of:",
+    "options": [
+      "Secondary wavelets",
+      "Interference",
+      "Polarised light",
+      "Reflected waves"
+    ],
+    "correctAnswer": "Secondary wavelets",
+    "explanation": "Huygens: each point on wavefront sends secondary spherical wavelets forward."
+  },
+  {
+    "id": 581,
+    "topic": "Optics",
+    "year": 2022,
+    "difficulty": "easy",
+    "question": "A convex lens with power +5D has focal length:",
+    "options": [
+      "20 cm",
+      "5 cm",
+      "50 cm",
+      "0.5 cm"
+    ],
+    "correctAnswer": "20 cm",
+    "explanation": "f = 1/P = 1/5 m = 0.2 m = 20 cm."
+  },
+  {
+    "id": 582,
+    "topic": "Nuclear Physics",
+    "year": 2024,
+    "difficulty": "hard",
+    "question": "Radioactive decay law: N = N₀e^(−λt). If λ=0.1 s⁻¹ and t=10s, N/N₀ =",
+    "options": [
+      "e⁻¹ ≈ 0.368",
+      "0.1",
+      "10",
+      "e⁻¹⁰"
+    ],
+    "correctAnswer": "e⁻¹ ≈ 0.368",
+    "explanation": "N/N₀ = e^(−0.1×10) = e⁻¹ ≈ 0.368."
+  },
+  {
+    "id": 583,
+    "topic": "Nuclear Physics",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Chain reaction in nuclear fission is sustained by:",
+    "options": [
+      "Neutrons released in each fission",
+      "Alpha particles",
+      "Gamma rays",
+      "Protons"
+    ],
+    "correctAnswer": "Neutrons released in each fission",
+    "explanation": "Each fission releases 2-3 neutrons → trigger more fissions → chain reaction."
+  },
+  {
+    "id": 584,
+    "topic": "Rotational Motion",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Gyroscope maintains its orientation due to:",
+    "options": [
+      "Conservation of angular momentum",
+      "Gravity",
+      "Friction",
+      "Centripetal force"
+    ],
+    "correctAnswer": "Conservation of angular momentum",
+    "explanation": "Fast-spinning gyroscope resists orientation change; L conserved → axis stays fixed."
+  },
+  {
+    "id": 585,
+    "topic": "Rotational Motion",
+    "year": 2023,
+    "difficulty": "hard",
+    "question": "Moment of inertia of a thin rod about its end (length L, mass m):",
+    "options": [
+      "mL²/3",
+      "mL²/12",
+      "mL²",
+      "mL²/4"
+    ],
+    "correctAnswer": "mL²/3",
+    "explanation": "I_end = mL²/3; about centre = mL²/12."
+  },
+  {
+    "id": 586,
+    "topic": "Fluid Dynamics",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Capillarity (capillary action) is due to:",
+    "options": [
+      "Surface tension and adhesion",
+      "Gravity only",
+      "Viscosity",
+      "Pressure difference"
+    ],
+    "correctAnswer": "Surface tension and adhesion",
+    "explanation": "Capillary rise: adhesive forces (liquid-glass) overcome cohesive forces; surface tension pulls liquid up."
+  },
+  {
+    "id": 587,
+    "topic": "Fluid Dynamics",
+    "year": 2023,
+    "difficulty": "easy",
+    "question": "Pressure at depth h in liquid of density ρ: P =",
+    "options": [
+      "ρgh",
+      "ρg/h",
+      "gh/ρ",
+      "ρh/g"
+    ],
+    "correctAnswer": "ρgh",
+    "explanation": "Gauge pressure at depth h: P = ρgh (absolute: P₀+ρgh)."
+  },
+  {
+    "id": 588,
+    "topic": "Modern Physics",
+    "year": 2024,
+    "difficulty": "hard",
+    "question": "In special relativity, time dilation: t = t₀/√(1−v²/c²). Moving clock runs:",
+    "options": [
+      "Slower",
+      "Faster",
+      "At same rate",
+      "Backwards"
+    ],
+    "correctAnswer": "Slower",
+    "explanation": "t > t₀ for v>0: moving clock ticks slower (time dilation)."
+  },
+  {
+    "id": 589,
+    "topic": "Modern Physics",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "The uncertainty principle applies to which pair of variables?",
+    "options": [
+      "Position & momentum; Energy & time",
+      "Mass & velocity; Force & acceleration",
+      "Temperature & volume",
+      "Current & resistance"
+    ],
+    "correctAnswer": "Position & momentum; Energy & time",
+    "explanation": "Heisenberg: ΔxΔp≥ħ/2 and ΔEΔt≥ħ/2."
+  },
+  {
+    "id": 590,
+    "topic": "Modern Physics",
+    "year": 2022,
+    "difficulty": "easy",
+    "question": "Electron volt (eV) is a unit of:",
+    "options": [
+      "Energy",
+      "Charge",
+      "Voltage",
+      "Power"
+    ],
+    "correctAnswer": "Energy",
+    "explanation": "1 eV = energy gained by electron through 1V potential = 1.6×10⁻¹⁹ J."
+  },
+  {
+    "id": 591,
+    "topic": "Mechanics",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "Centre of mass of a system moves as if all mass is at that point and all external forces act there. This is:",
+    "options": [
+      "The centre of mass theorem",
+      "Newton's second law",
+      "Conservation of momentum",
+      "Work-energy theorem"
+    ],
+    "correctAnswer": "The centre of mass theorem",
+    "explanation": "CM theorem: F_ext = M_total × a_cm; system behaves as a point mass at CM."
+  },
+  {
+    "id": 592,
+    "topic": "Mechanics",
+    "year": 2023,
+    "difficulty": "medium",
+    "question": "Hooke's Law: F = −kx. If k=50 N/m and x=0.1 m, restoring force =",
+    "options": [
+      "5 N",
+      "0.5 N",
+      "50 N",
+      "500 N"
+    ],
+    "correctAnswer": "5 N",
+    "explanation": "|F| = kx = 50×0.1 = 5 N (restoring, hence −ve sign)."
+  },
+  {
+    "id": 593,
+    "topic": "Mechanics",
+    "year": 2022,
+    "difficulty": "medium",
+    "question": "Mechanical advantage of a lever = effort arm / load arm. If effort arm=60cm, load arm=20cm, MA =",
+    "options": [
+      "3",
+      "0.33",
+      "1/3",
+      "6"
+    ],
+    "correctAnswer": "3",
+    "explanation": "MA = 60/20 = 3; can lift 3× the effort force."
+  },
+  {
+    "id": 594,
+    "topic": "Mechanics",
+    "year": 2021,
+    "difficulty": "easy",
+    "question": "A scalar quantity has only:",
+    "options": [
+      "Magnitude",
+      "Magnitude and direction",
+      "Direction only",
+      "Both magnitude and direction"
+    ],
+    "correctAnswer": "Magnitude",
+    "explanation": "Scalars: magnitude only (e.g., mass, speed, temperature). Vectors: magnitude + direction."
+  },
+  {
+    "id": 595,
+    "topic": "Mechanics",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "The SI unit of angular velocity is:",
+    "options": [
+      "rad/s",
+      "m/s",
+      "rev/min",
+      "Hz"
+    ],
+    "correctAnswer": "rad/s",
+    "explanation": "Angular velocity ω = dθ/dt; SI unit = radian per second (rad/s)."
+  },
+  {
+    "id": 596,
+    "topic": "Thermodynamics",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "The process of heat transfer through direct molecular contact is:",
+    "options": [
+      "Conduction",
+      "Convection",
+      "Radiation",
+      "Evaporation"
+    ],
+    "correctAnswer": "Conduction",
+    "explanation": "Conduction: heat transfers through material via molecular collisions (no bulk movement)."
+  },
+  {
+    "id": 597,
+    "topic": "Waves",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Which type of wave cannot travel in vacuum?",
+    "options": [
+      "Sound",
+      "Light",
+      "X-rays",
+      "Gamma rays"
+    ],
+    "correctAnswer": "Sound",
+    "explanation": "Sound requires a medium (mechanical wave); EM waves (light, X-ray, γ) travel through vacuum."
+  },
+  {
+    "id": 598,
+    "topic": "Optics",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "The image formed by a plane mirror is:",
+    "options": [
+      "Virtual, erect, same size",
+      "Real, inverted, magnified",
+      "Virtual, inverted, diminished",
+      "Real, erect, same size"
+    ],
+    "correctAnswer": "Virtual, erect, same size",
+    "explanation": "Plane mirror: image is virtual (behind mirror), upright, same size as object."
+  },
+  {
+    "id": 599,
+    "topic": "Modern Physics",
+    "year": 2024,
+    "difficulty": "medium",
+    "question": "Which of these has the highest energy per photon?",
+    "options": [
+      "Gamma rays",
+      "Microwaves",
+      "Infrared",
+      "Visible light"
+    ],
+    "correctAnswer": "Gamma rays",
+    "explanation": "E=hf; gamma rays have highest frequency → highest energy per photon."
+  },
+  {
+    "id": 600,
+    "topic": "Electromagnetism",
+    "year": 2024,
+    "difficulty": "easy",
+    "question": "The device that converts mechanical energy into electrical energy is:",
+    "options": [
+      "Generator",
+      "Motor",
+      "Transformer",
+      "Capacitor"
+    ],
+    "correctAnswer": "Generator",
+    "explanation": "AC generator: rotating coil in magnetic field → EMF → electrical energy from mechanical energy."
   }
 ]

@@ -1,0 +1,59 @@
+import { readFileSync, writeFileSync } from "fs";
+import { fileURLToPath } from "url";
+import { dirname, join } from "path";
+const __dirname = dirname(fileURLToPath(import.meta.url));
+const filePath = join(__dirname, "../artifacts/quiz-app/src/data/ned-chemistry.json");
+const existing = JSON.parse(readFileSync(filePath, "utf8"));
+const startId = existing[existing.length - 1].id + 1;
+
+const newMCQs = [
+  // Periodic Table (more)
+  { topic:"Periodic Table", year:2024, difficulty:"easy", question:"Which element has the highest melting point?", options:["Tungsten (W)","Iron (Fe)","Carbon","Platinum"], correctAnswer:"Tungsten (W)", explanation:"Tungsten has the highest melting point of all metals (~3422°C)." },
+  { topic:"Periodic Table", year:2023, difficulty:"medium", question:"Diagonal relationship: properties of Li resemble those of:", options:["Mg","Na","Be","K"], correctAnswer:"Mg", explanation:"Diagonal relationship: Li (Group 1, Period 2) resembles Mg (Group 2, Period 3)." },
+  { topic:"Periodic Table", year:2022, difficulty:"hard", question:"First ionisation energy of Na < Mg because:", options:["Na has one valence electron easily removed","Mg has higher nuclear charge","Na is larger than Mg","Na is in d-block"], correctAnswer:"Na has one valence electron easily removed", explanation:"Na (3s¹) loses one electron easily; Mg (3s²) holds electrons more tightly due to Zeff." },
+  { topic:"Periodic Table", year:2021, difficulty:"easy", question:"Number of periods in modern periodic table:", options:["7","8","6","9"], correctAnswer:"7", explanation:"Modern periodic table has 7 periods (rows)." },
+  { topic:"Periodic Table", year:2020, difficulty:"medium", question:"Which of the following is a metalloid?", options:["Silicon","Sodium","Chlorine","Calcium"], correctAnswer:"Silicon", explanation:"Silicon (Si) is a metalloid — intermediate properties between metals and non-metals." },
+  // Chemical Bonding (more)
+  { topic:"Chemical Bonding", year:2024, difficulty:"easy", question:"Pi (π) bond is formed by:", options:["Lateral overlap of p-orbitals","End-on overlap of s-orbitals","s-p overlap","d-d overlap"], correctAnswer:"Lateral overlap of p-orbitals", explanation:"π bonds form by sideways overlap of parallel p-orbitals (above and below the bond axis)." },
+  { topic:"Chemical Bonding", year:2023, difficulty:"medium", question:"A sigma (σ) bond allows free rotation while π bond:", options:["Restricts rotation","Allows more rotation","Has no effect on rotation","Only exists in rings"], correctAnswer:"Restricts rotation", explanation:"π bond locks the internuclear axis — rotation would break the lateral overlap." },
+  { topic:"Chemical Bonding", year:2022, difficulty:"hard", question:"Hybridisation of carbon in methane (CH₄):", options:["sp³","sp²","sp","sp³d"], correctAnswer:"sp³", explanation:"CH₄: 4 bond pairs, 0 lone pairs → sp³ hybridised → tetrahedral (109.5°)." },
+  // Physical Chemistry (more)
+  { topic:"Physical Chemistry", year:2024, difficulty:"medium", question:"Solubility product Ksp for AgCl = [Ag⁺][Cl⁻]. Precipitation occurs when:", options:["[Ag⁺][Cl⁻] > Ksp","[Ag⁺][Cl⁻] = Ksp","[Ag⁺][Cl⁻] < Ksp","Temperature drops"], correctAnswer:"[Ag⁺][Cl⁻] > Ksp", explanation:"Ionic product > Ksp → supersaturated → precipitation occurs." },
+  { topic:"Physical Chemistry", year:2023, difficulty:"easy", question:"Colligative properties depend on:", options:["Number of solute particles","Nature of solute","Molecular mass of solvent","Colour of solution"], correctAnswer:"Number of solute particles", explanation:"Colligative: depends only on concentration (number) of particles, not their identity." },
+  { topic:"Physical Chemistry", year:2022, difficulty:"hard", question:"For Henderson-Hasselbalch: pH = pKa + log([A⁻]/[HA]). Buffer at pH=pKa:", options:["[A⁻]=[HA] (equal concentrations)","[HA]=2[A⁻]","[A⁻]=2[HA]","pH=0"], correctAnswer:"[A⁻]=[HA] (equal concentrations)", explanation:"log([A⁻]/[HA])=0 when [A⁻]=[HA]; buffer works best at pH=pKa." },
+  { topic:"Physical Chemistry", year:2021, difficulty:"medium", question:"Raoult's law deviation: non-ideal solution with stronger solute-solvent interactions shows:", options:["Negative deviation (lower Pvap)","Positive deviation (higher Pvap)","No deviation","Boiling at lower T"], correctAnswer:"Negative deviation (lower Pvap)", explanation:"Strong solute-solvent interaction reduces tendency to escape (evaporate) → lower vapour pressure." },
+  { topic:"Physical Chemistry", year:2020, difficulty:"easy", question:"Osmotic pressure π = MRT. Unit of M in SI:", options:["mol/L (M)","mol/kg","g/mol","mol/m³"], correctAnswer:"mol/L (M)", explanation:"Molarity M = moles of solute per litre of solution." },
+  // Organic Chemistry (more)
+  { topic:"Organic Chemistry", year:2024, difficulty:"easy", question:"Which of the following is a secondary alcohol?", options:["Propan-2-ol","Methanol","Ethanol","Butan-1-ol"], correctAnswer:"Propan-2-ol", explanation:"Propan-2-ol: −OH on C2 which is bonded to 2 other carbons → secondary." },
+  { topic:"Organic Chemistry", year:2023, difficulty:"medium", question:"Ketones cannot be oxidised easily because:", options:["No H on the carbonyl carbon","They are already reduced","They contain N atoms","They are aromatic"], correctAnswer:"No H on the carbonyl carbon", explanation:"Ketone R-CO-R' has no alpha-H on carbonyl C to oxidise → resistant to mild oxidation." },
+  { topic:"Organic Chemistry", year:2022, difficulty:"hard", question:"The reaction of benzene with Br₂/FeBr₃ is:", options:["Electrophilic aromatic substitution","Free radical addition","Nucleophilic substitution","Elimination"], correctAnswer:"Electrophilic aromatic substitution", explanation:"FeBr₃ acts as Lewis acid catalyst; Br⁺ electrophile attacks benzene ring." },
+  { topic:"Organic Chemistry", year:2021, difficulty:"easy", question:"The IUPAC name of CH₃CH₂OH is:", options:["Ethanol","Methanol","Propanol","Ethanal"], correctAnswer:"Ethanol", explanation:"CH₃CH₂OH = 2-carbon chain with −OH = ethanol." },
+  { topic:"Organic Chemistry", year:2020, difficulty:"medium", question:"Condensation polymer is formed by:", options:["Monomers reacting with loss of small molecule (e.g. H₂O)","Addition of monomers with no byproduct","Breaking C=C double bonds","Hydrolysis"], correctAnswer:"Monomers reacting with loss of small molecule (e.g. H₂O)", explanation:"Condensation: polyester and polyamide form by losing H₂O/HCl between monomer units." },
+  // Hydrocarbons (more)
+  { topic:"Hydrocarbons", year:2024, difficulty:"medium", question:"Butane (C₄H₁₀) and 2-methylpropane (isobutane) are:", options:["Structural isomers","Stereoisomers","Conformers","Identical compounds"], correctAnswer:"Structural isomers", explanation:"Same molecular formula C₄H₁₀ but different connectivity → structural isomers." },
+  { topic:"Hydrocarbons", year:2023, difficulty:"easy", question:"Natural gas is mainly:", options:["Methane (CH₄)","Ethane","Propane","Butane"], correctAnswer:"Methane (CH₄)", explanation:"Natural gas is predominantly methane (~95%)." },
+  { topic:"Hydrocarbons", year:2022, difficulty:"hard", question:"Catalytic reforming of petroleum converts:", options:["Alkanes to aromatic hydrocarbons","Alkenes to alkanes","Benzene to cyclohexane","Crude oil to kerosene"], correctAnswer:"Alkanes to aromatic hydrocarbons", explanation:"Reforming: linear alkanes → branched/aromatic hydrocarbons using Pt catalyst." },
+  // Reaction Kinetics (more)
+  { topic:"Reaction Kinetics", year:2024, difficulty:"medium", question:"The units of rate constant k for second-order reaction:", options:["L/(mol·s)","mol/(L·s)","s⁻¹","L²/(mol²·s)"], correctAnswer:"L/(mol·s)", explanation:"Second order: rate=k[A]², k has units M⁻¹s⁻¹ = L mol⁻¹ s⁻¹." },
+  { topic:"Reaction Kinetics", year:2023, difficulty:"easy", question:"Increasing surface area of a solid reactant:", options:["Increases rate","Decreases rate","Has no effect","Changes equilibrium"], correctAnswer:"Increases rate", explanation:"More surface area → more collision sites → faster reaction." },
+  // Atomic Structure (more)
+  { topic:"Atomic Structure", year:2024, difficulty:"medium", question:"Isotopes are atoms of the same element with different numbers of:", options:["Neutrons","Protons","Electrons","Shells"], correctAnswer:"Neutrons", explanation:"Isotopes: same Z (protons), different N (neutrons) → different mass number A." },
+  { topic:"Atomic Structure", year:2023, difficulty:"easy", question:"Bohr's model correctly predicts energy levels for:", options:["Hydrogen atom","All atoms","Only noble gases","Multi-electron atoms"], correctAnswer:"Hydrogen atom", explanation:"Bohr model is exact for H (one-electron); fails for multi-electron atoms." },
+  // Stoichiometry (more)
+  { topic:"Stoichiometry", year:2024, difficulty:"easy", question:"Avogadro's number (6.022×10²³) represents the number of particles in:", options:["1 mole","1 gram","1 litre","1 kg"], correctAnswer:"1 mole", explanation:"1 mol of any substance contains 6.022×10²³ elementary entities." },
+  { topic:"Stoichiometry", year:2023, difficulty:"medium", question:"Normality N = equivalents/L. 1 M H₂SO₄ (diprotic acid) has normality:", options:["2 N","1 N","0.5 N","4 N"], correctAnswer:"2 N", explanation:"H₂SO₄ can donate 2 H⁺; N = M × n-factor = 1×2 = 2 N." },
+  // Chemical Equilibrium (more)
+  { topic:"Chemical Equilibrium", year:2024, difficulty:"easy", question:"Dynamic equilibrium means:", options:["Forward and reverse rates are equal","Reaction has stopped","Products are destroyed","Concentrations change continuously"], correctAnswer:"Forward and reverse rates are equal", explanation:"At equilibrium: Rf = Rr; concentrations are constant but reactions still occur." },
+  { topic:"Chemical Equilibrium", year:2023, difficulty:"medium", question:"For exothermic reaction at equilibrium, increasing temperature:", options:["Shifts equilibrium to reactants (Kc decreases)","Shifts to products","Does not affect Kc","Increases yield"], correctAnswer:"Shifts equilibrium to reactants (Kc decreases)", explanation:"Le Chatelier: heat is a product; adding heat shifts equilibrium left → less product." },
+  // Electrochemistry (more)
+  { topic:"Electrochemistry", year:2024, difficulty:"medium", question:"Faraday's second law: masses deposited by same charge are proportional to:", options:["Equivalent weights","Atomic numbers","Molecular masses","Ionic radii"], correctAnswer:"Equivalent weights", explanation:"m ∝ E (equivalent weight = M/n); same charge deposits in ratio of E values." },
+  { topic:"Electrochemistry", year:2023, difficulty:"hard", question:"EMF of cell at non-standard conditions is calculated using:", options:["Nernst equation","Hess's law","Faraday's law","Arrhenius equation"], correctAnswer:"Nernst equation", explanation:"Nernst: E = E° − (RT/nF)lnQ adjusts standard EMF for actual concentrations." },
+  // Thermochemistry (more)
+  { topic:"Thermochemistry", year:2024, difficulty:"medium", question:"Lattice enthalpy is energy required to:", options:["Separate ionic lattice to gaseous ions","Form ionic lattice from ions","Melt ionic solid","Dissolve ionic compound"], correctAnswer:"Separate ionic lattice to gaseous ions", explanation:"Lattice energy (endothermic): MX(s) → M⁺(g) + X⁻(g)." },
+  { topic:"Thermochemistry", year:2023, difficulty:"easy", question:"ΔG = ΔH − TΔS. Spontaneous process when:", options:["ΔG < 0","ΔG > 0","ΔG = 0","ΔH > 0"], correctAnswer:"ΔG < 0", explanation:"Gibbs: ΔG<0 → spontaneous; ΔG>0 → non-spontaneous; ΔG=0 → equilibrium." },
+];
+
+const numbered = newMCQs.map((q, i) => ({ id: startId + i, ...q }));
+const combined = [...existing, ...numbered];
+writeFileSync(filePath, JSON.stringify(combined, null, 2), "utf8");
+console.log(`ned-chemistry.json: ${existing.length} → ${combined.length} (added ${numbered.length})`);
