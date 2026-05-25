@@ -1,6 +1,7 @@
 import { PremiumGate } from "@/components/PremiumGate";
 import { ScoreForgeHeader } from "@/components/ScoreForgeHeader";
-import { ChevronRight, Calculator, Atom, FlaskConical, BookOpen, GraduationCap } from "lucide-react";
+import { ChevronRight, Calculator, Atom, FlaskConical, BookOpen } from "lucide-react";
+import nedLogo from "/ned-logo.jpg";
 
 const SUBJECTS = [
   {
@@ -44,20 +45,28 @@ export default function NEDPage() {
         <ScoreForgeHeader sectionLabel="NED Entry Test Prep" />
         <main className="mx-auto max-w-5xl px-6 py-10">
           <div className="rounded-2xl border border-rose-500/20 bg-gradient-to-br from-rose-600/15 via-orange-600/10 to-transparent p-8 mb-8">
-            <div className="flex items-center gap-3 mb-3">
-              <GraduationCap className="h-5 w-5 text-[#D4AF37]" />
-              <span className="sf-pillar-badge">NED-UET Karachi</span>
-            </div>
-            <h1 className="text-3xl sm:text-4xl font-black tracking-tight text-[oklch(0.92_0.008_255)]">
-              NED University Entry Test
-            </h1>
-            <p className="mt-2 text-sm text-[oklch(0.55_0.030_258)] max-w-2xl leading-relaxed">
-              MCQs across Mathematics, Physics, Chemistry, and English aligned with NED entry test patterns. Includes past paper filtering and weak-topic detection.
-            </p>
-            <div className="mt-4 flex flex-wrap gap-3">
-              {["160 MCQs", "Topic-wise practice", "Past paper mode", "Instant explanations"].map((f) => (
-                <span key={f} className="sf-pillar-badge">{f}</span>
-              ))}
+            <div className="flex items-start gap-5">
+              <img
+                src={nedLogo}
+                alt="NED University of Engineering & Technology"
+                className="h-20 w-20 rounded-xl object-contain bg-white/90 p-1 shadow-lg flex-shrink-0"
+              />
+              <div className="flex-1 min-w-0">
+                <div className="flex items-center gap-3 mb-2">
+                  <span className="sf-pillar-badge">NED-UET Karachi</span>
+                </div>
+                <h1 className="text-3xl sm:text-4xl font-black tracking-tight text-[oklch(0.92_0.008_255)]">
+                  NED University Entry Test
+                </h1>
+                <p className="mt-2 text-sm text-[oklch(0.55_0.030_258)] max-w-2xl leading-relaxed">
+                  MCQs across Mathematics, Physics, Chemistry, and English aligned with NED entry test patterns. Includes past paper filtering and weak-topic detection.
+                </p>
+                <div className="mt-4 flex flex-wrap gap-3">
+                  {["1000+ MCQs", "Topic-wise practice", "Past paper mode", "Instant explanations"].map((f) => (
+                    <span key={f} className="sf-pillar-badge">{f}</span>
+                  ))}
+                </div>
+              </div>
             </div>
           </div>
 

@@ -1,0 +1,63 @@
+You are working inside an existing aptitude test preparation web application hosted on Replit. The system already contains separate sections for different universities (NED, FAST, IBA, etc.), each with its own independent MCQ dataset.
+🎯 Objective:
+Only expand the NED University section by adding new MCQs.
+Add a total of:
+Mathematics: 250 MCQs
+English: 250 MCQs
+Physics: 250 MCQs
+Chemistry: 250 MCQs
+⚠️ These MCQs must be inserted only inside the NED dataset/section, and must NOT affect any other university sections.
+🧠 NED Guidelines (IMPORTANT):
+All MCQs must strictly follow NED entry test standards:
+Concept-heavy questions
+Strong numerical reasoning (especially in Math & Physics)
+Fast-solving aptitude style
+Balanced difficulty: easy, medium, hard
+Exam-oriented and time-efficient problem solving
+🔄 Batch Processing Rule (CRITICAL FOR REPLIT SAFETY):
+To avoid performance issues:
+Generate MCQs in batches of 25–50 questions only per request
+Each batch must be independent
+Each batch must only APPEND to NED section
+Do NOT regenerate or resend previous MCQs
+Do NOT generate all 1000 at once
+🛑 Strict Safety Rules:
+Only modify the NED section dataset
+Do NOT modify FAST, IBA, or any other university sections
+Do NOT change database schema
+Do NOT delete or overwrite existing MCQs
+Do NOT modify authentication, user data, or progress tracking
+Do NOT change UI routing or application structure
+Only APPEND new MCQs to NED section
+Keep output lightweight and system-safe
+📘 MCQ Format (STRICT):
+Each MCQ must include:
+Question
+Option A
+Option B
+Option C
+Option D
+Correct Answer
+Rules:
+Exactly 4 options (A, B, C, D)
+Only one correct answer
+No explanations unless explicitly requested
+🏛️ NED Section UI Rule:
+Ensure MCQs appear only under the NED section UI
+Include the attached NED University logo in the NED section header
+Logo must remain a frontend-only visual enhancement
+Do NOT alter backend logic, routing, or layout structure
+⚡ Performance Rules (Replit Optimization):
+Keep each response small (25–50 MCQs max)
+Avoid long explanations or unnecessary metadata
+Output must be directly append-ready
+No full dataset regeneration allowed
+📦 Output Requirement:
+Return only:
+New MCQs for the NED section
+Properly formatted for direct database insertion
+No schema edits, no system restructuring, and no modifications outside the NED section.
+🔁 Execution Plan:
+Repeat batch generation until reaching:
+250 MCQs per subject inside the NED section only
+The process must remain incremental, lightweight, and safe for Replit execution.
